@@ -1,0 +1,32 @@
+{
+  "id": "duotone-risograph-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "duotone-risograph",
+  "palette": {
+    "bg": "#F6EDD6",
+    "surface": "#E8DABD",
+    "ink": "#174D43",
+    "muted": "#52695B",
+    "accent": "#0E574D",
+    "accent2": "#E83C1D",
+    "accent3": "#B9713F",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "TWO SPOT INKS",
+    "subtitle": "Risograph overprint and subtle plate shift"
+  },
+  "sentences": [
+    {
+      "text": "Two spot inks create a third color wherever the plates overlap.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["plates overlap"]
+    }
+  ]
+}

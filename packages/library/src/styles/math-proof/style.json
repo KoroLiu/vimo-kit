@@ -1,0 +1,77 @@
+{
+  "id": "math-proof",
+  "title": "Math Proof",
+  "summary": "Dark chalkboard mathematical derivation with persistent diagrams, color-coded equations, and step-by-step highlights.",
+  "description": "Minimalist dark-slate mathematical proof aesthetic where diagrams stay spatially anchored while color-coded amber events, cyan scope frames, and matching serif symbols step through each logical deduction.",
+  "source": "Original vimo-kit implementation of dark-field mathematical derivation and geometric proofs",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#10161E",
+    "surface": "#26323D",
+    "ink": "#F6F2E8",
+    "muted": "#A4B2BA",
+    "accent": "#F9BE62",
+    "accent2": "#68D6C8",
+    "accent3": "#BC9EE1",
+    "font": "serif"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Keep geometric objects fixed in position and color across steps. Change only one condition per step and highlight it simultaneously in both the diagram and matching equation. Use amber for counted events and cyan for the active domain or scope.",
+  "pacing": "Present the full sample space first, trace the scope boundary, read off numerator and denominator, and hold the conclusion for at least one beat.",
+  "doList": [
+    "Bind equation symbol colors strictly to their corresponding diagram regions",
+    "Use linear, unbounced strokes when tracing scope boundaries",
+    "Mark active sample points with both color and inner diamond geometry"
+  ],
+  "dontList": [
+    "Do not reset or scramble diagram coordinates between proof steps",
+    "Do not add glow bloom, paper grain, or decorative HUD clutter"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 2,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "linear",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "clean minimalist dark-slate mathematical vector schematic with crisp thin geometric curves, flat translucent fills, and disciplined amber and cyan highlight accents",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D photorealism",
+      "metallic gloss",
+      "gritty paper textures",
+      "heavy sketchy ink",
+      "cluttered decorative HUD lines"
+    ],
+    "container": "Inside a dark-slate scope frame or primary stage position paired with color-matched serif equations outside the frame",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": ["fade"],
+    "transitionSeconds": 0.25,
+    "postFx": []
+  },
+  "drawSlots": ["backdrop", "headline", "point", "emphasis"],
+  "tags": ["math", "proof", "dark", "chalkboard", "equations", "serif"]
+}

@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "isometric-papercraft",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#E7DDC9",
+    "surface": "#FBF4E4",
+    "ink": "#292C27",
+    "muted": "#655E52",
+    "accent": "#A44832",
+    "accent2": "#38695B",
+    "accent3": "#C2984E",
+    "font": "serif"
+  },
+  "data": {
+    "kicker": "空间剖面",
+    "headline": "翻开一座等距纸模换乘站",
+    "sub": "用折页剖面看清站厅、站台与地下通道的人流动线"
+  },
+  "sentences": [
+    {
+      "text": "翻开外层纸壳，看清三层地下换乘空间如何分流客流。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["外层纸壳"]
+    }
+  ]
+}

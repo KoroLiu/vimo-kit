@@ -1,0 +1,43 @@
+{
+  "seconds": 6,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "bullet-points",
+  "data": {
+    "title": "天变色的三个时刻",
+    "points": [
+      "正午：蓝",
+      "日落：橙红",
+      "雾天：灰白"
+    ]
+  },
+  "sentences": [
+    {
+      "text": "正午阳光直射，蓝光最多",
+      "start": 0.35,
+      "end": 2
+    },
+    {
+      "text": "日落时光要穿过厚厚的空气",
+      "start": 2.16,
+      "end": 4
+    },
+    {
+      "text": "雾天大颗粒什么光都散",
+      "start": 4.16,
+      "end": 5.6
+    }
+  ]
+}

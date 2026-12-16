@@ -1,0 +1,62 @@
+{
+  "seconds": 6,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "structure-tree",
+  "data": {
+    "root": {
+      "name": "脊椎动物"
+    },
+    "children": [
+      {
+        "name": "温血",
+        "children": [
+          {
+            "name": "鸟类"
+          },
+          {
+            "name": "哺乳类"
+          }
+        ]
+      },
+      {
+        "name": "冷血",
+        "children": [
+          {
+            "name": "鱼类"
+          },
+          {
+            "name": "两栖类"
+          },
+          {
+            "name": "爬行类"
+          }
+        ]
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "脊椎动物先分成温血和冷血，",
+      "start": 0.3,
+      "end": 2.2
+    },
+    {
+      "text": "温血有鸟和哺乳类，冷血有鱼、两栖和爬行类。",
+      "start": 2.4,
+      "end": 5.4
+    }
+  ]
+}

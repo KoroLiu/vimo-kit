@@ -1,0 +1,365 @@
+{
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "stage",
+      "title": "Illuminated Stage",
+      "summary": "Dimmed backdrop image with pan/zoom camera and selective radial light pools.",
+      "tags": ["stage", "backdrop", "lighting", "camera"],
+      "exports": ["Stage"],
+      "props": "src, dim?, cam?, lights?, subtitleShade?"
+    },
+    {
+      "id": "title-card",
+      "title": "Title Card",
+      "summary": "Blur-to-sharp display headline with expanding divider rule and subtitle, wired to DrawSlots.",
+      "tags": ["text", "title", "opening"],
+      "exports": ["TitleCard"],
+      "props": "title, en?, subtitle?, color?, weight?, fontSize?, glow?, gap?, font?, subColor?, palette?"
+    },
+    {
+      "id": "count-up",
+      "title": "Count Up",
+      "summary": "Smoothly interpolates a numeric value with contract easing and tabular numerals.",
+      "tags": ["text", "number", "metric"],
+      "exports": ["CountUp"],
+      "props": "from?, to, frames?, format?, style?"
+    },
+    {
+      "id": "subtitle",
+      "title": "Subtitle",
+      "summary": "Bottom-aligned bilingual subtitle bar with highlighted keyword tokens.",
+      "tags": ["text", "subtitle"],
+      "exports": ["Subtitle", "markSubtitleHighlight"],
+      "props": "text, en?, durationInFrames?, accent?, warn?, color?, plate?"
+    },
+    {
+      "id": "chip",
+      "title": "Chip",
+      "summary": "Frosted pill badge that springs in with contract-governed radius, blur, and shadow.",
+      "tags": ["overlay", "badge", "card"],
+      "exports": ["Chip"],
+      "props": "palette, progress, style, children, color?"
+    },
+    {
+      "id": "count-panel",
+      "title": "Count Panel",
+      "summary": "Metric card with rolling readout and a verdict badge that pops once settled.",
+      "tags": ["overlay", "number", "card"],
+      "exports": ["CountPanel"],
+      "props": "palette, progress, label, value, unit?, done, doneText, color?, size?, style?"
+    },
+    {
+      "id": "verdict-stamp",
+      "title": "Verdict Stamp",
+      "summary": "High-impact rubber stamp overlay slamming onto the canvas with slight rotation.",
+      "tags": ["overlay", "stamp", "verdict", "emphasis"],
+      "exports": ["VerdictStamp"],
+      "props": "palette, progress, text, color?, size?, style?, font?, paper?"
+    },
+    {
+      "id": "flip-title",
+      "title": "Flip Title",
+      "summary": "Vertical cross-sliding headline swap for narrative turns and reveals.",
+      "tags": ["overlay", "text", "turn"],
+      "exports": ["FlipTitle"],
+      "props": "palette, progress, before, after, size?"
+    },
+    {
+      "id": "atmosphere",
+      "title": "Atmosphere Overlays",
+      "summary": "Ambient floating dust particles, film grain, radial vignette, and subtitle bottom shade.",
+      "tags": ["atmosphere", "particles", "vignette", "grain"],
+      "exports": ["Dust", "Grain", "Vignette", "SubtitleShade"],
+      "props": "Dust(count?, color?, size?, speed?, seed?), Vignette(strength?), Grain(opacity?)"
+    },
+    {
+      "id": "light",
+      "title": "Ignite & FlowAlong",
+      "summary": "Flickering ignition intensity curve and luminous comet particles flowing along SVG polylines.",
+      "tags": ["light", "curve", "flow", "svg"],
+      "exports": ["ignite", "FlowAlong"],
+      "props": "ignite(t, t0, dur?, off?, offDur?), FlowAlong(points, t, reach?, count?, speed?, size?, color?, opacity?, seed?)"
+    },
+    {
+      "id": "parallax-image",
+      "title": "Parallax Image",
+      "summary": "Ken Burns slow logarithmic zoom and pan layer for stacking depth planes.",
+      "tags": ["camera", "image", "parallax"],
+      "exports": ["ParallaxImage"],
+      "props": "src, scale?, x?, y?, frames?, opacity?, blur?"
+    },
+    {
+      "id": "zoom-layer",
+      "title": "Zoom Layer",
+      "summary": "Spatial dive-in and pull-out transition wrapper around a shared focal coordinate.",
+      "tags": ["transition", "camera", "zoom"],
+      "exports": ["ZoomLayer"],
+      "props": "role, mode, start, dur?, x, y, depth?, children"
+    },
+    {
+      "id": "confetti",
+      "title": "Confetti",
+      "summary": "Deterministic gravity-driven confetti burst using palette accents and contract radius.",
+      "tags": ["particles", "celebration", "reveal"],
+      "exports": ["Confetti"],
+      "props": "palette, startFrame?, x?, y?, count?, durationFrames?, force?, seed?"
+    },
+    {
+      "id": "camera-move",
+      "title": "Camera Move",
+      "summary": "9 style-agnostic camera motion presets (crash-impact, crash-zoom, multiplane-parallax, tilt-reveal, freeze-orbit, pull-back-isolation, perspective-snap, jump-cut-punch, flash-freeze).",
+      "tags": ["camera", "motion", "pacing"],
+      "exports": ["CameraMove", "CAMERA_MOVE_KINDS"],
+      "props": "kind, start?, duration?, origin?, intensity?, depth?, children"
+    },
+    {
+      "id": "multiplane-stage",
+      "title": "Multiplane Stage",
+      "summary": "2.5D pure-translation multiplane stage with Plane, Floor, Fog, LightBeam, Overlay, and closed-form useProject hook.",
+      "tags": ["stage", "2.5d", "camera", "parallax"],
+      "exports": ["MultiplaneStage"],
+      "props": "camera?, start?, duration?, intensity?, perspective?, horizon?, floorHeight?, center?, breathe?, style?, children"
+    },
+    {
+      "id": "backdrop-layers",
+      "title": "Backdrop Layers",
+      "summary": "Animated background layers: FlowLandscape, GradientDrift, WordTunnel, and BokehBreath.",
+      "tags": ["backdrop", "ambient", "depth", "gradient"],
+      "exports": ["FlowLandscape", "GradientDrift", "WordTunnel", "BokehBreath"],
+      "props": "FlowLandscape(palette, speed?, lines?), GradientDrift(palette, switches?), WordTunnel(words, palette, cycles?), BokehBreath(palette, count?, settleAt?)"
+    },
+    {
+      "id": "flyline",
+      "title": "Flyline & LightRelay",
+      "summary": "Animated Bezier flyline arcs with comet heads, arrival shockwaves, and multi-hop glowing orb relays.",
+      "tags": ["connector", "arc", "flow", "glow"],
+      "exports": ["Flyline", "LightRelay"],
+      "props": "Flyline(from, to, start, bend?, color?, palette), LightRelay(points, times, palette, orbSize?)"
+    },
+    {
+      "id": "callout",
+      "title": "Callout Primitives",
+      "summary": "Attention-directing callouts: ReticleLock corner brackets, AttentionBounce hops, and FreezeCircle annotated frame freeze.",
+      "tags": ["callout", "emphasis", "annotation", "freeze"],
+      "exports": ["ReticleLock", "AttentionBounce", "FreezeCircle"],
+      "props": "ReticleLock(box, start, label?, palette), AttentionBounce(start, height, hops?, palette, children), FreezeCircle(freezeAt, unfreezeAt?, box, note?, notePosition?, lift?, palette, children)"
+    },
+    {
+      "id": "texture-motion",
+      "title": "Texture Motion",
+      "summary": "Tactile object motions: LiftShadow card lift, ShimmerSweep specular highlight, StickerSlap 3-beat slap/peel, and SlotSnap row lock-in.",
+      "tags": ["tactile", "card", "shadow", "shimmer", "sticker"],
+      "exports": ["LiftShadow", "ShimmerSweep", "StickerSlap", "SlotSnap"],
+      "props": "LiftShadow(liftAt, dropAt?, width, height, ...), ShimmerSweep(start, width, height, ...), StickerSlap(at, tilt?, peelAt?, ...), SlotSnap(at, width, height, ...)"
+    },
+    {
+      "id": "combo-counter",
+      "title": "Combo Counter",
+      "summary": "Arcade hit counter with escalating scale and heat gauge cells, plus FloatingText impact popups.",
+      "tags": ["counter", "impact", "combo", "metric"],
+      "exports": ["ComboNumber", "FloatingText"],
+      "props": "ComboNumber(times, x, y, fontSize?, prefix?, cells?, palette), FloatingText(text, at, x, y, fontSize?, color?, palette)"
+    },
+    {
+      "id": "odometer",
+      "title": "Odometer",
+      "summary": "Mechanical rolling digit wheel supporting independent differential spin or 9-to-0 carry-over.",
+      "tags": ["number", "odometer", "metric", "mechanical"],
+      "exports": ["Odometer"],
+      "props": "from?, to, fontSize?, color?, palette, mode?, startSec?, durationSec?, progress?, thousandsSeparator?, prefix?, suffix?"
+    },
+    {
+      "id": "leader-callout",
+      "title": "Leader Callout",
+      "summary": "Technical elbow leader line extending from a locked target dot for side annotations.",
+      "tags": ["callout", "leader", "technical", "svg"],
+      "exports": ["LeaderCallout"],
+      "props": "width, height, palette, progress?"
+    },
+    {
+      "id": "etched-stroke",
+      "title": "Etched Stroke",
+      "summary": "Frame-driven 3-pass scratched ink underline SVG.",
+      "tags": ["craft", "stroke", "etching", "underline"],
+      "exports": ["EtchedStroke"],
+      "props": "palette, startFrame?, durationSec?, seed?"
+    },
+    {
+      "id": "brush-highlight",
+      "title": "Brush Highlight",
+      "summary": "Frame-driven 9-bristle dyed brush underline SVG.",
+      "tags": ["craft", "brush", "highlight", "underline"],
+      "exports": ["BrushHighlight"],
+      "props": "palette, startFrame?, durationSec?, seed?"
+    },
+    {
+      "id": "dither-reveal",
+      "title": "Dither Reveal",
+      "summary": "Row-by-row Atkinson error-diffusion 1-bit dot matrix reveal.",
+      "tags": ["craft", "dither", "pixel", "reveal"],
+      "exports": ["DitherReveal"],
+      "props": "w, h, palette, progress?, luminance?"
+    },
+    {
+      "id": "flow-field-trails",
+      "title": "Flow Field Trails",
+      "summary": "Short dashed particle trails gliding along 12 curved streamlines.",
+      "tags": ["craft", "flow", "particles", "trails"],
+      "exports": ["FlowFieldTrails"],
+      "props": "w, h, palette, phase?"
+    },
+    {
+      "id": "speed-lines",
+      "title": "Speed Lines",
+      "summary": "Frame-driven vertical manga speed streaks for rapid upward or downward motion.",
+      "tags": ["craft", "manga", "speed", "lines"],
+      "exports": ["SpeedLines"],
+      "props": "w, h, palette, speed?"
+    },
+    {
+      "id": "selection-sweep",
+      "title": "Selection Sweep",
+      "summary": "Left-to-right scanline sweep inside a corner-bracketed selection rectangle.",
+      "tags": ["craft", "scan", "selection", "hud"],
+      "exports": ["SelectionSweep"],
+      "props": "w, h, palette, progress?, region?"
+    },
+    {
+      "id": "square-wave-trace",
+      "title": "Square Wave Trace",
+      "summary": "Odd-harmonic Fourier square-wave synthesis rendered as SVG preview or Canvas2D oscilloscope trace.",
+      "tags": ["craft", "wave", "oscilloscope", "math"],
+      "exports": ["SquareWaveTrace"],
+      "props": "w, h, palette, terms?, camera?, signal?, time?, writeHead?"
+    },
+    {
+      "id": "paper-parallax",
+      "title": "Paper Parallax",
+      "summary": "Depth-proportional CSS translate wrapper for layered paper-cut planes.",
+      "tags": ["craft", "paper", "parallax", "depth"],
+      "exports": ["PaperParallax"],
+      "props": "w, h, palette?, offset?, children, depth?"
+    },
+    {
+      "id": "window-lights-sequence",
+      "title": "Window Lights Sequence",
+      "summary": "Sequentially dims a row of illuminated architectural window panes while holding the last.",
+      "tags": ["craft", "architecture", "lights", "sequence"],
+      "exports": ["WindowLightsSequence"],
+      "props": "w, h, palette, progress?, windows?"
+    },
+    {
+      "id": "stained-glass-glow",
+      "title": "Stained Glass Glow",
+      "summary": "Translucent diagonal stained-glass bands illuminated by a moving radial backlight.",
+      "tags": ["craft", "glass", "glow", "translucent"],
+      "exports": ["StainedGlassGlow"],
+      "props": "w, h, palette, lightPos?"
+    },
+    {
+      "id": "mullion-join",
+      "title": "Mullion Join",
+      "summary": "Staggered arched window mullions drawing in and sealing with a center accent dot.",
+      "tags": ["craft", "glass", "mullion", "arch"],
+      "exports": ["MullionJoin"],
+      "props": "w, h, palette, closure?"
+    },
+    {
+      "id": "crosshatch-fill",
+      "title": "Crosshatch Fill",
+      "summary": "Two-pass forward and counter-diagonal colored-pencil crosshatching fill.",
+      "tags": ["craft", "hatch", "pencil", "fill"],
+      "exports": ["CrosshatchFill"],
+      "props": "w, h, palette, density?"
+    },
+    {
+      "id": "specimen-tag",
+      "title": "Specimen Tag",
+      "summary": "Botanical field-guide leader line extending from an anchor dot to an unfolding paper label tag.",
+      "tags": ["craft", "label", "specimen", "callout"],
+      "exports": ["SpecimenTag"],
+      "props": "w, h, palette, unfold?, label?"
+    },
+    {
+      "id": "eraser-smudge",
+      "title": "Eraser Smudge",
+      "summary": "Jagged polygon clip-path chalk-eraser wipe over child content.",
+      "tags": ["craft", "chalk", "eraser", "wipe"],
+      "exports": ["EraserSmudge"],
+      "props": "w, h, palette?, erase?, children"
+    },
+    {
+      "id": "chalk-break-stroke",
+      "title": "Chalk Break Stroke",
+      "summary": "Masked 3-strand dry-chalk dashed stroke reveal along an SVG path.",
+      "tags": ["craft", "chalk", "stroke", "reveal"],
+      "exports": ["ChalkBreakStroke"],
+      "props": "w, h, palette, progress?, path?"
+    },
+    {
+      "id": "carved-groove",
+      "title": "Carved Groove",
+      "summary": "Tapered woodblock gouge groove following a moving chisel tip.",
+      "tags": ["craft", "woodblock", "carving", "stroke"],
+      "exports": ["CarvedGroove"],
+      "props": "w, h, palette, cut?"
+    },
+    {
+      "id": "woodblock-chips",
+      "title": "Woodblock Chips",
+      "summary": "15 spinning woodblock shavings flying along parabolic arcs.",
+      "tags": ["craft", "woodblock", "particles", "chips"],
+      "exports": ["WoodblockChips"],
+      "props": "w, h, palette, phase?"
+    },
+    {
+      "id": "print-peel",
+      "title": "Print Peel",
+      "summary": "Progressive sheet-peel clip reveal with a dynamic curled paper fold edge.",
+      "tags": ["craft", "print", "peel", "reveal"],
+      "exports": ["PrintPeel"],
+      "props": "w, h, palette, peel?, children"
+    },
+    {
+      "id": "formula-trace-line",
+      "title": "Formula Trace Line",
+      "summary": "Orthogonal spreadsheet dependency trace lines from a result cell to input cells.",
+      "tags": ["craft", "diagram", "trace", "grid"],
+      "exports": ["FormulaTraceLine"],
+      "props": "w, h, palette, trace?"
+    },
+    {
+      "id": "grid-conditional-fill",
+      "title": "Grid Conditional Fill",
+      "summary": "Threshold-based conditional cell coloring across an auto-laid-out matrix.",
+      "tags": ["craft", "grid", "matrix", "data"],
+      "exports": ["GridConditionalFill"],
+      "props": "w, h, palette, threshold?, values?"
+    },
+    {
+      "id": "assembly-turn-arc",
+      "title": "Assembly Turn Arc",
+      "summary": "3D-to-2D isometric projected tapered turn-arrow arc for mechanical assembly diagrams.",
+      "tags": ["craft", "isometric", "assembly", "arrow"],
+      "exports": ["AssemblyTurnArc"],
+      "props": "w, h, palette, progress?, camera?, center?, axis?, reference?, radius?, startAngle?, sweepAngle?, strokeWidth?, tailRatio?"
+    },
+    {
+      "id": "axis-slide-in",
+      "title": "Axis Slide In",
+      "summary": "Two-stage directional slide-in or cubic-eased socket insertion with dashed guide.",
+      "tags": ["craft", "assembly", "slide", "entrance"],
+      "exports": ["AxisSlideIn"],
+      "props": "w, h, children, palette?, progress?, direction?, socket?, travel?"
+    },
+    {
+      "id": "backstage-lamp",
+      "title": "Backstage Lamp",
+      "summary": "Moving warm radial backlight behind a shadow-puppet scrim.",
+      "tags": ["craft", "light", "shadowbox", "ambient"],
+      "exports": ["BackstageLamp"],
+      "props": "w, h, palette, lampPos?"
+    }
+  ]
+}

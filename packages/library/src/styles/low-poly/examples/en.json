@@ -1,0 +1,59 @@
+{
+  "id": "low-poly-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "low-poly",
+  "palette": {
+    "bg": "#162E45",
+    "surface": "#274A61",
+    "ink": "#EEF1D9",
+    "muted": "#BCC4BC",
+    "accent": "#F8BA64",
+    "accent2": "#70AEA0",
+    "accent3": "#EEF1D9",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 660,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.3,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "TERRAIN MESH",
+    "title": "Faceted Horizon",
+    "subtitle": "Pure-math triangular projection with crisp flat shading."
+  },
+  "sentences": [
+    {
+      "text": "Flat-shaded triangular facets catch directional light across every ridge.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["triangular facets"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vignette",
+  "title": "Vignette",
+  "effectKind": "simple-post-fx",
+  "summary": "Soft radial edge darkening that draws visual focus toward the center of the composition.",
+  "tags": ["post-fx", "vignette", "focus", "dark", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "vignette=angle=PI/5"
+  }
+}

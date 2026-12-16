@@ -1,0 +1,12 @@
+{
+  "id": "glitch-bands",
+  "title": "Glitch Bands",
+  "effectKind": "transition",
+  "summary": "Irregular horizontal scan bands snap out of order with bright white tear edges into the next shot.",
+  "tags": ["transition", "glitch", "digital", "terminal", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "expr": "if(lt((sin((floor(Y*14/H)+floor(Y*37/H)*0.37)*12.9898)*43758.5453-floor(sin((floor(Y*14/H)+floor(Y*37/H)*0.37)*12.9898)*43758.5453)),(1-P)),B,if(lt((sin((floor(Y*14/H)+floor(Y*37/H)*0.37)*12.9898)*43758.5453-floor(sin((floor(Y*14/H)+floor(Y*37/H)*0.37)*12.9898)*43758.5453)),(1-P)+0.06)*eq(PLANE,0),235,A))",
+    "durationMultiplier": 0.8
+  }
+}

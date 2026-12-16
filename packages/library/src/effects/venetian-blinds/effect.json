@@ -1,0 +1,12 @@
+{
+  "id": "venetian-blinds",
+  "title": "Venetian Blinds",
+  "effectKind": "transition",
+  "summary": "Frame slices into ten horizontal slats that wipe downward in unison into the next shot.",
+  "tags": ["transition", "blinds", "editorial", "wipe", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "expr": "if(lt(mod(Y,H/10)/(H/10),1-P),B,A)",
+    "durationMultiplier": 1.2
+  }
+}

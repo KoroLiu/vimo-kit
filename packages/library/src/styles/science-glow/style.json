@@ -1,0 +1,86 @@
+{
+  "id": "science-glow",
+  "title": "Science Glow",
+  "summary": "Luminous dark-field science explainer with deep navy backdrop, cyan light trails, serif equations, and crisp outlined cards.",
+  "description": "Deep navy dark-field scientific visualization aesthetic pairing luminous cyan data trails with restrained warm gold and violet accents, classic serif formulas, clean sans-serif annotations, and subtle radial light falloff.",
+  "source": "Original vimo-kit implementation of luminous dark-field scientific visualization",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#050D1A",
+    "surface": "#142B40",
+    "ink": "#E8F2F2",
+    "muted": "#9DB7CC",
+    "accent": "#6DE6E1",
+    "accent2": "#EFCE8D",
+    "accent3": "#A9A0F4",
+    "font": "serif"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Deep navy dark field with cyan data curves accented sparingly by warm gold and soft violet. Use serif headings and formulas paired with clean sans-serif captions. Prioritize legibility before glow, illuminating only active focal nodes and avoiding cluttered radar or CAD overlays.",
+  "pacing": "Establish the primary subject and coordinate axes first; trace luminous data markers across a calm ~5s cycle; keep ambient starlight subtle and give concepts 0.5-0.8s of reading hold.",
+  "doList": [
+    "Keep glow restrained to active data points, trails, and focal underlines",
+    "Pair serif display titles and equations with clean sans-serif body labels",
+    "Use subtle gradient-backed thin-bordered dark cards"
+  ],
+  "dontList": [
+    "Do not overload the canvas with noisy neon bloom or decorative HUD clutter",
+    "Do not invent fake decorative formulas in the background"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.8,
+      "shadow": "soft",
+      "card": "outline"
+    },
+    "tone": "dark",
+    "glow": 0.45,
+    "emphasis": "underline",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "eased",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "refined dark-navy scientific visualization vector diagram with crisp clean geometric contours, flat translucent technical planes, and subtle controlled cyan and gold edge highlights on focal nodes",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic CGI",
+      "heavy noisy neon bloom",
+      "cluttered sci-fi radar HUD",
+      "cartoon outlines",
+      "warm paper background"
+    ],
+    "container": "Primary focal slot over the deep-navy dark field using screen blend, paired with serif inscriptions and glow underlines",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": ["fade"],
+    "transitionSeconds": 0.4,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": ["science", "dark", "glow", "data", "explainer", "serif"]
+}

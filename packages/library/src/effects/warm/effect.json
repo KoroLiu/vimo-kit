@@ -1,0 +1,11 @@
+{
+  "id": "warm",
+  "title": "Warm Grade",
+  "effectKind": "simple-post-fx",
+  "summary": "Gentle amber midtone color balance shift for paper, editorial, and storybook styles.",
+  "tags": ["post-fx", "color-grade", "warm", "amber", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "colorbalance=rm=0.04:bm=-0.04"
+  }
+}

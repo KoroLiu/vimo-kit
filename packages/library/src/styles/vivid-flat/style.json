@@ -1,0 +1,84 @@
+{
+  "id": "vivid-flat",
+  "title": "Vivid Flat",
+  "summary": "Bold flat-vector neon explainer with deep indigo starfield, unstroked color blocks, pill badges, and pulsing rings.",
+  "description": "High-saturation flat-vector explainer aesthetic featuring a deep indigo starfield backdrop, unstroked geometric color blocks with subtle rim gradients, bold circular orbs, pill label badges, yellow metric blocks, and breathing luminous rings.",
+  "source": "Original vimo-kit implementation of bold flat-vector neon explainer graphics",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#1B1446",
+    "surface": "#2E2577",
+    "ink": "#F7F4FF",
+    "muted": "#A9A2D9",
+    "accent": "#FFD23F",
+    "accent2": "#3FD8D0",
+    "accent3": "#FF4F8B",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Deep saturated indigo backdrop sprinkled with twinkling starlight. Build subjects from bold unstroked flat color blocks with a subtle directional gradient sheen, framed inside thick-rimmed circular orbs. Place labels on rounded pill badges, hero numbers on bright yellow blocks, and emphasis inside pulsing neon rings.",
+  "pacing": "Pop elements in with a lively overshoot bounce over 0.4-0.5s; stagger parallel items by 0.15s; keep emphasis rings gently breathing and starlight twinkling.",
+  "doList": [
+    "Use high-contrast cyan, pink, and yellow accents over deep indigo",
+    "Frame captions in bold rounded pill badges and numbers in solid yellow blocks",
+    "Animate entrances with playful elastic scale overshoot"
+  ],
+  "dontList": [
+    "Do not use thin sketchy ink outlines or muted corporate gray tones",
+    "Do not apply gritty paper grain or photorealistic lighting"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600,
+      "fonts": {
+        "title": "sans",
+        "body": "sans",
+        "number": "sans"
+      }
+    },
+    "shape": {
+      "radiusScale": 2.2,
+      "strokeScale": 0,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0.6,
+    "emphasis": "highlight",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.6,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "bold vibrant modern flat vector illustration built from crisp unstroked geometric color blocks with a single subtle luminous rim gradient and high-saturation cyan, pink, and yellow accents",
+    "enforcePalette": true,
+    "forbidden": [
+      "thin sketchy ink outlines",
+      "photorealistic 3D render",
+      "dull muted corporate grey",
+      "gritty paper grain",
+      "background starfield rectangle"
+    ],
+    "container": "Inside a thick-rimmed circular orb or primary dark starfield slot, paired with pill badges and yellow metric blocks outside the frame",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": ["circleopen", "smoothleft"],
+    "transitionSeconds": 0.4,
+    "postFx": []
+  },
+  "drawSlots": ["headline", "caption", "emphasis", "card", "backdrop", "graphic"],
+  "tags": ["flat", "vivid", "neon", "explainer", "dark", "vector"]
+}

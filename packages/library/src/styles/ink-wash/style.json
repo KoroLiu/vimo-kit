@@ -1,0 +1,105 @@
+{
+  "id": "ink-wash",
+  "title": "Ink Wash",
+  "summary": "Xuan paper texture, wet ink diffusion with pooled dark rims, dry-brush flying-white strokes, and vermilion seal accents.",
+  "description": "Traditional East Asian sumi ink-wash painting engine with WebGL2 Xuan paper synthesis, multi-bristle wet/dry calligraphy strokes, ink pooling edges, distant misty mountains, crags, pines, reeds, ripples, and carved cinnabar seals.",
+  "source": "Adapted from Lemo-Opuscar styles/ink-wash (MIT) into palette-driven TypeScript with WebGL2 paper compositing and draw slots.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F2ECDE",
+    "surface": "#E6DFCD",
+    "ink": "#15120F",
+    "muted": "#7A8189",
+    "accent": "#B02E22",
+    "accent2": "#A3A8A6",
+    "accent3": "#3B3733",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Full-canvas Xuan paper with subtle cloud mottling and long fibers. Render forms with expressive calligraphy brush strokes: wet ink diffuses and pools dark edges while dry strokes break into flying-white bristles. Keep vast breathing negative space, place serif colophon inscriptions in the open margins, and restrain vermilion red to a single seal or brush annotation.",
+  "pacing": "Ink blooms slowly rather than snapping: reveal washes over 1.5-2.5s from a single drop, let characters diffuse from wet to dry (~0.15s per glyph), and drop one deliberate seal or vermilion stroke on key phrasing.",
+  "doList": [
+    "Preserve generous open Xuan paper negative space around ink subjects",
+    "Use five tonal ink gradations from charred black to pale mist",
+    "Restrain vermilion red to one seal or single dry-brush emphasis stroke per screen"
+  ],
+  "dontList": [
+    "Avoid flat solid digital vector outlines or full-bleed opaque fills",
+    "Avoid bouncy springs, neon glows, or cluttered full-frame backgrounds"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.2,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "none"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "traditional East Asian ink-wash painting painted with calligraphy brush and mineral sumi ink on xuan paper: organic wet-ink washes with darker pooled edges, dry-brush flying-white strokes, five tonal ink gradations, and at most one tiny restrained cinnabar-red accent",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "flat corporate vector outlines",
+      "sharp digital geometry",
+      "metallic gloss",
+      "neon colors",
+      "heavy opaque full-bleed color fills",
+      "paper background rectangle"
+    ],
+    "container": "Open Xuan paper stage with multiply blend mode so ink washes soak naturally into paper fibers",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "ink-bleed",
+      "dissolve"
+    ],
+    "transitionSeconds": 0.8,
+    "postFx": [
+      "warm"
+    ]
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "graphic"
+  ],
+  "tags": [
+    "ink-wash",
+    "sumi",
+    "xuan-paper",
+    "calligraphy",
+    "light"
+  ]
+}

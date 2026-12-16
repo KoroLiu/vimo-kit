@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "holo-reticle",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#101F2B",
+    "surface": "#223D50",
+    "ink": "#E6F7FD",
+    "muted": "#BCC4BC",
+    "accent": "#7AE0DB",
+    "accent2": "#6DA6CB",
+    "accent3": "#E6F7FD",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "HOLO-HUD // TELEMETRY LOCK",
+    "headline": "ORBITAL VECTOR SCAN",
+    "sub": "Counter-rotating reticle rings and deterministic 3D wireframe HUD"
+  },
+  "sentences": [
+    {
+      "text": "The upward scan beam resolves the wireframe core while telemetry counters lock into place.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["scan beam", "telemetry"]
+    }
+  ]
+}

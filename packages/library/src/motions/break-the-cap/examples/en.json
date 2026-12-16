@@ -1,0 +1,33 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "break-the-cap",
+  "data": {
+    "kicker": "FOLD 24 TO 27",
+    "title": ["Paper Stack", "Passes Everest."],
+    "limit": 8.848,
+    "limitLabel": "Everest 8.8 km",
+    "target": 13.4,
+    "targetLabel": "27th Fold",
+    "unit": "km",
+    "chip": "+13.4 km",
+    "recap": "Everest is only 8.8 km"
+  },
+  "sentences": [
+    { "text": "Each fold doubles the stack height,", "start": 0.3, "end": 1.6 },
+    { "text": "and by fold twenty-seven it towers past Mount Everest.", "start": 2.0, "end": 4.6 }
+  ]
+}

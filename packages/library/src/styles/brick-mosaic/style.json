@@ -1,0 +1,101 @@
+{
+  "id": "brick-mosaic",
+  "title": "Brick Mosaic",
+  "summary": "Isometric studded plastic brick tiles with softbox specular highlights and vertical snap-in bounce.",
+  "description": "Tactile isometric toy brick aesthetic built from interlocking ABS plastic bricks, circular top studs with softbox rim highlights, crisp brick seam lines, and damped vertical snap-in assembly physics.",
+  "source": "Adapted from Lemo-Opuscar styles/brick-toy (MIT) into pure isometric SVG 3D geometry with palette-driven colors and eight draw slots.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F4E8CB",
+    "surface": "#EBCB90",
+    "ink": "#292B36",
+    "muted": "#615E5A",
+    "accent": "#E34432",
+    "accent2": "#2985AD",
+    "accent3": "#292B36",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Warm softbox-lit tabletop with an isometric studded baseplate. Construct subjects from interlocking 3D plastic bricks with circular top studs, subtle sidewall shading, and crisp seam lines. Use molded embossed sans-serif headlines and 1xN studded brick strips for emphasis while leaving calm baseplate margin for subtitles.",
+  "pacing": "Drop bricks vertically from above one by one with a crisp damped plastic snap-in bounce (~0.35s per brick), stacking upward layer by layer.",
+  "doList": [
+    "Maintain consistent isometric projection angles and brick stud proportions",
+    "Use top-left softbox highlights and crisp seam outlines on plastic surfaces",
+    "Snap elements in vertically with a brief damped click"
+  ],
+  "dontList": [
+    "Avoid gritty weathering, rust, or sketchy hand-drawn pencil lines",
+    "Avoid flat 2D wireframes without plastic depth or stud relief"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.35,
+      "strokeScale": 1.2,
+      "shadow": "hard",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.35,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "clean stylized isometric toy brick studded plastic block assembly built from interlocking matte ABS bricks with circular top studs and crisp brick seam lines under softbox studio light",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic weathered metal",
+      "gritty rust or dirt",
+      "messy pencil sketch lines",
+      "2D flat paper wireframe",
+      "background baseplate"
+    ],
+    "container": "Warm softbox-lit studded baseplate with subtle contact shadows and molded labels",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft"
+    ],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "isometric",
+    "bricks",
+    "modular",
+    "tactile",
+    "light"
+  ]
+}

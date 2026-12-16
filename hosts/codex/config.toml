@@ -1,0 +1,7 @@
+# Merge this block into ~/.codex/config.toml (or .codex/config.toml in your project)
+
+[mcp_servers.vimo-kit]
+command = "npx"
+args = ["-y", "vimo-kit", "mcp"]
+startup_timeout_sec = 30
+tool_timeout_sec = 300

@@ -1,0 +1,41 @@
+{
+  "seconds": 7,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "odds-grid",
+  "data": {
+    "total": 17721088,
+    "label": "Lottery Jackpot Odds",
+    "result": "1 in 17.7M",
+    "note": "Harder than being struck by lightning"
+  },
+  "sentences": [
+    {
+      "text": "Buy a single lottery ticket.",
+      "start": 0.3,
+      "end": 1.6
+    },
+    {
+      "text": "Only one dot out of all of these is the jackpot winner.",
+      "start": 1.9,
+      "end": 3.6
+    },
+    {
+      "text": "And it takes over forty-nine thousand screens like this to hold them all.",
+      "start": 3.9,
+      "end": 6.4
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "stitched-patchwork-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "stitched-patchwork",
+  "palette": {
+    "bg": "#EFE7D6",
+    "surface": "#E3D7BE",
+    "ink": "#3B342B",
+    "muted": "#8C8069",
+    "accent": "#C0765C",
+    "accent2": "#7C9270",
+    "accent3": "#D6A54C",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "WOVEN TOGETHER",
+    "subtitle": "Linen grain, raw cloth edges, and running stitches"
+  },
+  "sentences": [
+    {
+      "text": "Each fabric patch is stitched onto raw linen with visible thread.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["visible thread"]
+    }
+  ]
+}

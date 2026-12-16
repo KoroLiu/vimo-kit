@@ -1,0 +1,27 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "hub-spoke",
+  "data": {
+    "center": "vimo-kit",
+    "centerNote": "One Video Engine",
+    "items": ["Claude Code", "Gemini CLI", "Codex", "DeepSeek", "Antigravity", "MCP"]
+  },
+  "sentences": [
+    { "text": "One open video toolkit sits at the center,", "start": 0.25, "end": 1.8 },
+    { "text": "connecting seamlessly to every major coding agent.", "start": 2.0, "end": 4.4 }
+  ]
+}

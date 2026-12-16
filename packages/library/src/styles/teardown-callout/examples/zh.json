@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "teardown-callout",
+  "palette": {
+    "bg": "#101216",
+    "surface": "#303339",
+    "ink": "#F1EBDF",
+    "muted": "#A3A5A6",
+    "accent": "#F0734E",
+    "accent2": "#487E72",
+    "accent3": "#C99D61",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "拆机图解",
+    "headline": "精密结构分层拆解",
+    "sub": "投影引线精准追踪每层部件名称与规格参数"
+  },
+  "sentences": [
+    {
+      "text": "实体沿导轴逐层脱开，引线标出每层规格参数。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["逐层脱开"]
+    }
+  ]
+}

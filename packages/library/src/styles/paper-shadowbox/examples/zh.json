@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "paper-shadowbox",
+  "palette": {
+    "bg": "#07132A",
+    "surface": "#193059",
+    "ink": "#EFE8D2",
+    "muted": "#526E9B",
+    "accent": "#F9BD70",
+    "accent2": "#31579A",
+    "accent3": "#A7B6C3",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "背透灯影",
+    "headline": "层叠纤维纸灯箱",
+    "sub": "背透暖光照亮镂空剪影，前后纸片投出景深层次"
+  },
+  "sentences": [
+    {
+      "text": "背透暖光照亮层叠纤维纸，镂空剪影在景深间投影。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["层叠纤维纸"]
+    }
+  ]
+}

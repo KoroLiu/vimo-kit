@@ -1,0 +1,138 @@
+{
+  "id": "technical-cutaway",
+  "title": "Technical Cutaway",
+  "summary": "Color-coded mechanical cutaway diagram with involute gears, tone-on-tone outlines, concentric dial rings, and 45-degree callouts.",
+  "description": "Precision orthographic mechanical engineering diagram on warm vellum paper. Features mathematically accurate involute spur and Swiss club-tooth escapement gears with anti-phase meshing, Chaikin-smoothed spoke cutouts, tone-on-tone darkened part outlines, concentric graduated dial rings, and 45-degree elbow leader callouts.",
+  "source": "Adapted from Lemo-Opuscar styles/precise-mechanism (MIT: gears.js, physics.js, outline.js) with palette-driven colors and vimo-kit DrawSlots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F5EAD1",
+    "surface": "#DFCEAA",
+    "ink": "#303E47",
+    "muted": "#615E5A",
+    "accent": "#C36A42",
+    "accent2": "#639A85",
+    "accent3": "#303E47",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Warm vellum mechanical engineering sheet with concentric graduated dial rings and true involute gear trains. Color-code each mechanical part and outline it with a darker tone-on-tone stroke (52% mixed toward ink rather than harsh pure black). Adjacent gears share tangent pitch circles and rotate in strict inverse tooth-ratio meshing, paired with 45-degree elbow callouts and monospace readouts.",
+  "pacing": "Drafting lines and dial rings unfold sequentially; gears mesh smoothly at exact inverse tooth-count ratios while key readouts land at the tips of elbow leaders.",
+  "doList": [
+    "Outline each color-coded part with a darkened tone-on-tone stroke instead of harsh black",
+    "Keep adjacent gear pitch circles strictly tangent with exact anti-phase angular velocity",
+    "Leave generous warm vellum margin around the central mechanism for headlines and subtitles"
+  ],
+  "dontList": [
+    "Do not use 3D metallic specular gloss, heavy gradients, or cast drop shadows",
+    "Do not draw unmeshed decorative gears or harsh pure-black cartoon borders",
+    "Do not crowd the center with overlapping labels"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.1,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "2D flat orthographic mechanical engineering diagram on warm vellum paper, color-coded flat matte parts outlined in darker tone-on-tone strokes rather than harsh black outlines, clean mechanical precision",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "metallic specular gloss",
+      "heavy gradients",
+      "dramatic lighting",
+      "cast drop shadows",
+      "isometric 3D perspective"
+    ],
+    "container": "Warm vellum engineering sheet or center of DialScaleRing (light backdrop with blendMode='multiply' and no extra border, paired with 45-degree ElbowCallout)",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": ["wipeleft"],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "CutawayBackdrop",
+      "layer": "stage",
+      "usage": "Warm vellum drafting sheet with subtle engineering grid, concentric graduation rings, and double border frame."
+    },
+    {
+      "name": "CutawayHeadline",
+      "layer": "typography",
+      "usage": "Crisp mechanical diagram headline with a copper-accent left datum bar and horizontal reveal."
+    },
+    {
+      "name": "CutawayGraphic",
+      "layer": "shape",
+      "usage": "Render layered vector shapes with tone-on-tone darkened strokes, 45-degree section hatching, and center crosshair."
+    },
+    {
+      "name": "CutawayEmphasis",
+      "layer": "emphasis",
+      "usage": "Dual-rail engineering dimension underline with hollow origin anchor and pointer tip."
+    },
+    {
+      "name": "involuteGearProfile",
+      "layer": "shape",
+      "usage": "Generate an accurate involute spur gear SVG path and pitch/addendum/dedendum/base radii from tooth count z and module m."
+    },
+    {
+      "name": "meshingPhase",
+      "layer": "shape",
+      "usage": "Compute the exact anti-phase meshing angle in radians for a driven gear given z1, z2, driver angle, and center-line angle."
+    },
+    {
+      "name": "InvoluteGear",
+      "layer": "subject",
+      "usage": "Render an SVG involute spur or Swiss club-tooth gear with Chaikin-smoothed spoke windows, tone-on-tone outline, pitch circle, and jewel hub."
+    },
+    {
+      "name": "DialScaleRing",
+      "layer": "subject",
+      "usage": "Render an SVG concentric graduated dial ring with major/minor ticks, degree labels, and vernier pointer."
+    },
+    {
+      "name": "ElbowCallout",
+      "layer": "foreground",
+      "usage": "Render an SVG 45-degree elbow engineering leader with anchor ring, title, and monospace readout."
+    }
+  ],
+  "tags": ["mechanical", "cutaway", "gears", "involute", "vellum", "engineering", "orthographic", "diagram"]
+}

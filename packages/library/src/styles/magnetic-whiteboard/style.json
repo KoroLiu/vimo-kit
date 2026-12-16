@@ -1,0 +1,185 @@
+{
+  "id": "magnetic-whiteboard",
+  "title": "Magnetic Whiteboard",
+  "summary": "Dry-erase marker ribbon follows the nib across an enameled board with eraser streaks, floating marker, and magnet shadows.",
+  "description": "Physical enameled dry-erase whiteboard stage with subtle eraser wipe marks, aluminum frame rail, chisel-tip marker stroke simulation with dry-ink pores, floating marker body with lift shadow, and glossy teardrop magnetic pins.",
+  "source": "Lemo-Opuscar (Lemomo / LemoLab), styles/whiteboard/demo/engine/wb.js (resample, Stroke, ribbon, noiseTile, drawMarker, drawPinMagnet) and demo/film.js; pinned commit f9e204293930952b61ba921cd8944d05f121beee.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#EFEEE8",
+    "surface": "#FAFAF6",
+    "ink": "#252B30",
+    "muted": "#646C72",
+    "accent": "#BA573B",
+    "accent2": "#285B9D",
+    "accent3": "#49734F",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Sketch static structure on the board first, then let the physical marker trace key relationships. Separate diagram layers from typography; use magnetic pins to hold illustrations or callout readings and place labels outside the graphic frame.",
+  "pacing": "Subject visible from frame 0; marker accelerates smoothly along arc length and settles by 3.72 seconds.",
+  "doList": [
+    "Draw structural diagrams with dry-erase chisel-tip ribbons and subtle dry-ink pores",
+    "Use magnetic pins to hold callouts or multiply-blended transparent illustrations",
+    "Place annotations and titles outside the graphic frame"
+  ],
+  "dontList": [
+    "Avoid photorealistic objects or baked glossy lighting",
+    "Do not place opaque rectangular image backgrounds on the board",
+    "Do not bake lettering inside generated diagram artwork"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.25,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Front facing orthographic dry erase marker diagram, broad chisel tips, subtly uneven black outlines with dry pores, restrained flat spot inks on transparent ground",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic objects",
+      "solid rectangular image background",
+      "baked glossy lighting",
+      "lettering inside the artwork"
+    ],
+    "container": "Place subject artwork inside MagnetPin content area with multiply blend onto the bright board, disable extra stroke outlines, and place labels outside the content box.",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "BoardStrokes",
+      "layer": "subject",
+      "usage": "Pass ordered stroke paths in scene coordinates with optional start, duration, and holdPen flags so the physical marker follows active strokes.",
+      "props": [
+        {
+          "name": "width",
+          "type": "number"
+        },
+        {
+          "name": "height",
+          "type": "number"
+        },
+        {
+          "name": "strokes",
+          "type": "node",
+          "description": "Ordered array of MarkerStroke objects with points, color, width, and optional start, duration, and holdPen flags"
+        },
+        {
+          "name": "progress",
+          "type": "number"
+        }
+      ],
+      "locked": [
+        "Uniform arc-length resampling with eased nib speed",
+        "Chisel angle ~2.35 rad, start/end pressure taper, and dry-ink texture"
+      ]
+    },
+    {
+      "name": "MagnetPin",
+      "layer": "subject",
+      "usage": "Pin callout metrics or transparent artwork onto the board with an off-center specular highlight and lift-responsive drop shadow.",
+      "props": [
+        {
+          "name": "color",
+          "type": "string"
+        },
+        {
+          "name": "size",
+          "type": "number"
+        },
+        {
+          "name": "lift",
+          "type": "number"
+        },
+        {
+          "name": "children",
+          "type": "node"
+        }
+      ],
+      "locked": [
+        "Teardrop silhouette, upper-left specular highlight, and lower-right cast shadow"
+      ]
+    },
+    {
+      "name": "MarkerUnderline",
+      "layer": "emphasis",
+      "usage": "Draw a short hand-sketched dry-erase arc beneath a highlighted metric or phrase.",
+      "props": [
+        {
+          "name": "width",
+          "type": "number"
+        },
+        {
+          "name": "height",
+          "type": "number"
+        },
+        {
+          "name": "color",
+          "type": "string"
+        },
+        {
+          "name": "progress",
+          "type": "number"
+        }
+      ],
+      "locked": [
+        "Curved underline stroke with rounded marker cap"
+      ]
+    }
+  ],
+  "tags": [
+    "whiteboard",
+    "dry-erase",
+    "marker",
+    "explainer",
+    "physical-stage",
+    "light"
+  ]
+}

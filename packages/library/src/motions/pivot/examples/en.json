@@ -1,0 +1,28 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "pivot",
+  "data": {
+    "before": "For 2,000 years Earth stood at the center",
+    "after": "Until Copernicus.",
+    "mark": "Copernicus",
+    "beforeNote": "Ptolemy's geocentric model"
+  },
+  "sentences": [
+    { "text": "For two thousand years, everyone believed Earth was the center.", "start": 0.3, "end": 2.4 },
+    { "text": "Until Copernicus stepped forward.", "start": 2.9, "end": 4.4 }
+  ]
+}

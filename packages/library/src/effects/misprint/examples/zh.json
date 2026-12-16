@@ -1,0 +1,10 @@
+{
+  "effectId": "misprint",
+  "language": "zh",
+  "label": "双色套印错位",
+  "props": {
+    "paperAmount": 0.14,
+    "chromaticAmount": 5,
+    "noiseAmount": 0.05
+  }
+}

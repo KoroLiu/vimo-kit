@@ -1,0 +1,32 @@
+{
+  "id": "ink-wash-zh",
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "ink-wash",
+  "palette": {
+    "bg": "#F2ECDE",
+    "surface": "#E6DFCD",
+    "ink": "#15120F",
+    "muted": "#7A8189",
+    "accent": "#B02E22",
+    "accent2": "#A3A8A6",
+    "accent3": "#3B3733",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "墨分五色",
+    "subtitle": "宣纸湿晕、枯笔飞白与一点朱砂"
+  },
+  "sentences": [
+    {
+      "text": "一滴浓墨落在宣纸上，晕开焦浓重淡清五重层次。",
+      "start": 0,
+      "end": 5,
+      "highlight": ["焦浓重淡清"]
+    }
+  ]
+}

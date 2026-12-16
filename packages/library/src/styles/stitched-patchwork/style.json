@@ -1,0 +1,102 @@
+{
+  "id": "stitched-patchwork",
+  "title": "Stitched Patchwork",
+  "summary": "Woven linen fabric patches with frayed edges, dashed embroidery thread contours, and hollow outlined type.",
+  "description": "Hand-stitched textile patchwork craft built over a procedural woven warp-and-weft linen canvas. Features raw frayed cloth patches, inset dashed running-stitch contours, hollow outlined display headlines, and backstitch emphasis seams with loose thread tails.",
+  "source": "Original procedural Canvas woven textile and SVG embroidery stitch implementation.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#EFE7D6",
+    "surface": "#E3D7BE",
+    "ink": "#3B342B",
+    "muted": "#8C8069",
+    "accent": "#C0765C",
+    "accent2": "#7C9270",
+    "accent3": "#D6A54C",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Procedural woven linen fabric base with visible warp and weft threads. Build layouts from raw-edged fabric patches outlined with inset dashed running stitches. Keep primary headlines hollow-stroked so the woven linen shows through, and accent key points with horizontal backstitch seams finished with a cross-stitch knot and loose thread tail.",
+  "pacing": "Start with the woven linen ground and initial stitched patches already in place; sew additional patches and seams sequentially with narration so every stitch completes cleanly at progress 1.",
+  "doList": [
+    "Keep color usage restrained to two or three warm textile hues plus dark thread",
+    "Let the woven linen texture breathe through hollow headline letterforms",
+    "Outline cloth cards and shapes with inset dashed running stitches"
+  ],
+  "dontList": [
+    "Avoid glossy plastic finishes, smooth digital gradients, or metallic sheen",
+    "Avoid razor-sharp sterile CAD lines without stitched thread cadence"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 2.2,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "tactile hand-stitched linen fabric patchwork applique illustration with matte woven cloth pieces, slightly raw frayed fabric edges, and visible dashed running-stitch thread contours",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic glossy plastic",
+      "smooth digital gradients",
+      "razor-sharp sterile CAD vector lines",
+      "metallic sheen",
+      "background cloth"
+    ],
+    "container": "Woven linen canvas or stitched fabric patch card with multiply blend mode and backstitch emphasis",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "slideleft"
+    ],
+    "transitionSeconds": 0.4,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "textile",
+    "embroidery",
+    "patchwork",
+    "handcrafted",
+    "light"
+  ]
+}

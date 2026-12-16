@@ -1,0 +1,32 @@
+{
+  "id": "duotone-risograph-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "duotone-risograph",
+  "palette": {
+    "bg": "#F6EDD6",
+    "surface": "#E8DABD",
+    "ink": "#174D43",
+    "muted": "#52695B",
+    "accent": "#0E574D",
+    "accent2": "#E83C1D",
+    "accent3": "#B9713F",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "双色孔版套印",
+    "subtitle": "固定错版、正片叠底与半调网点"
+  },
+  "sentences": [
+    {
+      "text": "两种专色油墨错位叠印，在重叠处生出第三种层次。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["错位叠印"]
+    }
+  ]
+}

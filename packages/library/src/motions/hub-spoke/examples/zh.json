@@ -1,0 +1,27 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "hub-spoke",
+  "data": {
+    "center": "心脏",
+    "centerNote": "供血核心",
+    "items": ["大脑", "肺部", "肝脏", "肾脏", "消化系统", "四肢"]
+  },
+  "sentences": [
+    { "text": "心脏位于循环系统的中心，", "start": 0.25, "end": 1.7 },
+    { "text": "源源不断地向全身六大器官输送血液。", "start": 2.0, "end": 4.4 }
+  ]
+}

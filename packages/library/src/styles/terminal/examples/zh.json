@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "terminal",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#0C0C0C",
+    "surface": "#141414",
+    "ink": "#E6E6E6",
+    "muted": "#7A7A7A",
+    "accent": "#FFB000",
+    "accent2": "#5AF78E",
+    "accent3": "#FF5F56",
+    "font": "mono"
+  },
+  "data": {
+    "kicker": "$ ./bench --profile",
+    "headline": "零拷贝网络收包管线",
+    "sub": "在百万帧每秒的吞吐下把尾延迟压进微秒级"
+  },
+  "sentences": [
+    {
+      "text": "零拷贝收包管线如何绕过内核拷贝，把尾延迟压进微秒级。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["零拷贝"]
+    }
+  ]
+}

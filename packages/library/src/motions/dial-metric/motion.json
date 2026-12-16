@@ -1,0 +1,64 @@
+{
+  "id": "dial-metric",
+  "title": "Dial Metric",
+  "category": "metric",
+  "summary": "Numbers arranged along a giant arc dial whip into position; the hero number drops into a headline while the rest scatter out of focus.",
+  "description": "Five to nine numbers sit tangentially on a giant circular dial. After a brief wind-up, the arc springs briskly into place under an overhead indicator, the chosen hero number flies down to become the opening token of the headline, and the trailing phrase focuses in.",
+  "suitableFor": [
+    "Countdown or duration hooks ('Only 7 seconds to fall asleep')",
+    "Selecting one standout rank or value from a numeric sequence"
+  ],
+  "unsuitableFor": [
+    "Long numbers over 5 characters",
+    "Continuous numeric growth (use big-number)"
+  ],
+  "tags": ["metric", "dial", "countdown", "arc", "headline"],
+  "knobs": [
+    { "name": "SP", "description": "Angular spacing in degrees between adjacent dial numbers." },
+    { "name": "PRE_DEG", "description": "Reverse anticipation angle before the dial sweeps forward." },
+    { "name": "SWEEP_FROM", "description": "Starting sweep angle in degrees." },
+    { "name": "FLY", "description": "Duration in 30fps frames for the hero number to drop into the title slot." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft countdown-arc-scatter)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 8,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["nums", "hero", "title"],
+    "properties": {
+      "nums": {
+        "type": "array",
+        "minItems": 5,
+        "maxItems": 9,
+        "items": { "type": "string", "minLength": 1, "maxLength": 6 },
+        "description": "Ordered sequence of 5 to 9 dial numbers."
+      },
+      "hero": { "type": "integer", "minimum": 0, "maximum": 8, "description": "Zero-based index of the selected hero number." },
+      "title": { "type": "string", "minLength": 1, "maxLength": 32, "description": "Trailing headline phrase following the hero number." },
+      "note": { "type": "string", "maxLength": 56, "description": "Optional subtitle note beneath the headline." }
+    }
+  },
+  "textLimits": {
+    "nums[]": { "maxCharsEn": 5, "maxWordsEn": 1, "maxCharsZh": 4 },
+    "title": { "maxCharsEn": 24, "maxWordsEn": 4, "maxCharsZh": 8 },
+    "note": { "maxCharsEn": 44, "maxWordsEn": 8, "maxCharsZh": 20 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "nums": ["60", "45", "30", "20", "15", "10", "7", "5", "3"],
+      "hero": 6,
+      "title": "seconds to sleep",
+      "note": "The 4-7-8 breathing method"
+    },
+    "sentences": [
+      { "text": "With this breathing rhythm,", "start": 0.3, "end": 1.3 },
+      { "text": "you can drift off in seven seconds.", "start": 1.6, "end": 3.4 }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "$ref": "#/definitions/GateReport",
+  "definitions": {
+    "GateReport": {
+      "type": "object",
+      "properties": {
+        "pass": {
+          "type": "boolean"
+        },
+        "shotId": {
+          "type": "string"
+        },
+        "aspect": {
+          "type": "string",
+          "enum": [
+            "16:9",
+            "9:16"
+          ]
+        },
+        "contactSheetPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "framePaths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "momentsSec": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "problems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "defects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "severity": {
+                "type": "string",
+                "enum": [
+                  "fatal",
+                  "error",
+                  "warning"
+                ]
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "compile_error",
+                  "type_error",
+                  "sandbox_violation",
+                  "csp_blocked",
+                  "navigation_blocked",
+                  "render_error",
+                  "blank_frame",
+                  "static_video",
+                  "out_of_bounds",
+                  "subtitle_overlap",
+                  "occluded",
+                  "text_too_small",
+                  "low_contrast",
+                  "edge_crowding",
+                  "unreadable_duration",
+                  "stagnant_segment",
+                  "stage_text_leak",
+                  "measure_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "textQuote": {
+                "type": "string"
+              },
+              "gridCell": {
+                "type": "string",
+                "pattern": "^[A-F][1-6](?:-[A-F][1-6])?$",
+                "description": "6x6 contact-sheet grid cell coordinate, e.g. C3 or B2-D4"
+              },
+              "frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "timeSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "box": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "suggestedFix": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "severity",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "textSummary": {
+          "type": "string",
+          "description": "Self-contained plain-text defect report for non-vision LLM repair loops (e.g. DeepSeek)"
+        },
+        "measureError": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "pass",
+        "aspect",
+        "contactSheetPath",
+        "framePaths",
+        "momentsSec",
+        "problems",
+        "defects",
+        "textSummary"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

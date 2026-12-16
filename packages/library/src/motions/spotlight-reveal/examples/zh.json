@@ -1,0 +1,35 @@
+{
+  "seconds": 6.5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "spotlight-reveal",
+  "data": {
+    "word": "指数增长",
+    "kicker": "这种增长，有个名字",
+    "sub": "开头慢吞吞，后面快得吓人。"
+  },
+  "sentences": [
+    {
+      "text": "开头慢吞吞，后面快得吓人，",
+      "start": 0.4,
+      "end": 3.2
+    },
+    {
+      "text": "这就是指数增长。",
+      "start": 4.0,
+      "end": 5.6
+    }
+  ]
+}

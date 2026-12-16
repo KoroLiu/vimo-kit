@@ -1,0 +1,89 @@
+{
+  "id": "pixel-art",
+  "title": "Pixel Art",
+  "summary": "16-bit crisp pixel-art typography, palette-quantized nearest-neighbor raster shapes, notched sprite cards, and blinking cursor arrows.",
+  "description": "Authentic limited-palette 16-bit pixel art renderer that rasterizes shapes onto a low-resolution canvas, snaps every pixel to the nearest active palette swatch, and scales up with nearest-neighbor crispness alongside notched pixel frames and blinking sprite cursors.",
+  "source": "Original vimo-kit procedural pixel-art renderer and draw slots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#111A30",
+    "surface": "#273E56",
+    "ink": "#E7E3C5",
+    "muted": "#94A5AE",
+    "accent": "#EDBC73",
+    "accent2": "#52715A",
+    "accent3": "#95616A",
+    "font": "mono"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Limited-palette discrete pixel clusters with crisp stair-stepped nearest-neighbor scaling. Render graphics via palette quantization without anti-aliased smoothing. Keep small labels legible and avoid overlaying CRT scanlines.",
+  "pacing": "Reveal information along narration beats using crisp horizontal wipes and stepped cursor ticks; reach full clarity at progress 1.",
+  "doList": [
+    "Snap rasterized pixel graphics strictly to the active 7-color palette",
+    "Use notched 8px-stepped pixel card borders and square chart markers",
+    "Render SVG primitives with crispEdges and canvases with pixelated scaling"
+  ],
+  "dontList": [
+    "Do not add anti-aliased blur, smooth vector gradients, or CRT scanlines",
+    "Do not force game HUD clutter onto general explainer content"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 2,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "authentic crisp retro pixel art illustration using a strict limited color palette, discrete stair-stepped nearest-neighbor pixel clusters, and subtle ordered dithering",
+    "enforcePalette": true,
+    "forbidden": [
+      "anti-aliased blur",
+      "3D render",
+      "photorealistic",
+      "smooth vector gradients",
+      "CRT scanlines",
+      "background frame"
+    ],
+    "container": "Inside a notched pixel card or dark pixel stage slot with crisp stair-stepped edges and external labels",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": ["pixelize", "wipeleft"],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "card",
+    "graphic",
+    "emphasis",
+    "axis",
+    "point"
+  ],
+  "tags": ["pixel-art", "16-bit", "retro", "sprite", "mono", "dark"]
+}

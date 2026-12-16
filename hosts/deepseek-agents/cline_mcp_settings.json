@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "vimo-kit": {
+      "command": "npx",
+      "args": ["-y", "vimo-kit", "mcp"],
+      "env": {
+        "VIMO_MCP_INCLUDE_IMAGE": "false"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "doctor",
+        "catalog_list",
+        "catalog_describe",
+        "project_status",
+        "shot_check",
+        "shot_measure",
+        "shot_gate"
+      ]
+    }
+  }
+}

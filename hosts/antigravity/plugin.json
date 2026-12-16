@@ -1,0 +1,11 @@
+{
+  "name": "vimo-kit",
+  "author": {
+    "name": "vimo-kit contributors"
+  },
+  "homepage": "https://github.com/vimo-kit/vimo-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vimo-kit/vimo-kit.git"
+  }
+}

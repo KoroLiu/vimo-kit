@@ -1,0 +1,116 @@
+{
+  "id": "blueprint",
+  "title": "Blueprint",
+  "summary": "Cyanotype engineering drafting grid with plotter-paced strokes, dimension lines, and technical callouts.",
+  "description": "Orthographic cyanotype blueprint aesthetic featuring a fine-and-major drafting grid, constant-speed vector stroke tracing, center-out dimension lines with arrowheads, leader callouts, and an engineering title block.",
+  "source": "Original vimo-kit style inspired by cyanotype engineering drafting grammar",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#0D2A4A",
+    "surface": "#12365E",
+    "ink": "#E8F1FA",
+    "muted": "#8FB0CF",
+    "accent": "#FFD166",
+    "accent2": "#7FDBFF",
+    "accent3": "#FF6B6B",
+    "font": "mono"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Cyanotype engineering blueprint on deep Prussian blue drafting grid. Trace outlines at constant plotter speed without bounce: draw outer contours first, then internal structure, then center-out dimension lines and technical callouts. Keep dimensions and labels authentic rather than purely decorative.",
+  "pacing": "Outer contours trace linearly over 0.8-1.2s; internal details follow in 0.4-0.6s; dimension lines expand from center over 0.6s on key narration beats, followed by leader callouts.",
+  "doList": [
+    "Trace structural outlines at constant linear speed like a pen plotter",
+    "Pair key geometry with authentic dimension lines and a corner title block",
+    "Keep backgrounds quiet Prussian blue with crisp light-cyan and white drafting lines"
+  ],
+  "dontList": [
+    "Do not add bouncy springs, motion blur, or soft drop shadows",
+    "Do not clutter the canvas with meaningless decorative grid overlays",
+    "Do not use opaque 3D shading or warm earthy textures"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 500,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.6,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "linear",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "2D flat orthographic architectural cyanotype blueprint technical drawing rendered purely in crisp uniform white and light cyan technical lineart with dashed hidden lines and minimal translucent blueprint wash",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "metallic shading",
+      "heavy dark opaque fills",
+      "warm earthy colors",
+      "realistic cast shadows",
+      "blue paper background rectangle"
+    ],
+    "container": "Blueprint drafting grid canvas (dark cyanotype backdrop with white technical lineart, flanked by DimensionLine, BlueprintCallout, and TitleBlock)",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": ["scan-wipe", "wipeleft", "wipedown"],
+    "transitionSeconds": 0.4,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "BlueprintGrid",
+      "layer": "stage",
+      "usage": "Render inside an <svg> as the base cyanotype drafting grid with minor and major divisions."
+    },
+    {
+      "name": "BlueprintTrace",
+      "layer": "shape",
+      "usage": "Trace an SVG path at constant plotter speed; supports dashed hidden or center lines via dashArray."
+    },
+    {
+      "name": "DimensionLine",
+      "layer": "emphasis",
+      "usage": "Draw an engineering dimension line expanding from center with extension ticks, arrowheads, and rotated monospace measurement."
+    },
+    {
+      "name": "BlueprintCallout",
+      "layer": "foreground",
+      "usage": "Draw a leader line from an anchor ring to a horizontal landing shelf with a technical label."
+    },
+    {
+      "name": "TitleBlock",
+      "layer": "foreground",
+      "usage": "Place an engineering drawing title block in the bottom-right corner with drawing title and revision code."
+    }
+  ],
+  "tags": ["blueprint", "cyanotype", "engineering", "drafting", "technical", "wireframe", "plotter"]
+}

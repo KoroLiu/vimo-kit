@@ -1,0 +1,61 @@
+{
+  "id": "converge",
+  "title": "Multi-Source Converge",
+  "category": "structure-flow",
+  "summary": "Multiple input chips send glowing pulses along Bezier curves, then accelerate and merge into one unified outcome.",
+  "description": "Two to five source pills appear along one edge (left in landscape, top in portrait) connected by smooth cubic Bezier curves to a convergence hub. On the merge cue, all sources glide down their paths, shrink into the hub, trigger a ripple and pulse bounce, erase the trails, and reveal the unified result.",
+  "suitableFor": [
+    "Multiple causes converging into one outcome",
+    "Combining several inputs, streams, or ingredients into a single result"
+  ],
+  "unsuitableFor": [
+    "Diverging from one root into many branches (use structure-tree or hub-spoke)",
+    "More than 5 sources"
+  ],
+  "tags": ["structure", "flow", "converge", "merge", "bezier"],
+  "knobs": [
+    { "name": "DRAW", "description": "Duration in 30fps frames to draw the connecting Bezier curves." },
+    { "name": "CONV", "description": "Duration of the source convergence glide into the merge node." },
+    { "name": "SHRINK_AT", "description": "Normalized curve position where chips rapidly shrink into the hub." },
+    { "name": "ERASE", "description": "Frames to erase curves from origin after merge completes." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft bezier-source-converge-merge)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4.5,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["sources", "result"],
+    "properties": {
+      "sources": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 5,
+        "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+      },
+      "result": { "type": "string", "minLength": 1, "maxLength": 32 },
+      "resultNote": { "type": "string", "maxLength": 56 }
+    }
+  },
+  "textLimits": {
+    "sources[]": { "maxCharsEn": 18, "maxWordsEn": 3, "maxCharsZh": 8 },
+    "result": { "maxCharsEn": 24, "maxWordsEn": 4, "maxCharsZh": 10 },
+    "resultNote": { "maxCharsEn": 44, "maxWordsEn": 8, "maxCharsZh": 18 }
+  },
+  "example": {
+    "seconds": 5.5,
+    "data": {
+      "sources": ["Script", "Style Pack", "Voice TTS", "SFX"],
+      "result": "Final MP4",
+      "resultNote": "Rendered deterministically in one pass"
+    },
+    "sentences": [
+      { "text": "Script, style contract, voice narration, and sound effects", "start": 0.25, "end": 2.1 },
+      { "text": "all converge into one deterministic MP4.", "start": 2.4, "end": 4.9 }
+    ]
+  }
+}

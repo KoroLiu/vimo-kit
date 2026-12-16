@@ -1,0 +1,89 @@
+{
+  "id": "geometric-titles",
+  "title": "Geometric Titles",
+  "summary": "Mid-century bold geometric title sequence with raw paper grain, iris apertures, 30-degree slashes, and offset print lettering.",
+  "description": "Mid-century modernist cut-paper title sequence aesthetic featuring coarse silkscreen paper grain, dramatic circular iris apertures, 30-degree diagonal slashes, high-contrast hand-cut silhouettes, and misregistered offset headlines.",
+  "source": "Adapted from Lemo-Opuscar (MIT) mid-century geometric title sequence aesthetic into deterministic Remotion draw slots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#211F27",
+    "surface": "#413139",
+    "ink": "#F5D7B4",
+    "muted": "#BCC4BC",
+    "accent": "#E15E44",
+    "accent2": "#D99B32",
+    "accent3": "#F5D7B4",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Mid-century geometric cut-paper title sequence: coarse dark silkscreen paper ground, dramatic circular iris apertures alternating with 30-degree diagonal matte slashes, hand-cut silhouettes with bold offset registration ghosts, and keyhole-anchored slanted ribbons.",
+  "pacing": "Slice the frame cleanly with iris apertures and 30-degree diagonal mattes; reveal silhouettes through expanding circles; snap misregistered tilted headlines into place on the beat.",
+  "doList": [
+    "Use hand-cut rough polygon edges and 30-degree diagonal composition angles",
+    "Apply subtle per-character tilt and misregistered silkscreen ghost shadows on headlines",
+    "Keep silhouettes high-contrast with bold flat color blocking"
+  ],
+  "dontList": [
+    "Do not use smooth digital gradients, glossy metallic shading, or fine CAD hairlines",
+    "Do not add soft neon glow or modern UI cards"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 900,
+      "regularWeight": 550
+    },
+    "shape": {
+      "radiusScale": 0.1,
+      "strokeScale": 1.25,
+      "shadow": "hard",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": true,
+      "grain": true
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "mid-century modernist cut-paper graphic silhouette illustration with bold flat high-contrast angular shapes, crisp hand-cut rough paper edges, and tactile raw print grain",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "smooth digital gradients",
+      "glossy metallic shading",
+      "fine technical CAD lines",
+      "background frame"
+    ],
+    "container": "Primary dark silkscreen paper ground or diagonal matte viewport with high-contrast silhouettes and external titles",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": ["circleopen", "diagtl"],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": ["geometric", "titles", "mid-century", "cut-paper", "silkscreen", "dark"]
+}

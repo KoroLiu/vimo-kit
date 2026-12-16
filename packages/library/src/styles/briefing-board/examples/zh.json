@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "briefing-board",
+  "palette": {
+    "bg": "#F2EFE8",
+    "surface": "#FAF8F2",
+    "ink": "#23272E",
+    "muted": "#5E6570",
+    "accent": "#D33A21",
+    "accent2": "#1F4FC8",
+    "accent3": "#8F8B83",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "工程简报",
+    "headline": "结构载荷对比推演",
+    "sub": "珐琅白板、磁吸图卡与红蓝记号笔标注"
+  },
+  "sentences": [
+    {
+      "text": "物理珐琅白板与磁吸图卡清晰呈现结构载荷推导。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["结构载荷"]
+    }
+  ]
+}

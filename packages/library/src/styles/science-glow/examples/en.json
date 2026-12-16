@@ -1,0 +1,57 @@
+{
+  "id": "science-glow-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "science-glow",
+  "palette": {
+    "bg": "#050D1A",
+    "surface": "#142B40",
+    "ink": "#E8F2F2",
+    "muted": "#9DB7CC",
+    "accent": "#6DE6E1",
+    "accent2": "#EFCE8D",
+    "accent3": "#A9A0F4",
+    "font": "serif"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.8,
+      "shadow": "soft",
+      "card": "outline"
+    },
+    "tone": "dark",
+    "glow": 0.45,
+    "emphasis": "underline",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "eased",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "PHYSICS BRIEF",
+    "title": "Harmonic Superposition",
+    "subtitle": "Luminous dark-field curves reveal hidden structure."
+  },
+  "sentences": [
+    {
+      "text": "Controlled cyan light trails illuminate each harmonic component in dark space.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["cyan light trails"]
+    }
+  ]
+}

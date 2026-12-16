@@ -1,0 +1,27 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "converge",
+  "data": {
+    "sources": ["Script", "Style Pack", "Voice TTS", "SFX"],
+    "result": "Final MP4",
+    "resultNote": "Rendered deterministically in one pass"
+  },
+  "sentences": [
+    { "text": "Script, style contract, voice narration, and sound effects", "start": 0.25, "end": 2.1 },
+    { "text": "all converge into one deterministic MP4.", "start": 2.4, "end": 4.9 }
+  ]
+}

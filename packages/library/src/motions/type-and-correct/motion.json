@@ -1,0 +1,61 @@
+{
+  "id": "type-and-correct",
+  "title": "Type & Correct",
+  "category": "compare-turn",
+  "summary": "Types a common misconception character by character, pauses to blink, backspaces the wrong ending, and decisively retypes the truth with a highlight sweep.",
+  "description": "Renders a live typing cursor that spells out a shared stem plus a wrong assumption, pauses with blinking hesitation, rapidly backspaces the misconception on the second sentence cue, retypes the corrected ending faster, and sweeps an accent highlight under the corrected phrase.",
+  "suitableFor": [
+    "Correcting misconceptions ('You think it takes 1,000 folds -> 42 folds is enough')",
+    "Playful self-correction hooks and myth-busting"
+  ],
+  "unsuitableFor": [
+    "Multi-line paragraphs (designed for a single punchy line)",
+    "Statements without a shared prefix stem"
+  ],
+  "tags": ["compare", "typewriter", "correction", "myth-bust", "text"],
+  "knobs": [
+    { "name": "PER1", "description": "Frames per character during the initial hesitant typing pass." },
+    { "name": "HESITATE", "description": "Pause frames with blinking cursor before backspacing." },
+    { "name": "PERD", "description": "Frames per character during backspacing." },
+    { "name": "PER2", "description": "Frames per character during the decisive retype pass." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft typewriter-error-retype)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["keep", "wrong", "right"],
+    "properties": {
+      "lead": { "type": "string", "maxLength": 48, "description": "Optional muted kicker line above the typed sentence." },
+      "keep": { "type": "string", "maxLength": 36, "description": "Shared prefix kept across both versions." },
+      "wrong": { "type": "string", "minLength": 1, "maxLength": 36, "description": "Initial misconception suffix that gets backspaced." },
+      "right": { "type": "string", "minLength": 1, "maxLength": 36, "description": "Corrected suffix typed decisively." },
+      "mark": { "type": "string", "maxLength": 24, "description": "Optional substring within 'right' to highlight." }
+    }
+  },
+  "textLimits": {
+    "lead": { "maxCharsEn": 38, "maxWordsEn": 7, "maxCharsZh": 16 },
+    "keep": { "maxCharsEn": 24, "maxWordsEn": 4, "maxCharsZh": 10 },
+    "wrong": { "maxCharsEn": 24, "maxWordsEn": 4, "maxCharsZh": 10 },
+    "right": { "maxCharsEn": 24, "maxWordsEn": 4, "maxCharsZh": 10 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "lead": "Folding paper to the Moon",
+      "keep": "It takes ",
+      "wrong": "1,000,000 folds",
+      "right": "only 42 folds",
+      "mark": "42 folds"
+    },
+    "sentences": [
+      { "text": "You might think it takes a million folds to reach the Moon.", "start": 0.25, "end": 2.3 },
+      { "text": "Actually, forty-two folds is enough.", "start": 2.6, "end": 4.5 }
+    ]
+  }
+}

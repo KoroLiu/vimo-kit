@@ -1,0 +1,8 @@
+{
+  "id": "retro-crt",
+  "title": "Retro CRT",
+  "effectKind": "hero-post-fx",
+  "summary": "Full broadcast CRT stack combining dense scanlines, chromatic aberration, analog static noise, and deep corner vignette.",
+  "tags": ["post-fx", "hero", "crt", "retro", "broadcast", "webgl"],
+  "aspects": ["16:9", "9:16"]
+}

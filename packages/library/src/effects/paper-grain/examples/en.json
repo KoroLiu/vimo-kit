@@ -1,0 +1,10 @@
+{
+  "effectId": "paper-grain",
+  "language": "en",
+  "label": "Editorial Paper Texture",
+  "props": {
+    "amount": 0.12,
+    "folds": 0.1,
+    "crumples": 0.1
+  }
+}

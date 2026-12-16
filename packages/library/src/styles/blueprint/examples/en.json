@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "blueprint",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#0D2A4A",
+    "surface": "#12365E",
+    "ink": "#E8F1FA",
+    "muted": "#8FB0CF",
+    "accent": "#FFD166",
+    "accent2": "#7FDBFF",
+    "accent3": "#FF6B6B",
+    "font": "mono"
+  },
+  "data": {
+    "kicker": "DWG NO. 04-A · SCALE 1:10",
+    "headline": "STRUCTURAL LOAD PATH",
+    "sub": "Orthographic cyanotype drafting with constant-speed plotter lines"
+  },
+  "sentences": [
+    {
+      "text": "Every load-bearing joint is traced at constant plotter speed before dimensions lock in.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["plotter speed", "dimensions"]
+    }
+  ]
+}

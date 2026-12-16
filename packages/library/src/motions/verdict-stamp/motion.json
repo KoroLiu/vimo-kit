@@ -1,0 +1,52 @@
+{
+  "id": "verdict-stamp",
+  "title": "Verdict Stamp",
+  "category": "evidence-outro",
+  "summary": "Introduces a claim or premise, then slams a bold rubber-stamp verdict onto the frame with camera shake and spring bounce.",
+  "description": "Fades in a clear lead statement at the top of the frame. On the second narration cue, a bold stamped verdict drops from 2.6x scale with spring bounce and brief screen shake, dimming the lead so the verdict commands the frame.",
+  "suitableFor": [
+    "Fact-check verdicts ('MYTH', 'VERIFIED', 'BUSTED', 'CONFIRMED')",
+    "Punchy closing judgments and one-word conclusions"
+  ],
+  "unsuitableFor": [
+    "Nuanced multi-sentence explanations (use quote-explain)",
+    "Long stamp phrases over 3 words"
+  ],
+  "tags": ["outro", "verdict", "stamp", "conclusion", "evidence"],
+  "knobs": [
+    { "name": "STAMP_SPRING", "description": "Spring stiffness and damping for the stamp slam." },
+    { "name": "SHAKE_FRAMES", "description": "Number of impact shake frames after the stamp lands." },
+    { "name": "LEAD_DIM", "description": "Residual opacity of the lead statement after the stamp hits." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 2,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["lead", "stamp"],
+    "properties": {
+      "lead": { "type": "string", "minLength": 1, "maxLength": 72, "description": "Premise or claim shown above the stamp." },
+      "stamp": { "type": "string", "minLength": 1, "maxLength": 24, "description": "Short bold verdict stamped onto the frame." }
+    }
+  },
+  "textLimits": {
+    "lead": { "maxCharsEn": 56, "maxWordsEn": 10, "maxCharsZh": 20 },
+    "stamp": { "maxCharsEn": 16, "maxWordsEn": 2, "maxCharsZh": 6 }
+  },
+  "example": {
+    "seconds": 4,
+    "data": {
+      "lead": "Does sugar actually make kids hyperactive?",
+      "stamp": "MYTH"
+    },
+    "sentences": [
+      { "text": "Does sugar really make kids hyperactive?", "start": 0.2, "end": 1.6 },
+      { "text": "Double-blind trials say it is a myth.", "start": 1.8, "end": 3.5 }
+    ]
+  }
+}

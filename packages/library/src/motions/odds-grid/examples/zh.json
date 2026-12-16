@@ -1,0 +1,41 @@
+{
+  "seconds": 7,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "odds-grid",
+  "data": {
+    "total": 17721088,
+    "label": "双色球头奖",
+    "result": "1772万分之一",
+    "note": "比被雷劈中还难"
+  },
+  "sentences": [
+    {
+      "text": "买一注双色球，",
+      "start": 0.3,
+      "end": 1.6
+    },
+    {
+      "text": "中头奖的只有这一个，",
+      "start": 1.9,
+      "end": 3.6
+    },
+    {
+      "text": "而这样的画面要铺六万多屏。",
+      "start": 3.9,
+      "end": 6.4
+    }
+  ]
+}

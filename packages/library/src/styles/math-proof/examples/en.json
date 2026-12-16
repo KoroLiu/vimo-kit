@@ -1,0 +1,57 @@
+{
+  "id": "math-proof-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "math-proof",
+  "palette": {
+    "bg": "#10161E",
+    "surface": "#26323D",
+    "ink": "#F6F2E8",
+    "muted": "#A4B2BA",
+    "accent": "#F9BE62",
+    "accent2": "#68D6C8",
+    "accent3": "#BC9EE1",
+    "font": "serif"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 2,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "linear",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "THEOREM 01",
+    "title": "Conditional Probability",
+    "subtitle": "Restricting the sample space updates the denominator."
+  },
+  "sentences": [
+    {
+      "text": "When we restrict the scope, the active denominator shrinks to the cyan frame.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["cyan frame"]
+    }
+  ]
+}

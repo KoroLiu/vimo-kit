@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "technical-cutaway",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#F5EAD1",
+    "surface": "#DFCEAA",
+    "ink": "#303E47",
+    "muted": "#615E5A",
+    "accent": "#C36A42",
+    "accent2": "#639A85",
+    "accent3": "#303E47",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "FIG. 02 · RATIO 3:1",
+    "headline": "ESCAPEMENT GEAR TRAIN",
+    "sub": "Color-coded orthographic mechanism with tone-on-tone outlines"
+  },
+  "sentences": [
+    {
+      "text": "Adjacent involute gears mesh along tangent pitch circles at an exact inverse tooth ratio.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["involute gears", "pitch circles"]
+    }
+  ]
+}

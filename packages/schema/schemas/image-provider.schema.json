@@ -1,0 +1,67 @@
+{
+  "$ref": "#/definitions/ImageProviderConfig",
+  "definitions": {
+    "ImageProviderConfig": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "import"
+            },
+            "assetsDir": {
+              "type": "string",
+              "minLength": 1,
+              "default": "assets"
+            }
+          },
+          "required": [
+            "provider"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "openai-compatible"
+            },
+            "baseUrl": {
+              "type": "string",
+              "format": "uri"
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1
+            },
+            "apiKeyEnv": {
+              "type": "string",
+              "minLength": 1,
+              "default": "OPENAI_API_KEY"
+            },
+            "size": {
+              "type": "string",
+              "minLength": 3
+            },
+            "allowedHosts": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "provider",
+            "baseUrl",
+            "model"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

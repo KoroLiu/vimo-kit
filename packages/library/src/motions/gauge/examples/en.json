@@ -1,0 +1,30 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "gauge",
+  "data": {
+    "title": "Vital Signs Check",
+    "gauges": [
+      { "name": "Systolic BP", "value": 128, "max": 200, "unit": "mmHg" },
+      { "name": "Heart Rate", "value": 72, "max": 180, "unit": "bpm" },
+      { "name": "Blood Oxygen", "value": 98, "max": 100, "unit": "%" }
+    ]
+  },
+  "sentences": [
+    { "text": "Let us run a quick vitals check:", "start": 0.3, "end": 1.4 },
+    { "text": "Blood pressure 128, heart rate 72, oxygen 98 percent.", "start": 1.6, "end": 4.0 }
+  ]
+}

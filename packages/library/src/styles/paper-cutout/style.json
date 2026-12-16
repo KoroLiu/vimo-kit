@@ -1,0 +1,107 @@
+{
+  "id": "paper-cutout",
+  "title": "Paper Cutout",
+  "summary": "Traditional folk paper-cut silhouettes with symmetrical openwork rosettes, paper bridges, and layered drop shadows.",
+  "description": "Folk paper-cut craft rendered from dyed fibrous paper sheets featuring symmetrical radial rosette cutouts, connecting paper bridges, knife-cut tilted letterforms with cast paper shadows, and stepped 12fps motion.",
+  "source": "Original procedural Canvas paper texture and SVG symmetrical paper-cut rosette implementation.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F5EAD4",
+    "surface": "#E7D8BC",
+    "ink": "#871D29",
+    "muted": "#7D5144",
+    "accent": "#AE1B26",
+    "accent2": "#CA3A3F",
+    "accent3": "#BD955C",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Carve every silhouette, rosette, and headline as if cut from a single flat dyed red paper sheet over warm cream fibrous paper. Preserve crisp knife-cut edges, radial symmetry, connecting paper bridges, and subtle cast drop shadows without mixed-media photos.",
+  "pacing": "Start with the dyed paper frame and primary motifs visible; unfold cutout panels and emphasis rosettes cleanly in 12fps stepped rhythm.",
+  "doList": [
+    "Keep cutouts unified in dyed paper tones with crisp knife-cut silhouettes",
+    "Include connecting paper bridges and symmetrical radial rosette accents",
+    "Cast subtle crisp drop shadows onto the warm cream paper ground"
+  ],
+  "dontList": [
+    "Avoid glossy 3D shading, smooth airbrush gradients, or photographic collage elements",
+    "Avoid floating disconnected fragments without paper-cut logic"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.1,
+      "shadow": "hard",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "stepped12",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "traditional Chinese folk paper-cut craft carved from a single flat dyed sheet with crisp knife-cut silhouettes, symmetrical openwork cutouts, and clean connecting paper bridges",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "glossy shading",
+      "soft airbrush gradients",
+      "multi-material photo collage",
+      "background paper sheet"
+    ],
+    "container": "Openwork paper-cut frame or warm fibrous cream paper stage with multiply blend mode",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "circleopen",
+      "dissolve"
+    ],
+    "transitionSeconds": 0.45,
+    "postFx": [
+      "grain",
+      "warm"
+    ],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "paper-cut",
+    "folk-craft",
+    "rosette",
+    "stepped12",
+    "light"
+  ]
+}

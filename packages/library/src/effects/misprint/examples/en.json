@@ -1,0 +1,10 @@
+{
+  "effectId": "misprint",
+  "language": "en",
+  "label": "Risograph Print Shift",
+  "props": {
+    "paperAmount": 0.14,
+    "chromaticAmount": 5,
+    "noiseAmount": 0.05
+  }
+}

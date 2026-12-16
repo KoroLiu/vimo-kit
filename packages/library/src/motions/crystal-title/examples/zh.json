@@ -1,0 +1,29 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "crystal-title",
+  "data": {
+    "title": "暗物质",
+    "note": "宇宙里看不见的那 85%"
+  },
+  "sentences": [
+    {
+      "text": "有一种东西，占了宇宙物质的八成五。",
+      "start": 0.3,
+      "end": 2.8
+    }
+  ]
+}

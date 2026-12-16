@@ -1,0 +1,167 @@
+{
+  "id": "odds-grid",
+  "title": "Odds Grid",
+  "category": "chart",
+  "summary": "A field of dots waves in, one dot lights up, then the camera zooms out to reveal thousands of screens and the 1-in-N odds.",
+  "description": "Visualizes tiny probabilities ('1 in N'). A dense dot matrix ripples onto the screen, then on the second cue a single dot illuminates with a pulsing beacon while all other dots dim. When total exceeds a single screen, the third cue pulls the camera back to reveal a 5x5 mosaic of identical screens, counting up how many screens are needed before popping in the final odds headline and optional takeaway badge.",
+  "suitableFor": [
+    "Rare odds such as lottery jackpots, rare diseases, or extreme edge cases ('1 in N')",
+    "Making abstractly huge denominators feel visceral and tangible",
+    "Shots with 2 to 3 sentence cues lasting 5 seconds or longer"
+  ],
+  "unsuitableFor": [
+    "Common probabilities like 30% or 50% (lighting a single dot misrepresents the ratio)",
+    "Comparing two different probabilities side by side",
+    "Very short shots under 4 seconds where the three beats cannot breathe"
+  ],
+  "tags": [
+    "probability",
+    "odds",
+    "dots",
+    "scale",
+    "data",
+    "matrix"
+  ],
+  "knobs": [
+    {
+      "name": "COLS_TALL",
+      "description": "Maximum dot columns per screen in 9:16 portrait layout"
+    },
+    {
+      "name": "ROWS_TALL",
+      "description": "Maximum dot rows per screen in 9:16 portrait layout"
+    },
+    {
+      "name": "COLS_WIDE",
+      "description": "Maximum dot columns per screen in 16:9 landscape layout"
+    },
+    {
+      "name": "ROWS_WIDE",
+      "description": "Maximum dot rows per screen in 16:9 landscape layout"
+    },
+    {
+      "name": "DOT_WAVE_SECONDS",
+      "description": "Duration for the diagonal dot entrance wave across the matrix"
+    },
+    {
+      "name": "LIGHT_AT_FALLBACK_SECONDS",
+      "description": "Fallback time to illuminate the single dot when only one sentence cue is provided"
+    },
+    {
+      "name": "LIGHT_SPRING",
+      "description": "Spring config for the illuminated dot pop"
+    },
+    {
+      "name": "DIM_OPACITY",
+      "description": "Opacity of unlit dots after the single winner lights up"
+    },
+    {
+      "name": "RING_PERIOD_SECONDS",
+      "description": "Loop period in seconds for the expanding radar ring around the lit dot"
+    },
+    {
+      "name": "PULL_GAP_SECONDS",
+      "description": "Fallback delay after lighting before zooming out when no third cue exists"
+    },
+    {
+      "name": "PULL_SECONDS",
+      "description": "Duration of the zoom-out transition into the multi-screen mosaic"
+    },
+    {
+      "name": "PULL_SCALE",
+      "description": "Scale of the original screen after zooming out"
+    },
+    {
+      "name": "BLOCKS",
+      "description": "Number of mosaic blocks per row and column when zoomed out"
+    },
+    {
+      "name": "RESULT_SPRING",
+      "description": "Spring config for the final odds headline pop-in"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 4,
+  "maxSeconds": 20,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "total",
+      "label"
+    ],
+    "properties": {
+      "total": {
+        "type": "number",
+        "minimum": 2,
+        "description": "Denominator N in '1 in N' (e.g. 17721088)"
+      },
+      "label": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40,
+        "description": "Top header naming the event or probability"
+      },
+      "result": {
+        "type": "string",
+        "maxLength": 24,
+        "description": "Optional custom hero odds text; defaults to '1 in <compact total>'"
+      },
+      "note": {
+        "type": "string",
+        "maxLength": 40,
+        "description": "Optional takeaway pill beneath the odds headline"
+      }
+    }
+  },
+  "textLimits": {
+    "label": {
+      "maxCharsEn": 40,
+      "maxWordsEn": 6,
+      "maxCharsZh": 14
+    },
+    "result": {
+      "maxCharsEn": 24,
+      "maxWordsEn": 4,
+      "maxCharsZh": 10
+    },
+    "note": {
+      "maxCharsEn": 40,
+      "maxWordsEn": 7,
+      "maxCharsZh": 14
+    }
+  },
+  "example": {
+    "seconds": 7,
+    "data": {
+      "total": 17721088,
+      "label": "Lottery Jackpot Odds",
+      "result": "1 in 17.7M",
+      "note": "Harder than being struck by lightning"
+    },
+    "sentences": [
+      {
+        "text": "Buy a single lottery ticket.",
+        "start": 0.3,
+        "end": 1.6
+      },
+      {
+        "text": "Only one dot out of all of these is the jackpot winner.",
+        "start": 1.9,
+        "end": 3.6
+      },
+      {
+        "text": "And it takes over forty-nine thousand screens like this to hold them all.",
+        "start": 3.9,
+        "end": 6.4
+      }
+    ]
+  }
+}

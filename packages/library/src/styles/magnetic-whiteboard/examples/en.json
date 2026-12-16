@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "magnetic-whiteboard",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#EFEEE8",
+    "surface": "#FAFAF6",
+    "ink": "#252B30",
+    "muted": "#646C72",
+    "accent": "#BA573B",
+    "accent2": "#285B9D",
+    "accent3": "#49734F",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "SYSTEM MODEL",
+    "headline": "Why Orbital Clocks Drift Faster",
+    "sub": "Tracing relativistic time dilation step by step on a dry-erase board"
+  },
+  "sentences": [
+    {
+      "text": "Why orbital clocks drift faster than clocks on the ground.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["orbital clocks"]
+    }
+  ]
+}

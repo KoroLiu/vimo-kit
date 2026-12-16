@@ -1,0 +1,35 @@
+{
+  "seconds": 6.5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "spotlight-reveal",
+  "data": {
+    "word": "EXPONENTIAL",
+    "kicker": "THIS PATTERN HAS A NAME",
+    "sub": "Deceptively slow at first, then suddenly unstoppable."
+  },
+  "sentences": [
+    {
+      "text": "Deceptively slow at first, then suddenly unstoppable.",
+      "start": 0.4,
+      "end": 3.4
+    },
+    {
+      "text": "That is exponential growth.",
+      "start": 4.0,
+      "end": 5.8
+    }
+  ]
+}

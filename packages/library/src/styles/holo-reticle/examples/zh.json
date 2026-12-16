@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "holo-reticle",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#101F2B",
+    "surface": "#223D50",
+    "ink": "#E6F7FD",
+    "muted": "#BCC4BC",
+    "accent": "#7AE0DB",
+    "accent2": "#6DA6CB",
+    "accent3": "#E6F7FD",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "全息遥测 // 系统在线",
+    "headline": "轨道矢量扫描",
+    "sub": "全息断弧刻度环与悬浮三维线框光带"
+  },
+  "sentences": [
+    {
+      "text": "扫描光带自下而上显影悬浮线框，遥测面板同步滚数锁定关键读数。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["扫描光带", "遥测面板"]
+    }
+  ]
+}

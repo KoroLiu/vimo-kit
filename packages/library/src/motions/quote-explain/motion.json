@@ -1,0 +1,86 @@
+{
+  "id": "quote-explain",
+  "title": "Quote & Explain",
+  "category": "evidence-outro",
+  "summary": "Document excerpt parks to the side while takeaway pills deal in, highlighting cited source lines and linking them with leader curves.",
+  "description": "Displays a primary source excerpt (paper abstract, clause, or quote) centered, then smoothly parks and scales it to the left (or top in portrait) with gentle scroll. Up to 3 takeaway pills pop in on narration cues while a highlighter sweeps the cited line and draws a Bezier connector.",
+  "suitableFor": [
+    "Breaking down a research abstract, legal clause, or historical quote",
+    "Showing how specific takeaways trace directly back to source text"
+  ],
+  "unsuitableFor": [
+    "More than 3 takeaway pills per shot",
+    "Pure numeric comparisons without source text"
+  ],
+  "tags": ["evidence", "quote", "document", "annotation", "explain"],
+  "knobs": [
+    { "name": "PARK", "description": "Duration in 30fps frames to slide and scale the source document aside." },
+    { "name": "SCROLL", "description": "Gentle auto-scroll pixels per frame across tall source documents." },
+    { "name": "DEAL", "description": "OutBack pop-in duration for each takeaway pill." },
+    { "name": "MARK", "description": "Highlighter sweep and leader-curve draw duration." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft doc-park-left-pill-deal)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4.5,
+  "maxSeconds": 12,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["lines", "points"],
+    "properties": {
+      "source": { "type": "string", "maxLength": 64, "description": "Optional citation footer at the bottom of the source card." },
+      "lines": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 9,
+        "items": { "type": "string", "minLength": 1, "maxLength": 72 },
+        "description": "Lines of the source quote or excerpt."
+      },
+      "points": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text"],
+          "properties": {
+            "text": { "type": "string", "minLength": 1, "maxLength": 44 },
+            "ref": { "type": "integer", "minimum": 0, "maximum": 8, "description": "Zero-based line index highlighted in the source card." },
+            "note": { "type": "string", "maxLength": 64 }
+          }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "source": { "maxCharsEn": 48, "maxWordsEn": 8, "maxCharsZh": 24 },
+    "lines[]": { "maxCharsEn": 52, "maxWordsEn": 9, "maxCharsZh": 22 },
+    "points[].text": { "maxCharsEn": 32, "maxWordsEn": 6, "maxCharsZh": 14 },
+    "points[].note": { "maxCharsEn": 48, "maxWordsEn": 8, "maxCharsZh": 20 }
+  },
+  "example": {
+    "seconds": 6.5,
+    "data": {
+      "source": "Journal of Sleep Research, 2024",
+      "lines": [
+        "Across 1,240 adult participants monitored over 12 weeks,",
+        "consistent wake times outperformed total sleep duration",
+        "as a predictor of daytime cognitive alertness.",
+        "Even a 90-minute weekend shift delayed melatonin onset."
+      ],
+      "points": [
+        { "text": "Regularity beats raw hours", "ref": 1, "note": "Consistent wake time was the #1 signal" },
+        { "text": "Weekend sleep-ins backfire", "ref": 3, "note": "A 90-minute drift shifts circadian rhythm" }
+      ]
+    },
+    "sentences": [
+      { "text": "A twelve-week sleep study tracked over twelve hundred adults.", "start": 0.25, "end": 2.0 },
+      { "text": "First, waking at the same time mattered more than total hours.", "start": 2.2, "end": 4.2 },
+      { "text": "Second, sleeping in on weekends delayed melatonin onset.", "start": 4.4, "end": 6.2 }
+    ]
+  }
+}

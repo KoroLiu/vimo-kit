@@ -1,0 +1,12 @@
+{
+  "id": "whip-pan",
+  "title": "Whip Pan",
+  "effectKind": "transition",
+  "summary": "Fast horizontal whip-slide to the left for energetic topic switches and parallel cuts.",
+  "tags": ["transition", "whip", "fast", "slide", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "xfade": "slideleft",
+    "durationMultiplier": 0.6
+  }
+}

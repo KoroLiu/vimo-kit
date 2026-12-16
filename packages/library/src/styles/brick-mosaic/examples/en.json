@@ -1,0 +1,32 @@
+{
+  "id": "brick-mosaic-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "brick-mosaic",
+  "palette": {
+    "bg": "#F4E8CB",
+    "surface": "#EBCB90",
+    "ink": "#292B36",
+    "muted": "#615E5A",
+    "accent": "#E34432",
+    "accent2": "#2985AD",
+    "accent3": "#292B36",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "SNAP TOGETHER",
+    "subtitle": "Modular interlocking brick architecture"
+  },
+  "sentences": [
+    {
+      "text": "Complex systems become clear when stacked brick by brick.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["brick by brick"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "teardown-callout",
+  "palette": {
+    "bg": "#101216",
+    "surface": "#303339",
+    "ink": "#F1EBDF",
+    "muted": "#A3A5A6",
+    "accent": "#F0734E",
+    "accent2": "#487E72",
+    "accent3": "#C99D61",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "ASSEMBLY SPEC",
+    "headline": "Exploded Mechanical Teardown",
+    "sub": "Layered tolerances tracked by projected leader pins"
+  },
+  "sentences": [
+    {
+      "text": "Every machined assembly separates along precision guide pins.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["guide pins"]
+    }
+  ]
+}

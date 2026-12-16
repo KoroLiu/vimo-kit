@@ -1,0 +1,58 @@
+{
+  "id": "big-number",
+  "title": "Big Number",
+  "category": "metric",
+  "summary": "Hero metric roll-up that lands on the spoken beat and pops a conclusion badge.",
+  "description": "A single large numeral counts up smoothly beneath a kicker label, locking into place on the narration cue before revealing an emphasized conclusion note.",
+  "suitableFor": [
+    "Highlighting a single key statistic, multiplier, or percentage",
+    "Syncing a numerical reveal with a spoken narration beat"
+  ],
+  "unsuitableFor": [
+    "Comparing multiple numbers side by side",
+    "Metrics without a concrete verified figure"
+  ],
+  "tags": ["metric", "number", "count-up", "reveal"],
+  "knobs": [
+    { "name": "ROLL_MAX_SECONDS", "description": "Maximum duration of the numeric count-up roll." },
+    { "name": "ROLL_SENTENCE_SHARE", "description": "Fraction of the first sentence elapsed when the number locks." },
+    { "name": "NOTE_SPRING", "description": "Spring config driving the conclusion badge pop-in." },
+    { "name": "DRIFT_PX", "description": "Subtle vertical drift across the full shot so the frame stays alive." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 2,
+  "maxSeconds": 20,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["value", "label"],
+    "properties": {
+      "value": { "type": "number", "description": "Target numeric value to roll up to." },
+      "unit": { "type": "string", "maxLength": 16, "description": "Optional unit suffix such as x, %, or M." },
+      "label": { "type": "string", "minLength": 1, "maxLength": 64, "description": "Short descriptive kicker above the numeral." },
+      "note": { "type": "string", "maxLength": 56, "description": "Optional conclusion badge revealed after the number locks." }
+    }
+  },
+  "textLimits": {
+    "label": { "maxCharsEn": 48, "maxWordsEn": 8, "maxCharsZh": 16 },
+    "unit": { "maxCharsEn": 12, "maxWordsEn": 2, "maxCharsZh": 6 },
+    "note": { "maxCharsEn": 44, "maxWordsEn": 8, "maxCharsZh": 14 }
+  },
+  "example": {
+    "seconds": 4,
+    "data": {
+      "value": 5.5,
+      "unit": "x",
+      "label": "BLUE LIGHT SCATTERS MORE THAN RED",
+      "note": "That is why the sky looks blue"
+    },
+    "sentences": [
+      { "text": "Short-wavelength blue light scatters in air", "start": 0.3, "end": 1.85 },
+      { "text": "more than five times as strongly as red.", "start": 2.0, "end": 3.5 }
+    ]
+  }
+}

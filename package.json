@@ -1,0 +1,107 @@
+{
+  "name": "vimo-kit",
+  "version": "0.1.0",
+  "description": "Agent-native programmatic video toolkit with Remotion rendering engine, deterministic quality gates, bilingual subtitles, and 35 visual styles.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "vimo": "./packages/cli/dist/index.js",
+    "vimo-kit": "./packages/cli/dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./packages/engine/dist/index.d.ts",
+      "import": "./packages/engine/dist/index.js"
+    },
+    "./schema": {
+      "types": "./packages/schema/dist/index.d.ts",
+      "import": "./packages/schema/dist/index.js"
+    },
+    "./runtime": {
+      "types": "./packages/runtime/dist/index.d.ts",
+      "import": "./packages/runtime/dist/index.js"
+    },
+    "./runtime/public": {
+      "types": "./packages/runtime/dist/public.d.ts",
+      "import": "./packages/runtime/dist/public.js"
+    },
+    "./engine": {
+      "types": "./packages/engine/dist/index.d.ts",
+      "import": "./packages/engine/dist/index.js"
+    },
+    "./mcp": {
+      "types": "./packages/mcp/dist/index.d.ts",
+      "import": "./packages/mcp/dist/index.js"
+    },
+    "./cli": {
+      "types": "./packages/cli/dist/index.d.ts",
+      "import": "./packages/cli/dist/index.js"
+    }
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "files": [
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSES/",
+    "README.md",
+    "README.zh-CN.md",
+    "AGENTS.md",
+    "tsconfig.base.json",
+    "packages/schema/package.json",
+    "packages/schema/dist/",
+    "packages/schema/schemas/",
+    "packages/runtime/package.json",
+    "packages/runtime/dist/",
+    "packages/runtime/generated/",
+    "packages/library/package.json",
+    "packages/library/src/",
+    "packages/engine/package.json",
+    "packages/engine/dist/",
+    "packages/cli/package.json",
+    "packages/cli/dist/",
+    "packages/mcp/package.json",
+    "packages/mcp/dist/",
+    "hosts/",
+    "examples/",
+    "tools/gen-registry.mjs"
+  ],
+  "scripts": {
+    "gen": "node tools/gen-registry.mjs",
+    "gen:check": "node tools/gen-registry.mjs --check",
+    "build:schema": "npm --workspace @vimo-kit/schema run build",
+    "build:runtime": "npm --workspace @vimo-kit/runtime run build",
+    "build:engine": "npm --workspace @vimo-kit/engine run build",
+    "build:mcp": "npm --workspace @vimo-kit/mcp run build",
+    "build:cli": "npm --workspace @vimo-kit/cli run build",
+    "build": "npm run gen && npm run build:schema && npm run build:runtime && npm run build:engine && npm run build:mcp && npm run build:cli && node tools/rewrite-workspace-imports.mjs",
+    "typecheck": "tsc -p packages/schema/tsconfig.json --noEmit && tsc -p packages/runtime/tsconfig.json --noEmit && tsc -p packages/library/tsconfig.json --noEmit && tsc -p packages/engine/tsconfig.json --noEmit && tsc -p packages/mcp/tsconfig.json --noEmit && tsc -p packages/cli/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/effects": "4.0.539",
+    "@remotion/fonts": "4.0.539",
+    "@remotion/motion-blur": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "p5.brush": "3.0.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.539",
+    "roughjs": "4.6.6",
+    "typescript": "5.9.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "ts-morph": "^25.0.1",
+    "zod-to-json-schema": "^3.24.5"
+  }
+}

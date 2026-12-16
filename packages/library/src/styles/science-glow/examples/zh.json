@@ -1,0 +1,57 @@
+{
+  "id": "science-glow-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "science-glow",
+  "palette": {
+    "bg": "#050D1A",
+    "surface": "#142B40",
+    "ink": "#E8F2F2",
+    "muted": "#9DB7CC",
+    "accent": "#6DE6E1",
+    "accent2": "#EFCE8D",
+    "accent3": "#A9A0F4",
+    "font": "serif"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.8,
+      "shadow": "soft",
+      "card": "outline"
+    },
+    "tone": "dark",
+    "glow": 0.45,
+    "emphasis": "underline",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "eased",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "科学可视化",
+    "title": "谐波叠加原理",
+    "subtitle": "深蓝暗场与柔和光轨，清晰揭示数据关系。"
+  },
+  "sentences": [
+    {
+      "text": "深蓝暗场中，青色数据光轨依次点亮每个关键节点。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["青色数据光轨"]
+    }
+  ]
+}

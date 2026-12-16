@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "isometric-papercraft",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#E7DDC9",
+    "surface": "#FBF4E4",
+    "ink": "#292C27",
+    "muted": "#655E52",
+    "accent": "#A44832",
+    "accent2": "#38695B",
+    "accent3": "#C2984E",
+    "font": "serif"
+  },
+  "data": {
+    "kicker": "URBAN CUTAWAY",
+    "headline": "Inside a Folded Transit Hub",
+    "sub": "Unfolding three isometric levels of concourse, platform, and tunnel"
+  },
+  "sentences": [
+    {
+      "text": "Unfold the paper shell to see how commuters flow through three underground levels.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["paper shell"]
+    }
+  ]
+}

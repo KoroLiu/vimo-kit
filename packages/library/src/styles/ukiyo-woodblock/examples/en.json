@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "ukiyo-woodblock",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#EFE0BE",
+    "surface": "#FFF4D8",
+    "ink": "#272A35",
+    "muted": "#776E5F",
+    "accent": "#234572",
+    "accent2": "#7496B1",
+    "accent3": "#B24B37",
+    "font": "serif"
+  },
+  "data": {
+    "kicker": "CRAFT ARCHIVE",
+    "headline": "Carving Depth From Flat Pigment",
+    "sub": "Keyblock ink, Prussian blue bokashi, and reserved washi white"
+  },
+  "sentences": [
+    {
+      "text": "How four flat woodblock plates create the illusion of roaring ocean depth.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["woodblock plates"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "type-and-correct",
+  "data": {
+    "lead": "一张纸对折到月球",
+    "keep": "需要折 ",
+    "wrong": "一百万次",
+    "right": "42 次就够",
+    "mark": "42 次"
+  },
+  "sentences": [
+    { "text": "你以为把一张纸折到月球要折一百万次？", "start": 0.25, "end": 2.3 },
+    { "text": "其实，42 次就够了。", "start": 2.6, "end": 4.5 }
+  ]
+}

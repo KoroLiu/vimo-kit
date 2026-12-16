@@ -1,0 +1,26 @@
+{
+  "name": "@vimo-kit/library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/generated/registry.ts",
+  "exports": {
+    ".": "./src/generated/registry.ts",
+    "./entry": "./src/generated/bundle-entry.tsx",
+    "./catalog": "./src/generated/catalog-l0.json"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@vimo-kit/runtime": "0.1.0",
+    "@vimo-kit/schema": "0.1.0",
+    "@remotion/effects": "4.0.539",
+    "@remotion/fonts": "4.0.539",
+    "@remotion/motion-blur": "4.0.539",
+    "p5.brush": "3.0.0",
+    "react": "19.2.3",
+    "remotion": "4.0.539",
+    "roughjs": "4.6.6"
+  }
+}

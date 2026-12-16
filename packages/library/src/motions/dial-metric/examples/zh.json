@@ -1,0 +1,28 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "dial-metric",
+  "data": {
+    "nums": ["60", "45", "30", "20", "15", "10", "7", "5", "3"],
+    "hero": 6,
+    "title": "秒就能入睡",
+    "note": "4-7-8 呼吸法"
+  },
+  "sentences": [
+    { "text": "用这个方法，", "start": 0.3, "end": 1.2 },
+    { "text": "七秒就能入睡。", "start": 1.6, "end": 2.9 }
+  ]
+}

@@ -1,0 +1,2678 @@
+{
+  "version": "0.1.0",
+  "counts": {
+    "styles": 35,
+    "motions": 25,
+    "primitives": 45,
+    "parts": 11,
+    "effects": 20,
+    "sfx": 7
+  },
+  "items": [
+    {
+      "id": "blueprint",
+      "kind": "style",
+      "title": "Blueprint",
+      "summary": "Cyanotype engineering drafting grid with plotter-paced strokes, dimension lines, and technical callouts.",
+      "tags": [
+        "blueprint",
+        "cyanotype",
+        "engineering",
+        "drafting",
+        "technical",
+        "wireframe",
+        "plotter"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "Blueprint"
+      ]
+    },
+    {
+      "id": "brick-mosaic",
+      "kind": "style",
+      "title": "Brick Mosaic",
+      "summary": "Isometric studded plastic brick tiles with softbox specular highlights and vertical snap-in bounce.",
+      "tags": [
+        "isometric",
+        "bricks",
+        "modular",
+        "tactile",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "BrickMosaic"
+      ]
+    },
+    {
+      "id": "briefing-board",
+      "kind": "style",
+      "title": "Briefing Board",
+      "summary": "Physical enamel whiteboard stage with brushed aluminum frame, magnetic cards, steel ruler, marker callouts, and rubber stamp.",
+      "tags": [
+        "whiteboard",
+        "briefing",
+        "engineering",
+        "magnetic",
+        "exploded",
+        "stage",
+        "v2"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "light",
+      "exports": [
+        "BriefingBoard"
+      ]
+    },
+    {
+      "id": "colored-pencil-atlas",
+      "kind": "style",
+      "title": "Colored Pencil Atlas",
+      "summary": "Naturalist field-guide colored pencil hatching, warm textured paper tooth, and botanical specimen plates.",
+      "tags": [
+        "colored-pencil",
+        "atlas",
+        "botanical",
+        "hatching",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "ColoredPencilAtlas"
+      ]
+    },
+    {
+      "id": "crayon-storybook",
+      "kind": "style",
+      "title": "Crayon Storybook",
+      "summary": "Warm illustrated picture-book wax crayon, colored pencil, and watercolor wash strokes powered by p5.brush/standalone.",
+      "tags": [
+        "crayon",
+        "watercolor",
+        "storybook",
+        "p5-brush",
+        "stepped12",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "CrayonStorybook"
+      ]
+    },
+    {
+      "id": "diagram-journal",
+      "kind": "style",
+      "title": "Diagram Journal",
+      "summary": "Industrial technical journal cross-section layout with ISO 128 45-degree hatching, numbered callout badges, and specimen title blocks.",
+      "tags": [
+        "journal",
+        "cutaway",
+        "cross-section",
+        "hatching",
+        "iso-128",
+        "technical",
+        "editorial",
+        "industrial"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "DiagramJournal"
+      ]
+    },
+    {
+      "id": "duotone-risograph",
+      "kind": "style",
+      "title": "Duotone Risograph",
+      "summary": "Two-ink risograph overprint with fixed plate misregistration, multiply overlap, halftone dots, and open paper margins.",
+      "tags": [
+        "risograph",
+        "printmaking",
+        "duotone",
+        "halftone",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "DuotoneRisograph"
+      ]
+    },
+    {
+      "id": "editorial-collage",
+      "kind": "style",
+      "title": "Editorial Collage",
+      "summary": "Torn paper cutouts, ransom-style clipped headlines, masking tape, marker circles, and stepped 12fps motion.",
+      "tags": [
+        "collage",
+        "editorial",
+        "paper",
+        "stop-motion",
+        "cutout",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "EditorialCollage"
+      ]
+    },
+    {
+      "id": "etched-celluloid",
+      "kind": "style",
+      "title": "Etched Celluloid",
+      "summary": "Hand-scratched 35mm black-emulsion celluloid frames with sprocket holes, 12fps boil, and glowing etched lines.",
+      "tags": [
+        "celluloid",
+        "film",
+        "etched",
+        "stepped12",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "EtchedCelluloid"
+      ]
+    },
+    {
+      "id": "geometric-titles",
+      "kind": "style",
+      "title": "Geometric Titles",
+      "summary": "Mid-century bold geometric title sequence with raw paper grain, iris apertures, 30-degree slashes, and offset print lettering.",
+      "tags": [
+        "geometric",
+        "titles",
+        "mid-century",
+        "cut-paper",
+        "silkscreen",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "GeometricTitles"
+      ]
+    },
+    {
+      "id": "holo-reticle",
+      "kind": "style",
+      "title": "Holo Reticle",
+      "summary": "Dark-field holographic HUD with rotating segmented reticle rings, vertical micro-rulers, 3D wireframe scan beam, and telemetry readouts.",
+      "tags": [
+        "hologram",
+        "hud",
+        "reticle",
+        "telemetry",
+        "wireframe",
+        "sci-fi",
+        "dark-mode",
+        "vector"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "HoloReticle"
+      ]
+    },
+    {
+      "id": "ink-wash",
+      "kind": "style",
+      "title": "Ink Wash",
+      "summary": "Xuan paper texture, wet ink diffusion with pooled dark rims, dry-brush flying-white strokes, and vermilion seal accents.",
+      "tags": [
+        "ink-wash",
+        "sumi",
+        "xuan-paper",
+        "calligraphy",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "InkWash"
+      ]
+    },
+    {
+      "id": "isometric-papercraft",
+      "kind": "style",
+      "title": "Isometric Papercraft",
+      "summary": "Warm fibrous paper folds along 30-degree isometric axes into miniature architectural dioramas with hinged cutaway shells and paper figures.",
+      "tags": [
+        "isometric",
+        "papercraft",
+        "diorama",
+        "architectural",
+        "physical-stage",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "light",
+      "exports": [
+        "IsometricPapercraft"
+      ]
+    },
+    {
+      "id": "keynote-stage",
+      "kind": "style",
+      "title": "Keynote Stage",
+      "summary": "Diagonal narrow spotlight sweeps across dark graphite exhibits with continuous surface reveal and subtle deck reflection.",
+      "tags": [
+        "dark",
+        "keynote",
+        "launch",
+        "spotlight",
+        "product",
+        "stage",
+        "v2"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "dark",
+      "exports": [
+        "KeynoteStage"
+      ]
+    },
+    {
+      "id": "low-poly",
+      "kind": "style",
+      "title": "Low Poly",
+      "summary": "Faceted 2D/Canvas polygonal geometry with pure-math 3D projection, flat-shaded triangular facets, and rippling waves.",
+      "tags": [
+        "low-poly",
+        "faceted",
+        "geometry",
+        "canvas",
+        "3d-projection",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "LowPoly"
+      ]
+    },
+    {
+      "id": "magnetic-whiteboard",
+      "kind": "style",
+      "title": "Magnetic Whiteboard",
+      "summary": "Dry-erase marker ribbon follows the nib across an enameled board with eraser streaks, floating marker, and magnet shadows.",
+      "tags": [
+        "whiteboard",
+        "dry-erase",
+        "marker",
+        "explainer",
+        "physical-stage",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "light",
+      "exports": [
+        "MagneticWhiteboard"
+      ]
+    },
+    {
+      "id": "math-proof",
+      "kind": "style",
+      "title": "Math Proof",
+      "summary": "Dark chalkboard mathematical derivation with persistent diagrams, color-coded equations, and step-by-step highlights.",
+      "tags": [
+        "math",
+        "proof",
+        "dark",
+        "chalkboard",
+        "equations",
+        "serif"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "MathProof"
+      ]
+    },
+    {
+      "id": "minimal-ui",
+      "kind": "style",
+      "title": "Minimal UI",
+      "summary": "Clean light-mode software UI cards, subtle borders, spring physics, and interactive cursor cues.",
+      "tags": [
+        "ui",
+        "minimal",
+        "product",
+        "light",
+        "spring",
+        "saas"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "MinimalUi"
+      ]
+    },
+    {
+      "id": "noir-manga",
+      "kind": "style",
+      "title": "Noir Manga",
+      "summary": "High-contrast monochrome manga panels, halftone screentone dots, radial speed lines, and speech bubbles.",
+      "tags": [
+        "manga",
+        "monochrome",
+        "screentone",
+        "speedlines",
+        "stepped12",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "NoirManga"
+      ]
+    },
+    {
+      "id": "paper-cutout",
+      "kind": "style",
+      "title": "Paper Cutout",
+      "summary": "Traditional folk paper-cut silhouettes with symmetrical openwork rosettes, paper bridges, and layered drop shadows.",
+      "tags": [
+        "paper-cut",
+        "folk-craft",
+        "rosette",
+        "stepped12",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "PaperCutout"
+      ]
+    },
+    {
+      "id": "paper-shadowbox",
+      "kind": "style",
+      "title": "Paper Shadowbox",
+      "summary": "Backlit fibrous paper sheets layered in depth with hand-cut silhouettes casting soft inter-layer shadows.",
+      "tags": [
+        "paper",
+        "shadowbox",
+        "lightbox",
+        "backlit",
+        "cutout",
+        "stage",
+        "v2"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "dark",
+      "exports": [
+        "PaperShadowbox"
+      ]
+    },
+    {
+      "id": "pixel-art",
+      "kind": "style",
+      "title": "Pixel Art",
+      "summary": "16-bit crisp pixel-art typography, palette-quantized nearest-neighbor raster shapes, notched sprite cards, and blinking cursor arrows.",
+      "tags": [
+        "pixel-art",
+        "16-bit",
+        "retro",
+        "sprite",
+        "mono",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "PixelArt"
+      ]
+    },
+    {
+      "id": "pixel-window",
+      "kind": "style",
+      "title": "Pixel Window",
+      "summary": "Retro desktop window chrome, pixel title bars, status meter cells, crisp arrow cursor clicks, and typing code logs.",
+      "tags": [
+        "pixel",
+        "window",
+        "desktop",
+        "retro",
+        "screencast",
+        "mono",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "PixelWindow"
+      ]
+    },
+    {
+      "id": "scheme-palette",
+      "kind": "style",
+      "title": "Scheme Palette",
+      "summary": "Default palette-driven clean look with no custom brush slots, inheriting the shot or storyboard color scheme directly.",
+      "tags": [
+        "default",
+        "palette",
+        "clean",
+        "minimal",
+        "neutral"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "exports": [
+        "SchemePalette"
+      ]
+    },
+    {
+      "id": "science-glow",
+      "kind": "style",
+      "title": "Science Glow",
+      "summary": "Luminous dark-field science explainer with deep navy backdrop, cyan light trails, serif equations, and crisp outlined cards.",
+      "tags": [
+        "science",
+        "dark",
+        "glow",
+        "data",
+        "explainer",
+        "serif"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "ScienceGlow"
+      ]
+    },
+    {
+      "id": "screenprint-block",
+      "kind": "style",
+      "title": "Screenprint Block",
+      "summary": "Flat silkscreen poster color blocks with subtle registration offset, coarse halftone dots, and perforated ticket stubs.",
+      "tags": [
+        "printmaking",
+        "silkscreen",
+        "poster",
+        "halftone",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "ScreenprintBlock"
+      ]
+    },
+    {
+      "id": "stained-glass",
+      "kind": "style",
+      "title": "Stained Glass",
+      "summary": "Leaded stained-glass mosaic panes with backlit translucent luminescence, pot-metal streaks, and dark lead cames.",
+      "tags": [
+        "stained-glass",
+        "mosaic",
+        "luminescent",
+        "webgl",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "StainedGlass"
+      ]
+    },
+    {
+      "id": "stitched-patchwork",
+      "kind": "style",
+      "title": "Stitched Patchwork",
+      "summary": "Woven linen fabric patches with frayed edges, dashed embroidery thread contours, and hollow outlined type.",
+      "tags": [
+        "textile",
+        "embroidery",
+        "patchwork",
+        "handcrafted",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "StitchedPatchwork"
+      ]
+    },
+    {
+      "id": "swiss-editorial",
+      "kind": "style",
+      "title": "Swiss Editorial",
+      "summary": "International Typographic Style grid, heavy grotesque headings, crisp hairline rules, and one vivid signal accent.",
+      "tags": [
+        "swiss",
+        "editorial",
+        "grid",
+        "typography",
+        "light",
+        "minimal"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "SwissEditorial"
+      ]
+    },
+    {
+      "id": "teardown-callout",
+      "kind": "style",
+      "title": "Teardown Callout",
+      "summary": "Extruded assemblies separate along guide pins while projected leader lines track numbered component specs.",
+      "tags": [
+        "teardown",
+        "exploded",
+        "hardware",
+        "callout",
+        "orthographic",
+        "stage",
+        "v2"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "dark",
+      "exports": [
+        "TeardownCallout"
+      ]
+    },
+    {
+      "id": "technical-cutaway",
+      "kind": "style",
+      "title": "Technical Cutaway",
+      "summary": "Color-coded mechanical cutaway diagram with involute gears, tone-on-tone outlines, concentric dial rings, and 45-degree callouts.",
+      "tags": [
+        "mechanical",
+        "cutaway",
+        "gears",
+        "involute",
+        "vellum",
+        "engineering",
+        "orthographic",
+        "diagram"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "TechnicalCutaway"
+      ]
+    },
+    {
+      "id": "terminal",
+      "kind": "style",
+      "title": "Terminal",
+      "summary": "Monospace TUI windows, blinking block cursor, character-by-character typing, ASCII shading art, and live scrolling log streams.",
+      "tags": [
+        "terminal",
+        "ascii",
+        "tui",
+        "monospace",
+        "cli",
+        "dark"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "exports": [
+        "Terminal"
+      ]
+    },
+    {
+      "id": "ukiyo-woodblock",
+      "kind": "style",
+      "title": "Ukiyo Woodblock",
+      "summary": "Washi paper holds flat mineral pigments while wood grain, baren rubbing marks, and tapered carved keylines run across the print.",
+      "tags": [
+        "woodblock",
+        "ukiyo-e",
+        "printmaking",
+        "washi",
+        "physical-stage",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": true,
+      "tone": "light",
+      "exports": [
+        "UkiyoWoodblock"
+      ]
+    },
+    {
+      "id": "vivid-flat",
+      "kind": "style",
+      "title": "Vivid Flat",
+      "summary": "Bold flat-vector neon explainer with deep indigo starfield, unstroked color blocks, pill badges, and pulsing rings.",
+      "tags": [
+        "flat",
+        "vivid",
+        "neon",
+        "explainer",
+        "dark",
+        "vector"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "dark",
+      "exports": [
+        "VividFlat"
+      ]
+    },
+    {
+      "id": "wayfinding-signage",
+      "kind": "style",
+      "title": "Wayfinding Signage",
+      "summary": "Transit wayfinding plaques, modular pictogram grids, high-visibility chevron strips, and crisp masked typography.",
+      "tags": [
+        "wayfinding",
+        "signage",
+        "pictogram",
+        "transit",
+        "modular",
+        "light"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "hasStage": false,
+      "tone": "light",
+      "exports": [
+        "WayfindingSignage"
+      ]
+    },
+    {
+      "id": "before-after",
+      "kind": "motion",
+      "title": "Before & After",
+      "summary": "Stacked before/after cards revealed by a fast divider fling with overshoot, then a slow scrub back to a balanced split.",
+      "tags": [
+        "compare",
+        "before-after",
+        "slider",
+        "split",
+        "transformation"
+      ],
+      "category": "compare-turn",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "BeforeAfter"
+      ]
+    },
+    {
+      "id": "big-number",
+      "kind": "motion",
+      "title": "Big Number",
+      "summary": "Hero metric roll-up that lands on the spoken beat and pops a conclusion badge.",
+      "tags": [
+        "metric",
+        "number",
+        "count-up",
+        "reveal"
+      ],
+      "category": "metric",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "BigNumber"
+      ]
+    },
+    {
+      "id": "break-the-cap",
+      "kind": "motion",
+      "title": "Break The Cap",
+      "summary": "Vertical scrolling scale tape stalls beneath an old limit, snaps the barrier, and sprints past to lock on the new record.",
+      "tags": [
+        "metric",
+        "scale",
+        "breakthrough",
+        "benchmark",
+        "tape"
+      ],
+      "category": "metric",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "BreakTheCap"
+      ]
+    },
+    {
+      "id": "bullet-points",
+      "kind": "motion",
+      "title": "Bullet Points",
+      "summary": "Parallel list of 2 to 4 points that reveal one by one with narration while previous points dim.",
+      "tags": [
+        "list",
+        "bullets",
+        "parallel",
+        "text",
+        "takeaways"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "BulletPoints"
+      ]
+    },
+    {
+      "id": "chart-grow",
+      "kind": "motion",
+      "title": "Chart Grow",
+      "summary": "Hero total rolls up while a bar, line, or ring chart grows in, then spotlights one item with a takeaway note.",
+      "tags": [
+        "data",
+        "chart",
+        "bar",
+        "line",
+        "ring",
+        "trend",
+        "comparison"
+      ],
+      "category": "chart",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "ChartGrow"
+      ]
+    },
+    {
+      "id": "chart-overflow",
+      "kind": "motion",
+      "title": "Chart Overflow",
+      "summary": "Line climbs steadily, then the final value shatters the chart ceiling and forces the Y-axis to rescale with a callout.",
+      "tags": [
+        "data",
+        "chart",
+        "growth",
+        "surge",
+        "rescale",
+        "reveal"
+      ],
+      "category": "chart",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "ChartOverflow"
+      ]
+    },
+    {
+      "id": "converge",
+      "kind": "motion",
+      "title": "Multi-Source Converge",
+      "summary": "Multiple input chips send glowing pulses along Bezier curves, then accelerate and merge into one unified outcome.",
+      "tags": [
+        "structure",
+        "flow",
+        "converge",
+        "merge",
+        "bezier"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "Converge"
+      ]
+    },
+    {
+      "id": "crystal-title",
+      "kind": "motion",
+      "title": "Crystal Title",
+      "summary": "Quietly materialize a wide-tracked title as every glyph outline draws simultaneously, then fills solid above a hairline.",
+      "tags": [
+        "title",
+        "chapter",
+        "outro",
+        "outline",
+        "typography"
+      ],
+      "category": "title-hook",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "CrystalTitle"
+      ]
+    },
+    {
+      "id": "dial-metric",
+      "kind": "motion",
+      "title": "Dial Metric",
+      "summary": "Numbers arranged along a giant arc dial whip into position; the hero number drops into a headline while the rest scatter out of focus.",
+      "tags": [
+        "metric",
+        "dial",
+        "countdown",
+        "arc",
+        "headline"
+      ],
+      "category": "metric",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "DialMetric"
+      ]
+    },
+    {
+      "id": "flip-reveal",
+      "kind": "motion",
+      "title": "Flip Reveal",
+      "summary": "Row of 2 to 4 cards flips 180 degrees in 3D one by one to reveal high-contrast answers on the reverse.",
+      "tags": [
+        "compare",
+        "flip",
+        "3d",
+        "cards",
+        "reveal"
+      ],
+      "category": "compare-turn",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "FlipReveal"
+      ]
+    },
+    {
+      "id": "gauge",
+      "kind": "motion",
+      "title": "Gauge Readout",
+      "summary": "One to three instrument dials sweep full scale on self-test, then spring back to live values.",
+      "tags": [
+        "metric",
+        "gauge",
+        "dial",
+        "dashboard",
+        "readout"
+      ],
+      "category": "metric",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "Gauge"
+      ]
+    },
+    {
+      "id": "hub-spoke",
+      "kind": "motion",
+      "title": "Hub & Spoke",
+      "summary": "Central hub card surrounded by 3 to 8 satellite chips connected by simultaneously growing light pipes and continuous energy pulses.",
+      "tags": [
+        "structure",
+        "hub",
+        "network",
+        "diagram",
+        "flow"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "HubSpoke"
+      ]
+    },
+    {
+      "id": "layer-explode",
+      "kind": "motion",
+      "title": "Layer Explode",
+      "summary": "3/4 isometric stack that explodes upward into numbered layers with callouts, then slams back together into a conclusion title.",
+      "tags": [
+        "layers",
+        "exploded-view",
+        "anatomy",
+        "3d",
+        "stack",
+        "architecture"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "LayerExplode"
+      ]
+    },
+    {
+      "id": "live-curve",
+      "kind": "motion",
+      "title": "Live Curve",
+      "summary": "Oscilloscope trace streams left from a live write head, spikes on the cue with an event pin, then brakes and pushes in.",
+      "tags": [
+        "data",
+        "curve",
+        "oscilloscope",
+        "live",
+        "spike",
+        "anomaly"
+      ],
+      "category": "chart",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "LiveCurve"
+      ]
+    },
+    {
+      "id": "marker-headline",
+      "kind": "motion",
+      "title": "Marker Headline",
+      "summary": "Settle a crisp headline, pause a beat, then slash a textured marker underline beneath the key phrase.",
+      "tags": [
+        "title",
+        "headline",
+        "emphasis",
+        "marker",
+        "conclusion"
+      ],
+      "category": "title-hook",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "MarkerHeadline"
+      ]
+    },
+    {
+      "id": "odds-grid",
+      "kind": "motion",
+      "title": "Odds Grid",
+      "summary": "A field of dots waves in, one dot lights up, then the camera zooms out to reveal thousands of screens and the 1-in-N odds.",
+      "tags": [
+        "probability",
+        "odds",
+        "dots",
+        "scale",
+        "data",
+        "matrix"
+      ],
+      "category": "chart",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "OddsGrid"
+      ]
+    },
+    {
+      "id": "pick-one",
+      "kind": "motion",
+      "title": "Pick One",
+      "summary": "Option pills stagger in under a question; on the answer cue the winning pill clicks, inverts, rises, and reveals the takeaway.",
+      "tags": [
+        "compare",
+        "choice",
+        "quiz",
+        "selection",
+        "reveal"
+      ],
+      "category": "compare-turn",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "PickOne"
+      ]
+    },
+    {
+      "id": "pivot",
+      "kind": "motion",
+      "title": "Narrative Pivot",
+      "summary": "Dramatic full-screen polarity flip from old assumption to turning point with rising aurora glow.",
+      "tags": [
+        "pivot",
+        "turn",
+        "contrast",
+        "narrative",
+        "flip"
+      ],
+      "category": "compare-turn",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "Pivot"
+      ]
+    },
+    {
+      "id": "quote-explain",
+      "kind": "motion",
+      "title": "Quote & Explain",
+      "summary": "Document excerpt parks to the side while takeaway pills deal in, highlighting cited source lines and linking them with leader curves.",
+      "tags": [
+        "evidence",
+        "quote",
+        "document",
+        "annotation",
+        "explain"
+      ],
+      "category": "evidence-outro",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "QuoteExplain"
+      ]
+    },
+    {
+      "id": "spotlight-reveal",
+      "kind": "motion",
+      "title": "Spotlight Reveal",
+      "summary": "Sweep a theatrical spotlight back and forth across a dark stage until it locks center and illuminates a hero term.",
+      "tags": [
+        "title",
+        "reveal",
+        "spotlight",
+        "concept",
+        "dramatic"
+      ],
+      "category": "title-hook",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "SpotlightReveal"
+      ]
+    },
+    {
+      "id": "structure-tree",
+      "kind": "motion",
+      "title": "Structure Tree",
+      "summary": "Hierarchical tree that cascades from a root node with spark-led edges, spring-pulled child cards, and a gentle settle breath.",
+      "tags": [
+        "tree",
+        "hierarchy",
+        "taxonomy",
+        "structure",
+        "cascade",
+        "org-chart"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "StructureTree"
+      ]
+    },
+    {
+      "id": "timeline-travel",
+      "kind": "motion",
+      "title": "Timeline Travel",
+      "summary": "Accelerating camera sweep along a horizontal timeline axis with spring-popping milestone cards and a final zoom-in.",
+      "tags": [
+        "timeline",
+        "milestones",
+        "sequence",
+        "camera",
+        "history",
+        "parallax"
+      ],
+      "category": "structure-flow",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "TimelineTravel"
+      ]
+    },
+    {
+      "id": "title-card",
+      "kind": "motion",
+      "title": "Title Card",
+      "summary": "Reveal a bold headline from soft focus with an expanding hairline rule and subtitle.",
+      "tags": [
+        "title",
+        "headline",
+        "opening",
+        "outro",
+        "typography"
+      ],
+      "category": "title-hook",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "TitleCard"
+      ]
+    },
+    {
+      "id": "type-and-correct",
+      "kind": "motion",
+      "title": "Type & Correct",
+      "summary": "Types a common misconception character by character, pauses to blink, backspaces the wrong ending, and decisively retypes the truth with a highlight sweep.",
+      "tags": [
+        "compare",
+        "typewriter",
+        "correction",
+        "myth-bust",
+        "text"
+      ],
+      "category": "compare-turn",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "TypeAndCorrect"
+      ]
+    },
+    {
+      "id": "verdict-stamp",
+      "kind": "motion",
+      "title": "Verdict Stamp",
+      "summary": "Introduces a claim or premise, then slams a bold rubber-stamp verdict onto the frame with camera shake and spring bounce.",
+      "tags": [
+        "outro",
+        "verdict",
+        "stamp",
+        "conclusion",
+        "evidence"
+      ],
+      "category": "evidence-outro",
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "exports": [
+        "VerdictStamp"
+      ]
+    },
+    {
+      "id": "assembly-turn-arc",
+      "kind": "primitive",
+      "title": "Assembly Turn Arc",
+      "summary": "3D-to-2D isometric projected tapered turn-arrow arc for mechanical assembly diagrams.",
+      "tags": [
+        "craft",
+        "isometric",
+        "assembly",
+        "arrow"
+      ],
+      "exports": [
+        "AssemblyTurnArc"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "kind": "primitive",
+      "title": "Atmosphere Overlays",
+      "summary": "Ambient floating dust particles, film grain, radial vignette, and subtitle bottom shade.",
+      "tags": [
+        "atmosphere",
+        "particles",
+        "vignette",
+        "grain"
+      ],
+      "exports": [
+        "Dust",
+        "Grain",
+        "Vignette",
+        "SubtitleShade"
+      ]
+    },
+    {
+      "id": "axis-slide-in",
+      "kind": "primitive",
+      "title": "Axis Slide In",
+      "summary": "Two-stage directional slide-in or cubic-eased socket insertion with dashed guide.",
+      "tags": [
+        "craft",
+        "assembly",
+        "slide",
+        "entrance"
+      ],
+      "exports": [
+        "AxisSlideIn"
+      ]
+    },
+    {
+      "id": "backdrop-layers",
+      "kind": "primitive",
+      "title": "Backdrop Layers",
+      "summary": "Animated background layers: FlowLandscape, GradientDrift, WordTunnel, and BokehBreath.",
+      "tags": [
+        "backdrop",
+        "ambient",
+        "depth",
+        "gradient"
+      ],
+      "exports": [
+        "FlowLandscape",
+        "GradientDrift",
+        "WordTunnel",
+        "BokehBreath"
+      ]
+    },
+    {
+      "id": "backstage-lamp",
+      "kind": "primitive",
+      "title": "Backstage Lamp",
+      "summary": "Moving warm radial backlight behind a shadow-puppet scrim.",
+      "tags": [
+        "craft",
+        "light",
+        "shadowbox",
+        "ambient"
+      ],
+      "exports": [
+        "BackstageLamp"
+      ]
+    },
+    {
+      "id": "brush-highlight",
+      "kind": "primitive",
+      "title": "Brush Highlight",
+      "summary": "Frame-driven 9-bristle dyed brush underline SVG.",
+      "tags": [
+        "craft",
+        "brush",
+        "highlight",
+        "underline"
+      ],
+      "exports": [
+        "BrushHighlight"
+      ]
+    },
+    {
+      "id": "callout",
+      "kind": "primitive",
+      "title": "Callout Primitives",
+      "summary": "Attention-directing callouts: ReticleLock corner brackets, AttentionBounce hops, and FreezeCircle annotated frame freeze.",
+      "tags": [
+        "callout",
+        "emphasis",
+        "annotation",
+        "freeze"
+      ],
+      "exports": [
+        "ReticleLock",
+        "AttentionBounce",
+        "FreezeCircle"
+      ]
+    },
+    {
+      "id": "camera-move",
+      "kind": "primitive",
+      "title": "Camera Move",
+      "summary": "9 style-agnostic camera motion presets (crash-impact, crash-zoom, multiplane-parallax, tilt-reveal, freeze-orbit, pull-back-isolation, perspective-snap, jump-cut-punch, flash-freeze).",
+      "tags": [
+        "camera",
+        "motion",
+        "pacing"
+      ],
+      "exports": [
+        "CameraMove",
+        "CAMERA_MOVE_KINDS"
+      ]
+    },
+    {
+      "id": "carved-groove",
+      "kind": "primitive",
+      "title": "Carved Groove",
+      "summary": "Tapered woodblock gouge groove following a moving chisel tip.",
+      "tags": [
+        "craft",
+        "woodblock",
+        "carving",
+        "stroke"
+      ],
+      "exports": [
+        "CarvedGroove"
+      ]
+    },
+    {
+      "id": "chalk-break-stroke",
+      "kind": "primitive",
+      "title": "Chalk Break Stroke",
+      "summary": "Masked 3-strand dry-chalk dashed stroke reveal along an SVG path.",
+      "tags": [
+        "craft",
+        "chalk",
+        "stroke",
+        "reveal"
+      ],
+      "exports": [
+        "ChalkBreakStroke"
+      ]
+    },
+    {
+      "id": "chip",
+      "kind": "primitive",
+      "title": "Chip",
+      "summary": "Frosted pill badge that springs in with contract-governed radius, blur, and shadow.",
+      "tags": [
+        "overlay",
+        "badge",
+        "card"
+      ],
+      "exports": [
+        "Chip"
+      ]
+    },
+    {
+      "id": "combo-counter",
+      "kind": "primitive",
+      "title": "Combo Counter",
+      "summary": "Arcade hit counter with escalating scale and heat gauge cells, plus FloatingText impact popups.",
+      "tags": [
+        "counter",
+        "impact",
+        "combo",
+        "metric"
+      ],
+      "exports": [
+        "ComboNumber",
+        "FloatingText"
+      ]
+    },
+    {
+      "id": "confetti",
+      "kind": "primitive",
+      "title": "Confetti",
+      "summary": "Deterministic gravity-driven confetti burst using palette accents and contract radius.",
+      "tags": [
+        "particles",
+        "celebration",
+        "reveal"
+      ],
+      "exports": [
+        "Confetti"
+      ]
+    },
+    {
+      "id": "count-panel",
+      "kind": "primitive",
+      "title": "Count Panel",
+      "summary": "Metric card with rolling readout and a verdict badge that pops once settled.",
+      "tags": [
+        "overlay",
+        "number",
+        "card"
+      ],
+      "exports": [
+        "CountPanel"
+      ]
+    },
+    {
+      "id": "count-up",
+      "kind": "primitive",
+      "title": "Count Up",
+      "summary": "Smoothly interpolates a numeric value with contract easing and tabular numerals.",
+      "tags": [
+        "text",
+        "number",
+        "metric"
+      ],
+      "exports": [
+        "CountUp"
+      ]
+    },
+    {
+      "id": "crosshatch-fill",
+      "kind": "primitive",
+      "title": "Crosshatch Fill",
+      "summary": "Two-pass forward and counter-diagonal colored-pencil crosshatching fill.",
+      "tags": [
+        "craft",
+        "hatch",
+        "pencil",
+        "fill"
+      ],
+      "exports": [
+        "CrosshatchFill"
+      ]
+    },
+    {
+      "id": "dither-reveal",
+      "kind": "primitive",
+      "title": "Dither Reveal",
+      "summary": "Row-by-row Atkinson error-diffusion 1-bit dot matrix reveal.",
+      "tags": [
+        "craft",
+        "dither",
+        "pixel",
+        "reveal"
+      ],
+      "exports": [
+        "DitherReveal"
+      ]
+    },
+    {
+      "id": "eraser-smudge",
+      "kind": "primitive",
+      "title": "Eraser Smudge",
+      "summary": "Jagged polygon clip-path chalk-eraser wipe over child content.",
+      "tags": [
+        "craft",
+        "chalk",
+        "eraser",
+        "wipe"
+      ],
+      "exports": [
+        "EraserSmudge"
+      ]
+    },
+    {
+      "id": "etched-stroke",
+      "kind": "primitive",
+      "title": "Etched Stroke",
+      "summary": "Frame-driven 3-pass scratched ink underline SVG.",
+      "tags": [
+        "craft",
+        "stroke",
+        "etching",
+        "underline"
+      ],
+      "exports": [
+        "EtchedStroke"
+      ]
+    },
+    {
+      "id": "flip-title",
+      "kind": "primitive",
+      "title": "Flip Title",
+      "summary": "Vertical cross-sliding headline swap for narrative turns and reveals.",
+      "tags": [
+        "overlay",
+        "text",
+        "turn"
+      ],
+      "exports": [
+        "FlipTitle"
+      ]
+    },
+    {
+      "id": "flow-field-trails",
+      "kind": "primitive",
+      "title": "Flow Field Trails",
+      "summary": "Short dashed particle trails gliding along 12 curved streamlines.",
+      "tags": [
+        "craft",
+        "flow",
+        "particles",
+        "trails"
+      ],
+      "exports": [
+        "FlowFieldTrails"
+      ]
+    },
+    {
+      "id": "flyline",
+      "kind": "primitive",
+      "title": "Flyline & LightRelay",
+      "summary": "Animated Bezier flyline arcs with comet heads, arrival shockwaves, and multi-hop glowing orb relays.",
+      "tags": [
+        "connector",
+        "arc",
+        "flow",
+        "glow"
+      ],
+      "exports": [
+        "Flyline",
+        "LightRelay"
+      ]
+    },
+    {
+      "id": "formula-trace-line",
+      "kind": "primitive",
+      "title": "Formula Trace Line",
+      "summary": "Orthogonal spreadsheet dependency trace lines from a result cell to input cells.",
+      "tags": [
+        "craft",
+        "diagram",
+        "trace",
+        "grid"
+      ],
+      "exports": [
+        "FormulaTraceLine"
+      ]
+    },
+    {
+      "id": "grid-conditional-fill",
+      "kind": "primitive",
+      "title": "Grid Conditional Fill",
+      "summary": "Threshold-based conditional cell coloring across an auto-laid-out matrix.",
+      "tags": [
+        "craft",
+        "grid",
+        "matrix",
+        "data"
+      ],
+      "exports": [
+        "GridConditionalFill"
+      ]
+    },
+    {
+      "id": "leader-callout",
+      "kind": "primitive",
+      "title": "Leader Callout",
+      "summary": "Technical elbow leader line extending from a locked target dot for side annotations.",
+      "tags": [
+        "callout",
+        "leader",
+        "technical",
+        "svg"
+      ],
+      "exports": [
+        "LeaderCallout"
+      ]
+    },
+    {
+      "id": "light",
+      "kind": "primitive",
+      "title": "Ignite & FlowAlong",
+      "summary": "Flickering ignition intensity curve and luminous comet particles flowing along SVG polylines.",
+      "tags": [
+        "light",
+        "curve",
+        "flow",
+        "svg"
+      ],
+      "exports": [
+        "ignite",
+        "FlowAlong"
+      ]
+    },
+    {
+      "id": "mullion-join",
+      "kind": "primitive",
+      "title": "Mullion Join",
+      "summary": "Staggered arched window mullions drawing in and sealing with a center accent dot.",
+      "tags": [
+        "craft",
+        "glass",
+        "mullion",
+        "arch"
+      ],
+      "exports": [
+        "MullionJoin"
+      ]
+    },
+    {
+      "id": "multiplane-stage",
+      "kind": "primitive",
+      "title": "Multiplane Stage",
+      "summary": "2.5D pure-translation multiplane stage with Plane, Floor, Fog, LightBeam, Overlay, and closed-form useProject hook.",
+      "tags": [
+        "stage",
+        "2.5d",
+        "camera",
+        "parallax"
+      ],
+      "exports": [
+        "MultiplaneStage"
+      ]
+    },
+    {
+      "id": "odometer",
+      "kind": "primitive",
+      "title": "Odometer",
+      "summary": "Mechanical rolling digit wheel supporting independent differential spin or 9-to-0 carry-over.",
+      "tags": [
+        "number",
+        "odometer",
+        "metric",
+        "mechanical"
+      ],
+      "exports": [
+        "Odometer"
+      ]
+    },
+    {
+      "id": "paper-parallax",
+      "kind": "primitive",
+      "title": "Paper Parallax",
+      "summary": "Depth-proportional CSS translate wrapper for layered paper-cut planes.",
+      "tags": [
+        "craft",
+        "paper",
+        "parallax",
+        "depth"
+      ],
+      "exports": [
+        "PaperParallax"
+      ]
+    },
+    {
+      "id": "parallax-image",
+      "kind": "primitive",
+      "title": "Parallax Image",
+      "summary": "Ken Burns slow logarithmic zoom and pan layer for stacking depth planes.",
+      "tags": [
+        "camera",
+        "image",
+        "parallax"
+      ],
+      "exports": [
+        "ParallaxImage"
+      ]
+    },
+    {
+      "id": "print-peel",
+      "kind": "primitive",
+      "title": "Print Peel",
+      "summary": "Progressive sheet-peel clip reveal with a dynamic curled paper fold edge.",
+      "tags": [
+        "craft",
+        "print",
+        "peel",
+        "reveal"
+      ],
+      "exports": [
+        "PrintPeel"
+      ]
+    },
+    {
+      "id": "selection-sweep",
+      "kind": "primitive",
+      "title": "Selection Sweep",
+      "summary": "Left-to-right scanline sweep inside a corner-bracketed selection rectangle.",
+      "tags": [
+        "craft",
+        "scan",
+        "selection",
+        "hud"
+      ],
+      "exports": [
+        "SelectionSweep"
+      ]
+    },
+    {
+      "id": "specimen-tag",
+      "kind": "primitive",
+      "title": "Specimen Tag",
+      "summary": "Botanical field-guide leader line extending from an anchor dot to an unfolding paper label tag.",
+      "tags": [
+        "craft",
+        "label",
+        "specimen",
+        "callout"
+      ],
+      "exports": [
+        "SpecimenTag"
+      ]
+    },
+    {
+      "id": "speed-lines",
+      "kind": "primitive",
+      "title": "Speed Lines",
+      "summary": "Frame-driven vertical manga speed streaks for rapid upward or downward motion.",
+      "tags": [
+        "craft",
+        "manga",
+        "speed",
+        "lines"
+      ],
+      "exports": [
+        "SpeedLines"
+      ]
+    },
+    {
+      "id": "square-wave-trace",
+      "kind": "primitive",
+      "title": "Square Wave Trace",
+      "summary": "Odd-harmonic Fourier square-wave synthesis rendered as SVG preview or Canvas2D oscilloscope trace.",
+      "tags": [
+        "craft",
+        "wave",
+        "oscilloscope",
+        "math"
+      ],
+      "exports": [
+        "SquareWaveTrace"
+      ]
+    },
+    {
+      "id": "stage",
+      "kind": "primitive",
+      "title": "Illuminated Stage",
+      "summary": "Dimmed backdrop image with pan/zoom camera and selective radial light pools.",
+      "tags": [
+        "stage",
+        "backdrop",
+        "lighting",
+        "camera"
+      ],
+      "exports": [
+        "Stage"
+      ]
+    },
+    {
+      "id": "stained-glass-glow",
+      "kind": "primitive",
+      "title": "Stained Glass Glow",
+      "summary": "Translucent diagonal stained-glass bands illuminated by a moving radial backlight.",
+      "tags": [
+        "craft",
+        "glass",
+        "glow",
+        "translucent"
+      ],
+      "exports": [
+        "StainedGlassGlow"
+      ]
+    },
+    {
+      "id": "subtitle",
+      "kind": "primitive",
+      "title": "Subtitle",
+      "summary": "Bottom-aligned bilingual subtitle bar with highlighted keyword tokens.",
+      "tags": [
+        "text",
+        "subtitle"
+      ],
+      "exports": [
+        "Subtitle",
+        "markSubtitleHighlight"
+      ]
+    },
+    {
+      "id": "texture-motion",
+      "kind": "primitive",
+      "title": "Texture Motion",
+      "summary": "Tactile object motions: LiftShadow card lift, ShimmerSweep specular highlight, StickerSlap 3-beat slap/peel, and SlotSnap row lock-in.",
+      "tags": [
+        "tactile",
+        "card",
+        "shadow",
+        "shimmer",
+        "sticker"
+      ],
+      "exports": [
+        "LiftShadow",
+        "ShimmerSweep",
+        "StickerSlap",
+        "SlotSnap"
+      ]
+    },
+    {
+      "id": "title-card",
+      "kind": "primitive",
+      "title": "Title Card",
+      "summary": "Blur-to-sharp display headline with expanding divider rule and subtitle, wired to DrawSlots.",
+      "tags": [
+        "text",
+        "title",
+        "opening"
+      ],
+      "exports": [
+        "TitleCard"
+      ]
+    },
+    {
+      "id": "verdict-stamp",
+      "kind": "primitive",
+      "title": "Verdict Stamp",
+      "summary": "High-impact rubber stamp overlay slamming onto the canvas with slight rotation.",
+      "tags": [
+        "overlay",
+        "stamp",
+        "verdict",
+        "emphasis"
+      ],
+      "exports": [
+        "VerdictStamp"
+      ]
+    },
+    {
+      "id": "window-lights-sequence",
+      "kind": "primitive",
+      "title": "Window Lights Sequence",
+      "summary": "Sequentially dims a row of illuminated architectural window panes while holding the last.",
+      "tags": [
+        "craft",
+        "architecture",
+        "lights",
+        "sequence"
+      ],
+      "exports": [
+        "WindowLightsSequence"
+      ]
+    },
+    {
+      "id": "woodblock-chips",
+      "kind": "primitive",
+      "title": "Woodblock Chips",
+      "summary": "15 spinning woodblock shavings flying along parabolic arcs.",
+      "tags": [
+        "craft",
+        "woodblock",
+        "particles",
+        "chips"
+      ],
+      "exports": [
+        "WoodblockChips"
+      ]
+    },
+    {
+      "id": "zoom-layer",
+      "kind": "primitive",
+      "title": "Zoom Layer",
+      "summary": "Spatial dive-in and pull-out transition wrapper around a shared focal coordinate.",
+      "tags": [
+        "transition",
+        "camera",
+        "zoom"
+      ],
+      "exports": [
+        "ZoomLayer"
+      ]
+    },
+    {
+      "id": "arrow",
+      "kind": "part",
+      "title": "Arrow",
+      "summary": "Hand-drawn curved pointer arrow connecting two canvas points, styled via the graphic DrawSlot.",
+      "tags": [
+        "annotation",
+        "arrow",
+        "pointer",
+        "callout"
+      ],
+      "exports": [
+        "Arrow",
+        "arrowShape"
+      ]
+    },
+    {
+      "id": "avatar",
+      "kind": "part",
+      "title": "Avatar",
+      "summary": "Customizable Open Peeps head vector shapes with 48 hair styles and 30 facial expressions.",
+      "tags": [
+        "character",
+        "head",
+        "avatar",
+        "open-peeps"
+      ],
+      "exports": [
+        "avatarShape",
+        "HAIR_STYLES",
+        "EXPRESSIONS"
+      ]
+    },
+    {
+      "id": "character",
+      "kind": "part",
+      "title": "Character",
+      "summary": "Articulated vector character with pose interpolation, stride cycles, body types, outfits, and held props.",
+      "tags": [
+        "character",
+        "skeleton",
+        "pose",
+        "animation"
+      ],
+      "exports": [
+        "Character",
+        "characterShape",
+        "POSE_MAP",
+        "POSES",
+        "BODY_TYPES",
+        "OUTFITS",
+        "SKIN_TONES",
+        "HAND_SHAPES"
+      ]
+    },
+    {
+      "id": "crowd-row",
+      "kind": "part",
+      "title": "Crowd Row",
+      "summary": "Row of varied standing characters with per-person dimming for visualizing ratios and attrition.",
+      "tags": [
+        "character",
+        "crowd",
+        "ratio",
+        "cohort"
+      ],
+      "exports": [
+        "CrowdRow"
+      ]
+    },
+    {
+      "id": "cutout-bitmap",
+      "kind": "part",
+      "title": "Cutout Bitmap",
+      "summary": "Tintable monochrome silhouettes, vintage collage engravings, torn paper scraps, and ransom letters.",
+      "tags": [
+        "bitmap",
+        "silhouette",
+        "collage",
+        "paper",
+        "cutout"
+      ],
+      "exports": [
+        "Silhouette",
+        "StickerCutout",
+        "silhouetteSvg",
+        "collageBitmap",
+        "paperScrap",
+        "clippedLetter"
+      ]
+    },
+    {
+      "id": "gauge-part",
+      "kind": "part",
+      "title": "Gauge Part",
+      "summary": "Semicircular dial gauge with active accent arc, tick marks, and rotating needle.",
+      "tags": [
+        "metric",
+        "gauge",
+        "dial",
+        "meter"
+      ],
+      "exports": [
+        "GaugePart",
+        "gaugeShape"
+      ]
+    },
+    {
+      "id": "graphic",
+      "kind": "part",
+      "title": "Graphic",
+      "summary": "Style-aware vector part renderer delegating any VectorShape to the active theme's graphic DrawSlot.",
+      "tags": [
+        "vector",
+        "renderer",
+        "slot",
+        "core"
+      ],
+      "exports": [
+        "Graphic",
+        "DefaultGraphic",
+        "ShapeSvg",
+        "ShapePath",
+        "defaultRoleColors",
+        "sampleGrid"
+      ]
+    },
+    {
+      "id": "posed-character",
+      "kind": "part",
+      "title": "Posed Character",
+      "summary": "Full-body Open Peeps character with 37 standing and seated presets and swappable head/expression.",
+      "tags": [
+        "character",
+        "full-body",
+        "open-peeps",
+        "seated"
+      ],
+      "exports": [
+        "PosedCharacter",
+        "posedCharacterShape",
+        "POSED_PRESETS"
+      ]
+    },
+    {
+      "id": "tabler-icons",
+      "kind": "part",
+      "title": "Tabler Icons",
+      "summary": "11 hand gesture icons and 199 everyday prop vector shapes sourced from Tabler Icons.",
+      "tags": [
+        "icons",
+        "hands",
+        "props",
+        "tabler"
+      ],
+      "exports": [
+        "HAND_ICONS",
+        "PROP_ICONS"
+      ]
+    },
+    {
+      "id": "tear-calendar",
+      "kind": "part",
+      "title": "Tear Calendar",
+      "summary": "Animated wall tear-off calendar with flying pages styled through card, headline, caption, and graphic slots.",
+      "tags": [
+        "time",
+        "calendar",
+        "counter",
+        "years"
+      ],
+      "exports": [
+        "TearCalendar"
+      ]
+    },
+    {
+      "id": "waveform-part",
+      "kind": "part",
+      "title": "Waveform Part",
+      "summary": "Symmetrical animated voice waveform bars driven by smooth deterministic noise.",
+      "tags": [
+        "audio",
+        "voice",
+        "waveform",
+        "sound"
+      ],
+      "exports": [
+        "WaveformPart",
+        "waveformShape"
+      ]
+    },
+    {
+      "id": "barn-doors",
+      "kind": "effect",
+      "title": "Barn Doors",
+      "summary": "Outgoing shot splits vertically down the center and slides open like double doors.",
+      "tags": [
+        "transition",
+        "split",
+        "reveal",
+        "doors",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "BarnDoors"
+      ]
+    },
+    {
+      "id": "chapter-push",
+      "kind": "effect",
+      "title": "Chapter Push",
+      "summary": "Incoming shot pushes cleanly upward from the bottom edge, displacing the outgoing shot.",
+      "tags": [
+        "transition",
+        "push",
+        "chapter",
+        "vertical",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "ChapterPush"
+      ]
+    },
+    {
+      "id": "chromatic",
+      "kind": "effect",
+      "title": "Chromatic Aberration",
+      "summary": "Subtle horizontal red/blue channel fringing for analog lens or CRT screen aesthetics.",
+      "tags": [
+        "post-fx",
+        "chromatic",
+        "rgb",
+        "lens",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Chromatic"
+      ]
+    },
+    {
+      "id": "cool",
+      "kind": "effect",
+      "title": "Cool Grade",
+      "summary": "Gentle cyan-blue midtone color balance shift for blueprint, science, and tech styles.",
+      "tags": [
+        "post-fx",
+        "color-grade",
+        "cool",
+        "blue",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Cool"
+      ]
+    },
+    {
+      "id": "glitch-bands",
+      "kind": "effect",
+      "title": "Glitch Bands",
+      "summary": "Irregular horizontal scan bands snap out of order with bright white tear edges into the next shot.",
+      "tags": [
+        "transition",
+        "glitch",
+        "digital",
+        "terminal",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "GlitchBands"
+      ]
+    },
+    {
+      "id": "glow-scanlines",
+      "kind": "effect",
+      "title": "Glow Scanlines",
+      "summary": "Luminous phosphor bloom, subtle RGB chromatic shift, and fine 4px CRT scanlines for terminal and dark HUD hero shots.",
+      "tags": [
+        "post-fx",
+        "hero",
+        "glow",
+        "scanlines",
+        "terminal",
+        "webgl"
+      ],
+      "category": "hero-post-fx",
+      "exports": [
+        "GlowScanlines"
+      ]
+    },
+    {
+      "id": "grain",
+      "kind": "effect",
+      "title": "Film Grain",
+      "summary": "Subtle static paper and film grain overlay that adds tactile grit without heavy bitrate bloat.",
+      "tags": [
+        "post-fx",
+        "grain",
+        "texture",
+        "film",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Grain"
+      ]
+    },
+    {
+      "id": "ink-bleed",
+      "kind": "effect",
+      "title": "Ink Bleed",
+      "summary": "Organic ink blot blooms outward from center with dark feathered edges revealing the next shot.",
+      "tags": [
+        "transition",
+        "ink",
+        "organic",
+        "paper",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "InkBleed"
+      ]
+    },
+    {
+      "id": "iris-circle",
+      "kind": "effect",
+      "title": "Iris Circle",
+      "summary": "Circular iris expands from the center of the frame to reveal the next shot.",
+      "tags": [
+        "transition",
+        "iris",
+        "circle",
+        "cinema",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "IrisCircle"
+      ]
+    },
+    {
+      "id": "light-leak-burn",
+      "kind": "effect",
+      "title": "Light Leak Burn",
+      "summary": "Warm analog light leak sweeps left-to-right and flashes over the cut into the next shot.",
+      "tags": [
+        "transition",
+        "film",
+        "light-leak",
+        "warm",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "LightLeakBurn"
+      ]
+    },
+    {
+      "id": "misprint",
+      "kind": "effect",
+      "title": "Risograph Misprint",
+      "summary": "Paper fiber texture paired with bold ink-plate registration offset and subtle ink speckle for printmaking styles.",
+      "tags": [
+        "post-fx",
+        "hero",
+        "misprint",
+        "risograph",
+        "print",
+        "webgl"
+      ],
+      "category": "hero-post-fx",
+      "exports": [
+        "Misprint"
+      ]
+    },
+    {
+      "id": "paper-grain",
+      "kind": "effect",
+      "title": "Paper Grain",
+      "summary": "Delicate tactile paper fiber and subtle fold texture tinted to the active palette background for editorial and illustrated styles.",
+      "tags": [
+        "post-fx",
+        "hero",
+        "paper",
+        "texture",
+        "editorial",
+        "webgl"
+      ],
+      "category": "hero-post-fx",
+      "exports": [
+        "PaperGrain"
+      ]
+    },
+    {
+      "id": "retro-crt",
+      "kind": "effect",
+      "title": "Retro CRT",
+      "summary": "Full broadcast CRT stack combining dense scanlines, chromatic aberration, analog static noise, and deep corner vignette.",
+      "tags": [
+        "post-fx",
+        "hero",
+        "crt",
+        "retro",
+        "broadcast",
+        "webgl"
+      ],
+      "category": "hero-post-fx",
+      "exports": [
+        "RetroCrt"
+      ]
+    },
+    {
+      "id": "scan-wipe",
+      "kind": "effect",
+      "title": "Scan Wipe",
+      "summary": "High-contrast vertical hairline sweeps smoothly across the frame, replacing the image in its wake.",
+      "tags": [
+        "transition",
+        "scan",
+        "engineering",
+        "wipe",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "ScanWipe"
+      ]
+    },
+    {
+      "id": "scanlines",
+      "kind": "effect",
+      "title": "Scanlines",
+      "summary": "Crisp 4px horizontal CRT scanline grid overlay for terminal and broadcast themes.",
+      "tags": [
+        "post-fx",
+        "scanlines",
+        "crt",
+        "terminal",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Scanlines"
+      ]
+    },
+    {
+      "id": "venetian-blinds",
+      "kind": "effect",
+      "title": "Venetian Blinds",
+      "summary": "Frame slices into ten horizontal slats that wipe downward in unison into the next shot.",
+      "tags": [
+        "transition",
+        "blinds",
+        "editorial",
+        "wipe",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "VenetianBlinds"
+      ]
+    },
+    {
+      "id": "vignette",
+      "kind": "effect",
+      "title": "Vignette",
+      "summary": "Soft radial edge darkening that draws visual focus toward the center of the composition.",
+      "tags": [
+        "post-fx",
+        "vignette",
+        "focus",
+        "dark",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Vignette"
+      ]
+    },
+    {
+      "id": "warm",
+      "kind": "effect",
+      "title": "Warm Grade",
+      "summary": "Gentle amber midtone color balance shift for paper, editorial, and storybook styles.",
+      "tags": [
+        "post-fx",
+        "color-grade",
+        "warm",
+        "amber",
+        "ffmpeg"
+      ],
+      "category": "simple-post-fx",
+      "exports": [
+        "Warm"
+      ]
+    },
+    {
+      "id": "whip-pan",
+      "kind": "effect",
+      "title": "Whip Pan",
+      "summary": "Fast horizontal whip-slide to the left for energetic topic switches and parallel cuts.",
+      "tags": [
+        "transition",
+        "whip",
+        "fast",
+        "slide",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "WhipPan"
+      ]
+    },
+    {
+      "id": "window-pass",
+      "kind": "effect",
+      "title": "Window Pass",
+      "summary": "Framed rectangular portal expands rapidly from the center, diving through into the incoming shot.",
+      "tags": [
+        "transition",
+        "portal",
+        "window",
+        "ui",
+        "ffmpeg"
+      ],
+      "category": "transition",
+      "exports": [
+        "WindowPass"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "sfx",
+      "title": "Confirm Chime",
+      "summary": "Harmonic bell chime (0.45s) for checkmarks, matches, and verified outcomes.",
+      "tags": [
+        "chime",
+        "confirm",
+        "success",
+        "check"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "rise",
+      "kind": "sfx",
+      "title": "Rise Whoosh",
+      "summary": "Band-passed pink noise swell (0.9s) for rising objects, fly-ins, and smooth scene lifts.",
+      "tags": [
+        "whoosh",
+        "entrance",
+        "transition",
+        "air"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "riser",
+      "kind": "sfx",
+      "title": "Tension Riser",
+      "summary": "Accelerating pitch sweep layered with bright white-noise build (0.7s) preceding an impact.",
+      "tags": [
+        "riser",
+        "build",
+        "anticipation",
+        "impact"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "scan",
+      "kind": "sfx",
+      "title": "Electronic Scan",
+      "summary": "Rising electronic frequency sweep with tremolo (1.5s) for HUD scans and callout sweeps.",
+      "tags": [
+        "scan",
+        "hud",
+        "electronic",
+        "sweep"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "shatter",
+      "kind": "sfx",
+      "title": "Glass Shatter",
+      "summary": "Low-end thud, decaying high-pass noise burst, and staggered crystalline chimes (1.6s).",
+      "tags": [
+        "shatter",
+        "impact",
+        "break",
+        "glass"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "slide",
+      "kind": "sfx",
+      "title": "Glass Slide Click",
+      "summary": "Crisp high-frequency glass slide and lock-in click (0.25s) for cards and UI panels.",
+      "tags": [
+        "click",
+        "ui",
+        "card",
+        "snap"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    },
+    {
+      "id": "stamp",
+      "kind": "sfx",
+      "title": "Verdict Stamp",
+      "summary": "Deep percussive thump with crisp transient attack (0.6s) for stamps and final verdicts.",
+      "tags": [
+        "stamp",
+        "thump",
+        "verdict",
+        "impact"
+      ],
+      "exports": [
+        "synthesizeWav",
+        "synthesizePcm"
+      ]
+    }
+  ]
+}

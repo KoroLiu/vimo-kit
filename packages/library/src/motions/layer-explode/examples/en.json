@@ -1,0 +1,56 @@
+{
+  "seconds": 7,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "layer-explode",
+  "data": {
+    "title": "Earth is layered like a boiled egg",
+    "layers": [
+      {
+        "name": "Inner Core",
+        "note": "Solid iron and nickel"
+      },
+      {
+        "name": "Outer Core",
+        "note": "Molten liquid metal"
+      },
+      {
+        "name": "Mantle",
+        "note": "Thickest rocky layer"
+      },
+      {
+        "name": "Crust",
+        "note": "Thin shell we live on"
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "Slice Earth open and it reveals four distinct layers.",
+      "start": 0.3,
+      "end": 2.2
+    },
+    {
+      "text": "The crust, mantle, outer core, and solid inner core.",
+      "start": 2.4,
+      "end": 4.4
+    },
+    {
+      "text": "Structured much like a hard-boiled egg.",
+      "start": 5,
+      "end": 6.2
+    }
+  ]
+}

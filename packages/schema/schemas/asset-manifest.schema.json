@@ -1,0 +1,86 @@
+{
+  "$ref": "#/definitions/AssetManifest",
+  "definitions": {
+    "AssetManifest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "primitive",
+            "part",
+            "effect",
+            "sfx"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "exports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "license": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "effectKind": {
+          "type": "string",
+          "enum": [
+            "signature",
+            "text",
+            "postfx",
+            "transition"
+          ]
+        },
+        "transitionConfig": {
+          "type": "object",
+          "properties": {
+            "xfade": {
+              "type": "string"
+            },
+            "expr": {
+              "type": "string"
+            },
+            "durationMultiplier": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 3
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "summary",
+        "exports"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

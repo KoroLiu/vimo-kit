@@ -1,0 +1,44 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "chart-grow",
+  "data": {
+    "title": "某开源项目每月新增 Star",
+    "value": 11700,
+    "unit": "Star",
+    "chart": "bar",
+    "items": [
+      { "name": "1 月", "value": 1200 },
+      { "name": "2 月", "value": 2100 },
+      { "name": "3 月", "value": 4800 },
+      { "name": "4 月", "value": 3600 }
+    ],
+    "highlight": "3 月",
+    "note": "3 月发布后翻倍"
+  },
+  "sentences": [
+    {
+      "text": "四个月一共涨了一万多颗星。",
+      "start": 0.2,
+      "end": 2.0
+    },
+    {
+      "text": "最猛的是发布那个月。",
+      "start": 2.3,
+      "end": 4.2
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pixel-art-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "pixel-art",
+  "palette": {
+    "bg": "#111A30",
+    "surface": "#273E56",
+    "ink": "#E7E3C5",
+    "muted": "#94A5AE",
+    "accent": "#EDBC73",
+    "accent2": "#52715A",
+    "accent3": "#95616A",
+    "font": "mono"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 2,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "STAGE 01",
+    "title": "16-Bit Craft",
+    "subtitle": "Limited palette quantization and crisp nearest-neighbor sprites."
+  },
+  "sentences": [
+    {
+      "text": "Every shape snaps to the active seven-color palette with crisp pixel edges.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["seven-color palette"]
+    }
+  ]
+}

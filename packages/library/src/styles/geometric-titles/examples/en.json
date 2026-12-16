@@ -1,0 +1,59 @@
+{
+  "id": "geometric-titles-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "geometric-titles",
+  "palette": {
+    "bg": "#211F27",
+    "surface": "#413139",
+    "ink": "#F5D7B4",
+    "muted": "#BCC4BC",
+    "accent": "#E15E44",
+    "accent2": "#D99B32",
+    "accent3": "#F5D7B4",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 900,
+      "regularWeight": 550
+    },
+    "shape": {
+      "radiusScale": 0.1,
+      "strokeScale": 1.25,
+      "shadow": "hard",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": true,
+      "grain": true
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "OPENING SEQUENCE",
+    "title": "Kinetic Cutouts",
+    "subtitle": "Diagonal mattes, iris apertures, and silkscreen grain."
+  },
+  "sentences": [
+    {
+      "text": "Bold diagonal slashes and circular apertures open the sequence with dramatic tension.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["diagonal slashes"]
+    }
+  ]
+}

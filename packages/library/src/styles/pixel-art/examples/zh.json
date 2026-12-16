@@ -1,0 +1,59 @@
+{
+  "id": "pixel-art-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "pixel-art",
+  "palette": {
+    "bg": "#111A30",
+    "surface": "#273E56",
+    "ink": "#E7E3C5",
+    "muted": "#94A5AE",
+    "accent": "#EDBC73",
+    "accent2": "#52715A",
+    "accent3": "#95616A",
+    "font": "mono"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 2,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "像素工艺",
+    "title": "经典像素风",
+    "subtitle": "有限色板吸附、阶梯像素轮廓与闪烁光标。"
+  },
+  "sentences": [
+    {
+      "text": "有限色板与最近邻像素网格，保留清晰利落的复古质感。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["有限色板"]
+    }
+  ]
+}

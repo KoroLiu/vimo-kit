@@ -1,0 +1,560 @@
+{
+  "version": "1.0.0",
+  "description": "Migration backlog passport for vimo-kit post-launch assets (6 draft visual styles and 37 remaining motion templates).",
+  "summary": {
+    "stylesBacklog": 6,
+    "motionsBacklog": 37,
+    "totalBacklog": 43
+  },
+  "styles": [
+    {
+      "id": "optical-glass",
+      "exportName": "OpticalGlass",
+      "title": "Optical Glass",
+      "category": "material-3d",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": ["three"],
+      "blockers": [
+        "Requires three.js WebGL shader pipeline excluded from lightweight v1 bundle",
+        "Draft status in upstream asset library; needs full DrawSlots and responsive verification"
+      ],
+      "notes": "Refractive frosted and optical glass aesthetic with chromatic dispersion."
+    },
+    {
+      "id": "oracle-bone",
+      "exportName": "OracleBone",
+      "title": "Oracle Bone",
+      "category": "heritage-craft",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Draft status in upstream asset library; needs complete DrawSlots implementation and bilingual typography tuning"
+      ],
+      "notes": "Incised bone and shell calligraphy surface with archaic carved linework."
+    },
+    {
+      "id": "stone-rubbing",
+      "exportName": "StoneRubbing",
+      "title": "Stone Rubbing",
+      "category": "heritage-craft",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Draft status in upstream asset library; needs ink-on-stone texture optimization and DrawSlots coverage"
+      ],
+      "notes": "Monochrome stele ink rubbing texture with weathered chisel grain."
+    },
+    {
+      "id": "phosphor-scope",
+      "exportName": "PhosphorScope",
+      "title": "Phosphor Scope",
+      "category": "retro-tech",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Draft status in upstream asset library; needs CRT phosphor bloom tuning and DrawSlots coverage"
+      ],
+      "notes": "Analog oscilloscope vector trace glow on dark phosphor graticule."
+    },
+    {
+      "id": "street-graffiti",
+      "exportName": "StreetGraffiti",
+      "title": "Street Graffiti",
+      "category": "illustration",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Draft status in upstream asset library; needs spray-paint stroke determinism and bilingual display font fallback"
+      ],
+      "notes": "Urban spray-paint stencil and wildstyle marker graphics on concrete surface."
+    },
+    {
+      "id": "sugar-painting",
+      "exportName": "SugarPainting",
+      "title": "Sugar Painting",
+      "category": "heritage-craft",
+      "license": "MIT",
+      "source": "first-party draft",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Draft status in upstream asset library; needs amber gloss stroke rendering and DrawSlots coverage"
+      ],
+      "notes": "Translucent caramelized sugar-thread folk craft lines over dark marble slate."
+    }
+  ],
+  "motions": [
+    {
+      "id": "score-slam",
+      "exportName": "ScoreSlam",
+      "title": "Score Slam",
+      "category": "compare-turn",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (score-slam)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation and Apache-2.0 NOTICE verification"],
+      "notes": "High-impact head-to-head score comparison slam with verdict banner."
+    },
+    {
+      "id": "clone-multiply",
+      "exportName": "CloneMultiply",
+      "title": "Clone Multiply",
+      "category": "metric",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (cloner-depth-echo)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Layered depth-echo card multiplication illustrating scale and exponential growth."
+    },
+    {
+      "id": "circle-callout",
+      "exportName": "CircleCallout",
+      "title": "Circle Callout",
+      "category": "metric",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (draw-svg-trace)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Animated SVG stroke trace around a key metric card with optional mini bars."
+    },
+    {
+      "id": "neon-number",
+      "exportName": "NeonNumber",
+      "title": "Neon Number",
+      "category": "metric",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (stroke-segment-build)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Single-stroke neon tube digit reveal constructed from vector segments."
+    },
+    {
+      "id": "morph-shape",
+      "exportName": "MorphShape",
+      "title": "Morph Shape",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "first-party",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Geometric shape morphing transition illustrating conceptual equivalence."
+    },
+    {
+      "id": "stage-spotlight-metric",
+      "exportName": "StageSpotlightMetric",
+      "title": "Stage Spotlight Metric",
+      "category": "metric",
+      "license": "MIT",
+      "source": "first-party",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Keynote-style dramatic overhead spotlight revealing a headline figure."
+    },
+    {
+      "id": "puzzle-map",
+      "exportName": "PuzzleMap",
+      "title": "Puzzle Map",
+      "category": "chart",
+      "license": "MIT",
+      "source": "first-party + world-atlas (ISC) / Natural Earth (Public Domain)",
+      "status": "backlog",
+      "dependencies": ["d3-geo", "topojson-client", "world-atlas"],
+      "blockers": [
+        "Requires d3-geo, topojson-client, and world-atlas geographic data packages excluded from lightweight v1",
+        "Requires bilingual EN/ZH place labels"
+      ],
+      "notes": "Interactive-style regional map assembly with historical route overlays."
+    },
+    {
+      "id": "dossier-card",
+      "exportName": "DossierCard",
+      "title": "Dossier Card",
+      "category": "evidence-outro",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (product-card-progressive-assemble)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Progressive profile card assembly with key facts and live inline correction."
+    },
+    {
+      "id": "dot-matrix-number",
+      "exportName": "DotMatrixNumber",
+      "title": "Dot Matrix Number",
+      "category": "chart",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (unit-dot-swarm-regroup-v2)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Categorized unit dot swarm regrouping into a giant vector numeral."
+    },
+    {
+      "id": "ink-stamp-title",
+      "exportName": "InkStampTitle",
+      "title": "Ink Stamp Title",
+      "category": "title-hook",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (brand-ink-open)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Bold inked headline reveal with staggered subtitle cadence."
+    },
+    {
+      "id": "shatter-assemble",
+      "exportName": "ShatterAssemble",
+      "title": "Shatter Assemble",
+      "category": "title-hook",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (fracture)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "3D fractured poster shards converging into a unified title card."
+    },
+    {
+      "id": "grid-illuminate",
+      "exportName": "GridIlluminate",
+      "title": "Grid Illuminate",
+      "category": "title-hook",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (icon-field-colorize)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Depends on migrated vector prop icons from packages/library/src/parts",
+        "Requires bilingual EN/ZH layout adaptation"
+      ],
+      "notes": "Full-screen icon grid illuminated by a sweeping color wave behind a two-line title."
+    },
+    {
+      "id": "card-conjure",
+      "exportName": "CardConjure",
+      "title": "Card Conjure",
+      "category": "compare-turn",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (magician-card-flourish)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Flourished hero card reveal settling beside an explanatory caption."
+    },
+    {
+      "id": "spatial-three-steps",
+      "exportName": "SpatialThreeSteps",
+      "title": "Spatial Three Steps",
+      "category": "structure-flow",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (basic-3d-scene)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "3D camera walkthrough across 2 to 4 numbered stage cards."
+    },
+    {
+      "id": "lead-word-phrase",
+      "exportName": "LeadWordPhrase",
+      "title": "Lead Word Phrase",
+      "category": "title-hook",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (lead-word-zoom-assemble)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH word-width measurement and line wrapping"],
+      "notes": "Zoom-assembled statement phrase anchored by a highlighted lead word."
+    },
+    {
+      "id": "outline-text-fill",
+      "exportName": "OutlineTextFill",
+      "title": "Outline Text Fill",
+      "category": "title-hook",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (outline-word-fill)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Hollow stroked display word that fills with solid accent ink on cue."
+    },
+    {
+      "id": "word-slot-cycle",
+      "exportName": "WordSlotCycle",
+      "title": "Word Slot Cycle",
+      "category": "compare-turn",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (pill-slot-cycle)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH sentence stem ordering"],
+      "notes": "Inline pill slot rapidly cycling through candidate words before locking onto the conclusion."
+    },
+    {
+      "id": "block-montage",
+      "exportName": "BlockMontage",
+      "title": "Block Montage",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "first-party (inspired by Lemo-Opuscar city-symphony)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Draft status in upstream asset library; needs responsive portrait layout"],
+      "notes": "Rhythmic architectural city-block montage synced to narration beats."
+    },
+    {
+      "id": "split-countdown",
+      "exportName": "SplitCountdown",
+      "title": "Split Countdown",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "first-party (inspired by Lemo-Opuscar countdown)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Draft status in upstream asset library; needs responsive portrait layout"],
+      "notes": "Split-screen countdown sequence pairing ticking stages with concise milestones."
+    },
+    {
+      "id": "three-word-relay",
+      "exportName": "ThreeWordRelay",
+      "title": "Three Word Relay",
+      "category": "evidence-outro",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (word-relay-geometry)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Geometric relay connecting three punchy conclusion words with a closing subtitle."
+    },
+    {
+      "id": "card-deck-fan",
+      "exportName": "CardDeckFan",
+      "title": "Card Deck Fan",
+      "category": "compare-turn",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (card-stack)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Fanning deck of 5 to 9 option cards with one selected card pulled forward."
+    },
+    {
+      "id": "stack-pile-up",
+      "exportName": "StackPileUp",
+      "title": "Stack Pile Up",
+      "category": "metric",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (list-stack-press)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Accumulating stack of item cards paired with a live incrementing counter."
+    },
+    {
+      "id": "ripple-spread",
+      "exportName": "RippleSpread",
+      "title": "Ripple Spread",
+      "category": "structure-flow",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (radial-wave)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Concentric radial wave expansion illustrating propagation from a single origin."
+    },
+    {
+      "id": "file-stack",
+      "exportName": "FileStack",
+      "title": "File Stack",
+      "category": "evidence-outro",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (research-card-stack-scroll)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Rapid fly-in stack of cited research cards culminating in a synthesis takeaway."
+    },
+    {
+      "id": "catalog-wall",
+      "exportName": "CatalogWall",
+      "title": "Catalog Wall",
+      "category": "structure-flow",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (bento-light-up)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Depends on migrated vector prop icons from packages/library/src/parts",
+        "Requires bilingual EN/ZH layout adaptation"
+      ],
+      "notes": "Bento-style overview grid (3x2 landscape / 2x3 portrait) lighting up sequentially."
+    },
+    {
+      "id": "scroll-brake",
+      "exportName": "ScrollBrake",
+      "title": "Scroll Brake",
+      "category": "compare-turn",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (changelog-scroll-brake)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Fast-scrolling chronological feed that brakes sharply onto one highlighted entry."
+    },
+    {
+      "id": "scan-callout",
+      "exportName": "ScanCallout",
+      "title": "Scan Callout",
+      "category": "structure-flow",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (scanline-annotate-focus)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Depends on migrated vector prop icons from packages/library/src/parts",
+        "Requires bilingual EN/ZH layout adaptation"
+      ],
+      "notes": "Horizontal scanline sweep annotating structural modules in sequence."
+    },
+    {
+      "id": "condense-word",
+      "exportName": "CondenseWord",
+      "title": "Condense Word",
+      "category": "evidence-outro",
+      "license": "Apache-2.0",
+      "source": "video-shotcraft (grain-dissolve)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Full sentence dissolving into particles and condensing into a single distilled keyword."
+    },
+    {
+      "id": "fold-cutaway",
+      "exportName": "FoldCutaway",
+      "title": "Fold Cutaway",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "Lemo-Opuscar (paper-popup)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Three-page CSS 3D pop-up book hinge revealing layered cutaway explanations."
+    },
+    {
+      "id": "group-breakdown",
+      "exportName": "GroupBreakdown",
+      "title": "Group Breakdown",
+      "category": "chart",
+      "license": "MIT",
+      "source": "Lemo-Opuscar (spreadsheet)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH table column sizing"],
+      "notes": "Summary comparison expanding into collapsible grouped spreadsheet rows."
+    },
+    {
+      "id": "slice-workstation",
+      "exportName": "SliceWorkstation",
+      "title": "Slice Workstation",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "first-party (inspired by Lemo-Opuscar assembly-line-diagram)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": [
+        "Depends on GaugePart from packages/library/src/parts",
+        "Requires bilingual EN/ZH layout adaptation"
+      ],
+      "notes": "Conveyor slicing workstation with synchronized output counter and gauge."
+    },
+    {
+      "id": "assembly-steps",
+      "exportName": "AssemblySteps",
+      "title": "Assembly Steps",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "Lemo-Opuscar (instruction-manual)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Three-step technical instruction manual assembly with magnifier callouts."
+    },
+    {
+      "id": "lightbox-depth-travel",
+      "exportName": "LightboxDepthTravel",
+      "title": "Lightbox Depth Travel",
+      "category": "structure-flow",
+      "license": "MIT",
+      "source": "Lemo-Opuscar (paper-lantern)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Requires bilingual EN/ZH layout adaptation"],
+      "notes": "Parallax camera travel through backlit paper-cut silhouette depth planes."
+    },
+    {
+      "id": "waterfall-chart",
+      "exportName": "WaterfallChart",
+      "title": "Waterfall Chart",
+      "category": "chart",
+      "license": "MIT",
+      "source": "Remocn (waterfall-chart)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Draft status in upstream asset library; needs bilingual axis labels and QA pass"],
+      "notes": "Cumulative positive/negative bridge chart decomposing a total into incremental steps."
+    },
+    {
+      "id": "treemap-chart",
+      "exportName": "TreemapChart",
+      "title": "Treemap Chart",
+      "category": "chart",
+      "license": "MIT",
+      "source": "Remocn (treemap-split)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Draft status in upstream asset library; needs bilingual tile label fitting and QA pass"],
+      "notes": "Squarified hierarchical area breakdown illustrating proportional composition."
+    },
+    {
+      "id": "slope-chart",
+      "exportName": "SlopeChart",
+      "title": "Slope Chart",
+      "category": "chart",
+      "license": "MIT",
+      "source": "Remocn (slope-chart)",
+      "status": "backlog",
+      "dependencies": [],
+      "blockers": ["Draft status in upstream asset library; needs bilingual collision-free labels and QA pass"],
+      "notes": "Before-and-after ranking slope chart with tapered connecting wedges."
+    },
+    {
+      "id": "dot-world-map",
+      "exportName": "DotWorldMap",
+      "title": "Dot World Map",
+      "category": "chart",
+      "license": "MIT",
+      "source": "Remocn (dot-map)",
+      "status": "backlog",
+      "dependencies": ["d3-geo"],
+      "blockers": [
+        "Draft status in upstream asset library; relies on world dot matrix coordinates and optional d3-geo projection helpers",
+        "Depends on Odometer primitive and bilingual legend labels"
+      ],
+      "notes": "Global dot-matrix map highlighting regional distribution with animated readout."
+    }
+  ]
+}

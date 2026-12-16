@@ -1,0 +1,163 @@
+{
+  "id": "layer-explode",
+  "title": "Layer Explode",
+  "category": "structure-flow",
+  "summary": "3/4 isometric stack that explodes upward into numbered layers with callouts, then slams back together into a conclusion title.",
+  "description": "Presents 2 to 6 stacked layers in 3/4 isometric perspective. On narration cue, the stack springs upward layer by layer while orbiting gently, a numbered callout list reveals each layer from top to bottom, and then the layers slam back in reverse order with a damped thud as an optional conclusion headline rises. Adapted from video-shotcraft exploded-view.",
+  "suitableFor": [
+    "Physical or conceptual anatomy and composition (Earth layers, batteries, software stacks)",
+    "Objects built from stacked components explained from inside out or outside in",
+    "Multi-tier architecture overviews with a concluding takeaway"
+  ],
+  "unsuitableFor": [
+    "Peer items that are not stacked or layered (use hub-spoke or bullet-points)",
+    "More than 6 layers",
+    "Quantitative comparisons across layers (use a chart template instead)"
+  ],
+  "tags": [
+    "layers",
+    "exploded-view",
+    "anatomy",
+    "3d",
+    "stack",
+    "architecture"
+  ],
+  "knobs": [
+    {
+      "name": "TILT_X",
+      "description": "Isometric camera pitch angle in degrees"
+    },
+    {
+      "name": "TILT_Z",
+      "description": "Initial isometric yaw angle in degrees before hover orbit"
+    },
+    {
+      "name": "GAP_Z",
+      "description": "Vertical Z-axis separation in pixels between adjacent exploded layers"
+    },
+    {
+      "name": "STAGGER",
+      "description": "Frame delay at 30fps between consecutive layers springing upward"
+    },
+    {
+      "name": "BACK",
+      "description": "Frame delay at 30fps between layers slamming back in reverse order"
+    },
+    {
+      "name": "BACK_DUR",
+      "description": "Frames at 30fps for each layer ease-in slam-back"
+    },
+    {
+      "name": "LABEL_EACH",
+      "description": "Frame stagger at 30fps for each numbered callout item"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "Apache-2.0",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 5,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "layers"
+    ],
+    "properties": {
+      "layers": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 6,
+        "description": "2 to 6 layers ordered from bottom (index 0) to top",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 24,
+              "description": "Short name of this layer"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 44,
+              "description": "Optional one-line note describing this layer"
+            }
+          }
+        }
+      },
+      "title": {
+        "type": "string",
+        "maxLength": 56,
+        "description": "Optional conclusion headline that rises after the layers reassemble"
+      }
+    }
+  },
+  "textLimits": {
+    "layers[].name": {
+      "maxCharsEn": 18,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "layers[].note": {
+      "maxCharsEn": 36,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    },
+    "title": {
+      "maxCharsEn": 46,
+      "maxWordsEn": 8,
+      "maxCharsZh": 14
+    }
+  },
+  "example": {
+    "seconds": 7,
+    "data": {
+      "title": "Earth is layered like a boiled egg",
+      "layers": [
+        {
+          "name": "Inner Core",
+          "note": "Solid iron and nickel"
+        },
+        {
+          "name": "Outer Core",
+          "note": "Molten liquid metal"
+        },
+        {
+          "name": "Mantle",
+          "note": "Thickest rocky layer"
+        },
+        {
+          "name": "Crust",
+          "note": "Thin shell we live on"
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "text": "Slice Earth open and it reveals four distinct layers.",
+        "start": 0.3,
+        "end": 2.2
+      },
+      {
+        "text": "The crust, mantle, outer core, and solid inner core.",
+        "start": 2.4,
+        "end": 4.4
+      },
+      {
+        "text": "Structured much like a hard-boiled egg.",
+        "start": 5,
+        "end": 6.2
+      }
+    ]
+  }
+}

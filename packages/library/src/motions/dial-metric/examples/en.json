@@ -1,0 +1,28 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "dial-metric",
+  "data": {
+    "nums": ["60", "45", "30", "20", "15", "10", "7", "5", "3"],
+    "hero": 6,
+    "title": "seconds to sleep",
+    "note": "The 4-7-8 breathing method"
+  },
+  "sentences": [
+    { "text": "With this breathing rhythm,", "start": 0.3, "end": 1.3 },
+    { "text": "you can drift off in seven seconds.", "start": 1.6, "end": 3.4 }
+  ]
+}

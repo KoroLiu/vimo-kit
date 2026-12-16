@@ -1,0 +1,59 @@
+{
+  "id": "geometric-titles-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "geometric-titles",
+  "palette": {
+    "bg": "#211F27",
+    "surface": "#413139",
+    "ink": "#F5D7B4",
+    "muted": "#BCC4BC",
+    "accent": "#E15E44",
+    "accent2": "#D99B32",
+    "accent3": "#F5D7B4",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 900,
+      "regularWeight": 550
+    },
+    "shape": {
+      "radiusScale": 0.1,
+      "strokeScale": 1.25,
+      "shadow": "hard",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": true,
+      "grain": true
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "开场片头",
+    "title": "几何剪纸片头",
+    "subtitle": "三十度斜切遮片、圆孔光圈与丝印错位标题。"
+  },
+  "sentences": [
+    {
+      "text": "粗粝丝印纸纹配合斜切遮片与光圈，瞬间拉满复古片头张力。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["斜切遮片"]
+    }
+  ]
+}

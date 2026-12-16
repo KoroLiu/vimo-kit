@@ -1,0 +1,106 @@
+{
+  "id": "duotone-risograph",
+  "title": "Duotone Risograph",
+  "summary": "Two-ink risograph overprint with fixed plate misregistration, multiply overlap, halftone dots, and open paper margins.",
+  "description": "Stencil-duplicated risograph print aesthetic using two spot inks with deliberate registration shift, multiply overprint edges, coarse halftone dot screens, and procedural fibrous print paper.",
+  "source": "Original procedural Canvas and SVG risograph texture and draw-slot implementation.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F6EDD6",
+    "surface": "#E8DABD",
+    "ink": "#174D43",
+    "muted": "#52695B",
+    "accent": "#0E574D",
+    "accent2": "#E83C1D",
+    "accent3": "#B9713F",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Restrict ink to two spot colors printed with a visible fixed plate offset and multiply overlap on generous cream paper stock. Use halftone dot bands on card edges and dual-plate underlines for emphasis, leaving wide unprinted paper breathing room.",
+  "pacing": "Start with paper stock and primary subjects present; reveal elements sequentially with narration so every plate completes cleanly at progress 1.",
+  "doList": [
+    "Show deliberate fixed misregistration between the two spot ink plates",
+    "Use multiply overprinting and halftone dot grain on graphic fills",
+    "Preserve generous open paper margins around headlines and captions"
+  ],
+  "dontList": [
+    "Avoid full-spectrum rainbow palettes, metallic gloss, or 3D shading",
+    "Avoid sterile perfectly aligned vector fills without riso grain"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.1,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "two-color risograph duotone spot-ink print illustration using strictly two ink colors with subtle fixed plate misregistration, overprint color overlap, and coarse halftone grain",
+    "enforcePalette": true,
+    "forbidden": [
+      "full-color rainbow palette",
+      "3D render",
+      "photorealistic",
+      "metallic gloss",
+      "smooth airbrush gradients",
+      "cast drop shadows"
+    ],
+    "container": "Misregistered risograph frame or open cream print paper with multiply blend mode",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "slideleft",
+      "wipeup"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": [
+      "grain"
+    ],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "risograph",
+    "printmaking",
+    "duotone",
+    "halftone",
+    "light"
+  ]
+}

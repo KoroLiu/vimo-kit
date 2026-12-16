@@ -1,0 +1,32 @@
+{
+  "id": "colored-pencil-atlas-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "colored-pencil-atlas",
+  "palette": {
+    "bg": "#F3ECD9",
+    "surface": "#E5D9BC",
+    "ink": "#383A31",
+    "muted": "#716956",
+    "accent": "#A44937",
+    "accent2": "#587957",
+    "accent3": "#567580",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "FIELD SPECIMEN 04",
+    "subtitle": "Colored-pencil crosshatching on warm paper"
+  },
+  "sentences": [
+    {
+      "text": "Naturalists recorded structure with layered pencil hatching and marginal notes.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["pencil hatching"]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "seconds": 6,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "structure-tree",
+  "data": {
+    "root": {
+      "name": "Vertebrates"
+    },
+    "children": [
+      {
+        "name": "Warm-blooded",
+        "children": [
+          {
+            "name": "Birds"
+          },
+          {
+            "name": "Mammals"
+          }
+        ]
+      },
+      {
+        "name": "Cold-blooded",
+        "children": [
+          {
+            "name": "Fish"
+          },
+          {
+            "name": "Amphibians"
+          },
+          {
+            "name": "Reptiles"
+          }
+        ]
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "Vertebrates split first into warm-blooded and cold-blooded groups.",
+      "start": 0.3,
+      "end": 2.2
+    },
+    {
+      "text": "Warm-blooded includes birds and mammals, while cold-blooded covers fish, amphibians, and reptiles.",
+      "start": 2.4,
+      "end": 5.4
+    }
+  ]
+}

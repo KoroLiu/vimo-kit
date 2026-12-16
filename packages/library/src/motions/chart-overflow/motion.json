@@ -1,0 +1,191 @@
+{
+  "id": "chart-overflow",
+  "title": "Chart Overflow",
+  "category": "chart",
+  "summary": "Line climbs steadily, then the final value shatters the chart ceiling and forces the Y-axis to rescale with a callout.",
+  "description": "Displays a top-left title over a full-width line chart. Historical values draw in smoothly during the first sentence. On the second sentence cue, the final value accelerates straight through the top axis ceiling with a crack, flying shards, and chart shake, hangs for a beat, then triggers a Y-axis rescale that flattens the old line and reveals a callout badge with the true final value.",
+  "suitableFor": [
+    "Explosive growth or sudden multi-fold surges (sales, users, compute, prices)",
+    "Stories of steady growth followed by a breakout year or tipping point",
+    "Exponential curves where the final step dwarfs all prior history"
+  ],
+  "unsuitableFor": [
+    "Datasets where the final value is less than 1.5x higher than prior values",
+    "Downward crashes or declines (this motion only breaks upward)",
+    "Comparing multiple lines on the same chart"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "growth",
+    "surge",
+    "rescale",
+    "reveal"
+  ],
+  "knobs": [
+    {
+      "name": "DRAW_FRAMES",
+      "description": "Frames (at 30fps) to draw the historical baseline curve"
+    },
+    {
+      "name": "WARN_LEAD_FRAMES",
+      "description": "Lead time in frames before breakout when the ceiling and top tick warn in accent color"
+    },
+    {
+      "name": "SHOCK_FRAMES",
+      "description": "Frames for the breakout segment to shoot past the ceiling"
+    },
+    {
+      "name": "HANG_FRAMES",
+      "description": "Pause frames while the line hangs above the broken ceiling before rescaling"
+    },
+    {
+      "name": "RESCALE_FRAMES",
+      "description": "Frames for the Y-axis ticks and scale to animate to the new ceiling"
+    },
+    {
+      "name": "SHOCK_OVER",
+      "description": "Overshoot height above the ceiling as a fraction of plot height"
+    },
+    {
+      "name": "KICK_PX",
+      "description": "Vertical impact shake amplitude in pixels when piercing the ceiling"
+    },
+    {
+      "name": "HOLD_FRAMES",
+      "description": "Minimum still hold frames at the end so viewers can read the final chart"
+    },
+    {
+      "name": "PUSH",
+      "description": "Subtle camera scale-in across the shot duration"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 6,
+  "maxSeconds": 15,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "title",
+      "labels",
+      "values",
+      "valueText"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40,
+        "description": "Top-left headline naming the metric"
+      },
+      "labels": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 12,
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10
+        },
+        "description": "X-axis tick labels matching values one-to-one (up to 8 recommended for 9:16)"
+      },
+      "values": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 12,
+        "items": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "description": "Numeric values for each tick; the final value must be significantly larger than earlier values"
+      },
+      "unit": {
+        "type": "string",
+        "maxLength": 18,
+        "description": "Optional unit displayed beneath the title"
+      },
+      "valueText": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 14,
+        "description": "Formatted hero value shown in the callout card (e.g. '3.52M')"
+      },
+      "note": {
+        "type": "string",
+        "maxLength": 36,
+        "description": "Optional short caption inside the callout card (e.g. '2.6x in one year')"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 40,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    },
+    "unit": {
+      "maxCharsEn": 18,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "valueText": {
+      "maxCharsEn": 14,
+      "maxWordsEn": 2,
+      "maxCharsZh": 7
+    },
+    "note": {
+      "maxCharsEn": 36,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    }
+  },
+  "example": {
+    "seconds": 7,
+    "data": {
+      "title": "Annual EV Sales",
+      "labels": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "values": [
+        75,
+        331,
+        507,
+        777,
+        1256,
+        1206,
+        1367,
+        3521
+      ],
+      "unit": "Thousands",
+      "valueText": "3.52M",
+      "note": "2.6x in a single year"
+    },
+    "sentences": [
+      {
+        "text": "Electric vehicle sales climbed steadily year after year.",
+        "start": 0.3,
+        "end": 2.3
+      },
+      {
+        "text": "Then in 2021, volume shattered the chart and surged past three point five million.",
+        "start": 2.6,
+        "end": 5.5
+      }
+    ]
+  }
+}

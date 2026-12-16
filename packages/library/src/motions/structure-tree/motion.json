@@ -1,0 +1,216 @@
+{
+  "id": "structure-tree",
+  "title": "Structure Tree",
+  "category": "structure-flow",
+  "summary": "Hierarchical tree that cascades from a root node with spark-led edges, spring-pulled child cards, and a gentle settle breath.",
+  "description": "Grows a 2- to 3-level hierarchy from a root node down through 2 to 3 children and up to 3 grandchildren each. Optional top prompt bar types in before the tree cascades. Edges draw ahead of nodes with a glowing spark tip, nodes spring out from their parent ports, and the completed tree breathes gently. Renders top-down in 16:9 and as an indented directory tree in 9:16. Adapted from video-shotcraft diagram-cascade-build.",
+  "suitableFor": [
+    "Taxonomies and classifications",
+    "Org charts, hierarchies, and family trees",
+    "Breaking one problem down into causes and sub-causes"
+  ],
+  "unsuitableFor": [
+    "More than 3 levels or over 7 total nodes in portrait mode",
+    "Many sources merging into one outcome (use converge instead)",
+    "Flat lists without parent-child hierarchy (use bullet-points or hub-spoke)"
+  ],
+  "tags": [
+    "tree",
+    "hierarchy",
+    "taxonomy",
+    "structure",
+    "cascade",
+    "org-chart"
+  ],
+  "knobs": [
+    {
+      "name": "LEVEL_GAP",
+      "description": "Frame delay at 30fps between consecutive tree depths"
+    },
+    {
+      "name": "SIBLING_STAGGER",
+      "description": "Frame stagger at 30fps between sibling nodes on the same level"
+    },
+    {
+      "name": "LEAD",
+      "description": "Frames at 30fps that each edge starts before its target node springs out"
+    },
+    {
+      "name": "EDGE_DUR",
+      "description": "Frames at 30fps for an edge path to draw completely"
+    },
+    {
+      "name": "TYPE_EACH",
+      "description": "Frames at 30fps per character typed in the optional prompt bar"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "Apache-2.0",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "root",
+      "children"
+    ],
+    "properties": {
+      "prompt": {
+        "type": "string",
+        "maxLength": 64,
+        "description": "Optional prompt sentence typed into a top pill bar before the tree builds"
+      },
+      "root": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 24,
+            "description": "Root node title"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 36,
+            "description": "Optional subtitle on the root node"
+          }
+        }
+      },
+      "children": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 3,
+        "description": "2 to 3 child branches, each optionally holding 0 to 3 grandchildren",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 24,
+              "description": "Child node title"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 36,
+              "description": "Optional subtitle on the child node"
+            },
+            "children": {
+              "type": "array",
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 24,
+                    "description": "Grandchild node title"
+                  },
+                  "note": {
+                    "type": "string",
+                    "maxLength": 36,
+                    "description": "Optional subtitle on the grandchild node"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "prompt": {
+      "maxCharsEn": 56,
+      "maxWordsEn": 10,
+      "maxCharsZh": 20
+    },
+    "root.name": {
+      "maxCharsEn": 20,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "root.note": {
+      "maxCharsEn": 30,
+      "maxWordsEn": 5,
+      "maxCharsZh": 10
+    },
+    "children[].name": {
+      "maxCharsEn": 18,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "children[].note": {
+      "maxCharsEn": 28,
+      "maxWordsEn": 5,
+      "maxCharsZh": 10
+    }
+  },
+  "example": {
+    "seconds": 6,
+    "data": {
+      "root": {
+        "name": "Vertebrates"
+      },
+      "children": [
+        {
+          "name": "Warm-blooded",
+          "children": [
+            {
+              "name": "Birds"
+            },
+            {
+              "name": "Mammals"
+            }
+          ]
+        },
+        {
+          "name": "Cold-blooded",
+          "children": [
+            {
+              "name": "Fish"
+            },
+            {
+              "name": "Amphibians"
+            },
+            {
+              "name": "Reptiles"
+            }
+          ]
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "text": "Vertebrates split first into warm-blooded and cold-blooded groups.",
+        "start": 0.3,
+        "end": 2.2
+      },
+      {
+        "text": "Warm-blooded includes birds and mammals, while cold-blooded covers fish, amphibians, and reptiles.",
+        "start": 2.4,
+        "end": 5.4
+      }
+    ]
+  }
+}

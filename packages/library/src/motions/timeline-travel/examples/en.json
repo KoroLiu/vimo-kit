@@ -1,0 +1,73 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "timeline-travel",
+  "data": {
+    "kicker": "FOLDING MILESTONES",
+    "title": "Every fold doubles the height",
+    "stops": [
+      {
+        "label": "Fold 27",
+        "sub": "13 km",
+        "title": "Past Everest",
+        "desc": "Mount Everest stands 8.8 km tall.",
+        "metric": "134M layers",
+        "far": "27"
+      },
+      {
+        "label": "Fold 32",
+        "sub": "429 km",
+        "title": "Past the ISS",
+        "desc": "The space station orbits at 400 km.",
+        "metric": "4.3B layers",
+        "far": "32"
+      },
+      {
+        "label": "Fold 39",
+        "sub": "55,000 km",
+        "title": "Beyond the Equator",
+        "desc": "Earth's circumference is 40,000 km.",
+        "metric": "550B layers",
+        "far": "39"
+      },
+      {
+        "label": "Fold 42",
+        "sub": "440,000 km",
+        "title": "Reaches the Moon",
+        "desc": "Earth to the Moon is 384,000 km.",
+        "metric": "4.4T layers",
+        "far": "42"
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "By fold 32, the paper stack passes the space station.",
+      "start": 0.3,
+      "end": 1.8
+    },
+    {
+      "text": "By fold 39, it stretches farther than Earth's equator.",
+      "start": 2,
+      "end": 3.3
+    },
+    {
+      "text": "At fold 42, it reaches all the way to the Moon.",
+      "start": 3.5,
+      "end": 4.8
+    }
+  ]
+}

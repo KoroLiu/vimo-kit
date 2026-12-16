@@ -1,0 +1,32 @@
+{
+  "id": "noir-manga-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "noir-manga",
+  "palette": {
+    "bg": "#F8F8F8",
+    "surface": "#E0E0E0",
+    "ink": "#101010",
+    "muted": "#606060",
+    "accent": "#101010",
+    "accent2": "#777777",
+    "accent3": "#B0B0B0",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "BLACK INK IMPACT!",
+    "subtitle": "Screentone dots, panels, and speed lines"
+  },
+  "sentences": [
+    {
+      "text": "Pure black ink, screentone dots, and sharp speed lines drive every beat.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["speed lines"]
+    }
+  ]
+}

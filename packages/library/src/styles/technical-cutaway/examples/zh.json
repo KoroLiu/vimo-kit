@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "technical-cutaway",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#F5EAD1",
+    "surface": "#DFCEAA",
+    "ink": "#303E47",
+    "muted": "#615E5A",
+    "accent": "#C36A42",
+    "accent2": "#639A85",
+    "accent3": "#303E47",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "图 02 · 传动比 3:1",
+    "headline": "擒纵轮系啮合",
+    "sub": "暖羊皮分色机械图与自身暗调轮廓线"
+  },
+  "sentences": [
+    {
+      "text": "相邻渐开线齿轮沿节圆精准相切，按严格齿数比反相啮合运转。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["渐开线齿轮", "节圆"]
+    }
+  ]
+}

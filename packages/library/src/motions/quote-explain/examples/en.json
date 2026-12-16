@@ -1,0 +1,36 @@
+{
+  "seconds": 6.5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "quote-explain",
+  "data": {
+    "source": "Journal of Sleep Research, 2024",
+    "lines": [
+      "Across 1,240 adult participants monitored over 12 weeks,",
+      "consistent wake times outperformed total sleep duration",
+      "as a predictor of daytime cognitive alertness.",
+      "Even a 90-minute weekend shift delayed melatonin onset."
+    ],
+    "points": [
+      { "text": "Regularity beats raw hours", "ref": 1, "note": "Consistent wake time was the #1 signal" },
+      { "text": "Weekend sleep-ins backfire", "ref": 3, "note": "A 90-minute drift shifts circadian rhythm" }
+    ]
+  },
+  "sentences": [
+    { "text": "A twelve-week sleep study tracked over twelve hundred adults.", "start": 0.25, "end": 2.0 },
+    { "text": "First, waking at the same time mattered more than total hours.", "start": 2.2, "end": 4.2 },
+    { "text": "Second, sleeping in on weekends delayed melatonin onset.", "start": 4.4, "end": 6.2 }
+  ]
+}

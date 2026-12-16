@@ -1,0 +1,228 @@
+{
+  "id": "timeline-travel",
+  "title": "Timeline Travel",
+  "category": "structure-flow",
+  "summary": "Accelerating camera sweep along a horizontal timeline axis with spring-popping milestone cards and a final zoom-in.",
+  "description": "Renders 3 to 5 sequential stops along a graduated horizontal axis. The camera accelerates across each stop as milestone cards spring upright, parallax numerals drift behind, and the camera brakes and zooms 1.28x into the highlighted final stop. Adapted from video-shotcraft timeline-travel.",
+  "suitableFor": [
+    "Sequential milestones or escalating scale steps",
+    "Historical progressions, version histories, or yearly timelines",
+    "Multi-step escalations culminating in a hero final stop"
+  ],
+  "unsuitableFor": [
+    "Only 1 or 2 data points (use a metric hero template instead)",
+    "More than 5 stops (cards pass too quickly to read)",
+    "Unordered items with no sequence (use bullet-points instead)"
+  ],
+  "tags": [
+    "timeline",
+    "milestones",
+    "sequence",
+    "camera",
+    "history",
+    "parallax"
+  ],
+  "knobs": [
+    {
+      "name": "GAP_FRAMES",
+      "description": "Horizontal travel frames between adjacent stops at 30fps"
+    },
+    {
+      "name": "CURVE",
+      "description": "Progress waypoints [0, 0.055, 0.9, 1] for ease-in, sprint, and sharp brake"
+    },
+    {
+      "name": "POP_LEAD",
+      "description": "Frames before camera arrival when each card starts springing up"
+    },
+    {
+      "name": "ZOOM",
+      "description": "Final camera zoom factor after braking at the hero stop"
+    },
+    {
+      "name": "ZOOM_FRAMES",
+      "description": "Duration in frames at 30fps for the final zoom-in"
+    },
+    {
+      "name": "PARALLAX",
+      "description": "Background numeral speed ratio relative to foreground camera motion"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "Apache-2.0",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 4,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "stops"
+    ],
+    "properties": {
+      "kicker": {
+        "type": "string",
+        "maxLength": 36,
+        "description": "Optional uppercase or short kicker in the top-left corner"
+      },
+      "title": {
+        "type": "string",
+        "maxLength": 56,
+        "description": "Optional header title in the top-left corner"
+      },
+      "stops": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 5,
+        "description": "3 to 5 ordered stops; the last stop receives hero accent styling",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "label",
+            "title"
+          ],
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20,
+              "description": "Primary axis tick label such as Fold 32 or 1969"
+            },
+            "sub": {
+              "type": "string",
+              "maxLength": 24,
+              "description": "Secondary line below the axis label"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32,
+              "description": "Card headline for this milestone"
+            },
+            "desc": {
+              "type": "string",
+              "maxLength": 72,
+              "description": "Short 1 to 2 line description inside the card"
+            },
+            "metric": {
+              "type": "string",
+              "maxLength": 32,
+              "description": "Footer metric callout inside the card"
+            },
+            "far": {
+              "type": "string",
+              "maxLength": 8,
+              "description": "Optional oversized background parallax text such as a year or index"
+            }
+          }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "kicker": {
+      "maxCharsEn": 30,
+      "maxWordsEn": 5,
+      "maxCharsZh": 10
+    },
+    "title": {
+      "maxCharsEn": 46,
+      "maxWordsEn": 8,
+      "maxCharsZh": 14
+    },
+    "stops[].label": {
+      "maxCharsEn": 14,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "stops[].sub": {
+      "maxCharsEn": 18,
+      "maxWordsEn": 3,
+      "maxCharsZh": 8
+    },
+    "stops[].title": {
+      "maxCharsEn": 24,
+      "maxWordsEn": 4,
+      "maxCharsZh": 9
+    },
+    "stops[].desc": {
+      "maxCharsEn": 60,
+      "maxWordsEn": 11,
+      "maxCharsZh": 26
+    },
+    "stops[].metric": {
+      "maxCharsEn": 24,
+      "maxWordsEn": 4,
+      "maxCharsZh": 12
+    },
+    "stops[].far": {
+      "maxCharsEn": 6,
+      "maxWordsEn": 1,
+      "maxCharsZh": 4
+    }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "kicker": "FOLDING MILESTONES",
+      "title": "Every fold doubles the height",
+      "stops": [
+        {
+          "label": "Fold 27",
+          "sub": "13 km",
+          "title": "Past Everest",
+          "desc": "Mount Everest stands 8.8 km tall.",
+          "metric": "134M layers",
+          "far": "27"
+        },
+        {
+          "label": "Fold 32",
+          "sub": "429 km",
+          "title": "Past the ISS",
+          "desc": "The space station orbits at 400 km.",
+          "metric": "4.3B layers",
+          "far": "32"
+        },
+        {
+          "label": "Fold 39",
+          "sub": "55,000 km",
+          "title": "Beyond the Equator",
+          "desc": "Earth's circumference is 40,000 km.",
+          "metric": "550B layers",
+          "far": "39"
+        },
+        {
+          "label": "Fold 42",
+          "sub": "440,000 km",
+          "title": "Reaches the Moon",
+          "desc": "Earth to the Moon is 384,000 km.",
+          "metric": "4.4T layers",
+          "far": "42"
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "text": "By fold 32, the paper stack passes the space station.",
+        "start": 0.3,
+        "end": 1.8
+      },
+      {
+        "text": "By fold 39, it stretches farther than Earth's equator.",
+        "start": 2,
+        "end": 3.3
+      },
+      {
+        "text": "At fold 42, it reaches all the way to the Moon.",
+        "start": 3.5,
+        "end": 4.8
+      }
+    ]
+  }
+}

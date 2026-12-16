@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "keynote-stage",
+  "palette": {
+    "bg": "#080B11",
+    "surface": "#202734",
+    "ink": "#F0F2F4",
+    "muted": "#8996A6",
+    "accent": "#C1EF64",
+    "accent2": "#809CC6",
+    "accent3": "#AAB2C6",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "新品发布",
+    "headline": "暗场光束下的精密架构",
+    "sub": "斜向窄光扫过深灰展台，微亮倒影沿台面衰减"
+  },
+  "sentences": [
+    {
+      "text": "斜向窄光扫过深灰展品，完整呈现精密工艺结构。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["精密工艺"]
+    }
+  ]
+}

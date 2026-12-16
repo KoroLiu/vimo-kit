@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "ukiyo-woodblock",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#EFE0BE",
+    "surface": "#FFF4D8",
+    "ink": "#272A35",
+    "muted": "#776E5F",
+    "accent": "#234572",
+    "accent2": "#7496B1",
+    "accent3": "#B24B37",
+    "font": "serif"
+  },
+  "data": {
+    "kicker": "版画工艺",
+    "headline": "平涂色版如何刻出巨浪纵深",
+    "sub": "主版刀线、普鲁士蓝摺染与和纸留白的套印秩序"
+  },
+  "sentences": [
+    {
+      "text": "四块平涂色版层层套印，在和纸上刻出巨浪翻涌的纵深感。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["平涂色版"]
+    }
+  ]
+}

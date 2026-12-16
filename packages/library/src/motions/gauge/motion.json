@@ -1,0 +1,74 @@
+{
+  "id": "gauge",
+  "title": "Gauge Readout",
+  "category": "metric",
+  "summary": "One to three instrument dials sweep full scale on self-test, then spring back to live values.",
+  "description": "Displays 1 to 3 circular gauges side by side (or 1 over 2 in portrait). Needles ignite in a staggered wave, sweep full range like an instrument self-test, overshoot slightly on return, and pop digital readouts on lock.",
+  "suitableFor": [
+    "Presenting 1 to 3 bounded instrument metrics (speed, heart rate, temperature, score)",
+    "Dashboard self-test style reveals"
+  ],
+  "unsuitableFor": [
+    "Time-series trends over time (use live-curve or chart-grow)",
+    "More than 3 simultaneous metrics"
+  ],
+  "tags": ["metric", "gauge", "dial", "dashboard", "readout"],
+  "knobs": [
+    { "name": "STAGGER", "description": "Frame delay between consecutive dial ignitions at 30fps." },
+    { "name": "SWEEP", "description": "Duration in frames of the initial full-scale needle sweep." },
+    { "name": "OVERSHOOT", "description": "Normalized return overshoot ratio (8 deg out of 240 deg arc)." },
+    { "name": "POP_LAG", "description": "Frames after ignition when the numeric readout pops in." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft needle-sweep-selftest)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 8,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["gauges"],
+    "properties": {
+      "title": { "type": "string", "maxLength": 48, "description": "Optional header title above the gauges." },
+      "gauges": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "value"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "maxLength": 28, "description": "Metric label under the dial." },
+            "value": { "type": "number", "minimum": 0, "description": "Measured value." },
+            "max": { "type": "number", "exclusiveMinimum": 0, "description": "Full-scale maximum (default 100)." },
+            "unit": { "type": "string", "maxLength": 12, "description": "Unit suffix." },
+            "display": { "type": "string", "maxLength": 12, "description": "Optional custom display string." }
+          }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "title": { "maxCharsEn": 36, "maxWordsEn": 6, "maxCharsZh": 14 },
+    "gauges[].name": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 6 },
+    "gauges[].unit": { "maxCharsEn": 10, "maxWordsEn": 2, "maxCharsZh": 5 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "title": "Vital Signs Check",
+      "gauges": [
+        { "name": "Systolic BP", "value": 128, "max": 200, "unit": "mmHg" },
+        { "name": "Heart Rate", "value": 72, "max": 180, "unit": "bpm" },
+        { "name": "Blood Oxygen", "value": 98, "max": 100, "unit": "%" }
+      ]
+    },
+    "sentences": [
+      { "text": "Let us run a quick vitals check:", "start": 0.3, "end": 1.4 },
+      { "text": "Blood pressure 128, heart rate 72, oxygen 98 percent.", "start": 1.6, "end": 4.0 }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "diagram-journal",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#F6F5F0",
+    "surface": "#E5E3DB",
+    "ink": "#14181D",
+    "muted": "#5A5955",
+    "accent": "#E84718",
+    "accent2": "#69828D",
+    "accent3": "#2A323B",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "剖面 A-A · ISO 128",
+    "headline": "热核结构剖面",
+    "sub": "硬核工业技术期刊与严格 45° 工程剖面线"
+  },
+  "sentences": [
+    {
+      "text": "虚线剖切平面匀速扫开内部结构，严格 45° 工程剖面线标出材料截面。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["剖切平面", "45° 工程剖面线"]
+    }
+  ]
+}

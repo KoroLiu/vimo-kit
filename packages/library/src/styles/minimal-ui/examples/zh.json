@@ -1,0 +1,48 @@
+{
+  "id": "minimal-ui-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "minimal-ui",
+  "palette": {
+    "bg": "#F4F5F7",
+    "surface": "#FFFFFF",
+    "ink": "#111318",
+    "muted": "#6B7280",
+    "accent": "#2563EB",
+    "accent2": "#10B981",
+    "accent3": "#F43F5E",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "tone": "light",
+    "glow": 0,
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "产品更新",
+    "title": "极简界面动效",
+    "subtitle": "浅色卡片、弹簧手感，一次只聚焦一处变化。"
+  },
+  "sentences": [
+    {
+      "text": "干净的界面卡片配合弹簧交互，自然引导观众视线。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["弹簧交互"]
+    }
+  ]
+}

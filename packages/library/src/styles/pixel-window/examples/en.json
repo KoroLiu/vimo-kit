@@ -1,0 +1,59 @@
+{
+  "id": "pixel-window-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "pixel-window",
+  "palette": {
+    "bg": "#ECF1F1",
+    "surface": "#D2E0E2",
+    "ink": "#25313E",
+    "muted": "#615E5A",
+    "accent": "#D65B43",
+    "accent2": "#7C9EAC",
+    "accent3": "#25313E",
+    "font": "mono"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 820,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.3,
+      "strokeScale": 1.2,
+      "shadow": "hard",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.2,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "OS-VIEW 1.0",
+    "title": "Living Desktop",
+    "subtitle": "Crisp pixel chrome, status cells, and live typing logs."
+  },
+  "sentences": [
+    {
+      "text": "Retro desktop windows bring code diffs and system metrics to life.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["Retro desktop windows"]
+    }
+  ]
+}

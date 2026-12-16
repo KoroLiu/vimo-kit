@@ -1,0 +1,532 @@
+{
+  "$ref": "#/definitions/StyleManifest",
+  "definitions": {
+    "StyleManifest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "official",
+            "draft"
+          ],
+          "default": "official"
+        },
+        "hasStage": {
+          "type": "boolean"
+        },
+        "usesPaletteOnly": {
+          "type": "boolean"
+        },
+        "palette": {
+          "type": "object",
+          "properties": {
+            "bg": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Canvas background color"
+            },
+            "surface": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Card or elevated surface color"
+            },
+            "ink": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Primary foreground text and ink color"
+            },
+            "muted": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Secondary or muted label color"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Primary accent color"
+            },
+            "accent2": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Secondary accent color"
+            },
+            "accent3": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Warning or tertiary accent color"
+            },
+            "font": {
+              "type": "string",
+              "enum": [
+                "sans",
+                "serif",
+                "mono"
+              ],
+              "description": "Default font family role"
+            }
+          },
+          "required": [
+            "bg",
+            "surface",
+            "ink",
+            "muted",
+            "accent",
+            "accent2",
+            "accent3",
+            "font"
+          ],
+          "additionalProperties": false
+        },
+        "aspects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "16:9",
+              "9:16"
+            ]
+          },
+          "minItems": 1
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "promptGuide": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pacing": {
+          "type": "string"
+        },
+        "doList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dontList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contract": {
+          "type": "object",
+          "properties": {
+            "typography": {
+              "type": "object",
+              "properties": {
+                "fonts": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    },
+                    "body": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    },
+                    "number": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "boldWeight": {
+                  "type": "number",
+                  "minimum": 100,
+                  "maximum": 900
+                },
+                "regularWeight": {
+                  "type": "number",
+                  "minimum": 100,
+                  "maximum": 900
+                }
+              },
+              "additionalProperties": false
+            },
+            "shape": {
+              "type": "object",
+              "properties": {
+                "radiusScale": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "strokeScale": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "shadow": {
+                  "type": "string",
+                  "enum": [
+                    "soft",
+                    "hard",
+                    "none"
+                  ]
+                },
+                "card": {
+                  "type": "string",
+                  "enum": [
+                    "solid",
+                    "outline",
+                    "none"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            "glow": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "emphasis": {
+              "type": "string",
+              "enum": [
+                "highlight",
+                "invert",
+                "underline",
+                "circle"
+              ]
+            },
+            "tone": {
+              "type": "string",
+              "enum": [
+                "dark",
+                "light"
+              ]
+            },
+            "atmosphere": {
+              "type": "object",
+              "properties": {
+                "dust": {
+                  "type": "boolean"
+                },
+                "vignette": {
+                  "type": "boolean"
+                },
+                "grain": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "motion": {
+              "type": "object",
+              "properties": {
+                "feel": {
+                  "type": "string",
+                  "enum": [
+                    "smooth",
+                    "stepped12"
+                  ]
+                },
+                "bounce": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "curve": {
+                  "type": "string",
+                  "enum": [
+                    "eased",
+                    "linear"
+                  ]
+                },
+                "blur": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "imageContract": {
+          "type": "object",
+          "properties": {
+            "mediumAndView": {
+              "type": "string",
+              "minLength": 1
+            },
+            "enforcePalette": {
+              "type": "boolean"
+            },
+            "forbidden": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "container": {
+              "type": "string"
+            },
+            "blendMode": {
+              "type": "string",
+              "enum": [
+                "normal",
+                "multiply",
+                "screen"
+              ]
+            },
+            "layeredMode": {
+              "type": "string",
+              "enum": [
+                "single",
+                "exploded"
+              ]
+            }
+          },
+          "required": [
+            "mediumAndView"
+          ],
+          "additionalProperties": false
+        },
+        "transitionPostFx": {
+          "type": "object",
+          "properties": {
+            "transitions": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "fade",
+                      "fadeblack",
+                      "fadewhite",
+                      "dissolve",
+                      "wipeleft",
+                      "wiperight",
+                      "wipeup",
+                      "wipedown",
+                      "slideleft",
+                      "slideright",
+                      "slideup",
+                      "slidedown",
+                      "smoothleft",
+                      "smoothup",
+                      "circleopen",
+                      "circleclose",
+                      "rectcrop",
+                      "radial",
+                      "pixelize",
+                      "hblur",
+                      "zoomin",
+                      "squeezeh",
+                      "hlslice",
+                      "vuslice",
+                      "diagtl",
+                      "vertopen",
+                      "horzopen"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                  }
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 4
+            },
+            "transitionSeconds": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 1
+            },
+            "postFx": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "grain",
+                  "vignette",
+                  "chromatic",
+                  "scanlines",
+                  "warm",
+                  "cool"
+                ]
+              },
+              "maxItems": 4
+            },
+            "heroPostFx": {
+              "type": "string",
+              "enum": [
+                "glow-scanlines",
+                "paper-grain",
+                "retro-crt",
+                "misprint"
+              ]
+            }
+          },
+          "required": [
+            "transitions"
+          ],
+          "additionalProperties": false
+        },
+        "drawSlots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "crafts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "layer": {
+                "type": "string",
+                "enum": [
+                  "stage",
+                  "subject",
+                  "typography",
+                  "shape",
+                  "emphasis",
+                  "foreground"
+                ]
+              },
+              "usage": {
+                "type": "string",
+                "minLength": 1
+              },
+              "props": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "enum",
+                        "node",
+                        "object"
+                      ]
+                    },
+                    "range": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "description": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "type"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "locked": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "name",
+              "layer",
+              "usage"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "summary",
+        "description",
+        "source",
+        "license",
+        "palette",
+        "aspects",
+        "promptGuide"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

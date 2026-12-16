@@ -1,0 +1,136 @@
+{
+  "id": "holo-reticle",
+  "title": "Holo Reticle",
+  "summary": "Dark-field holographic HUD with rotating segmented reticle rings, vertical micro-rulers, 3D wireframe scan beam, and telemetry readouts.",
+  "description": "High-contrast holographic HUD aesthetic rendered purely in deterministic SVG/CSS. Features dark radial telemetry backdrops, scrolling side micro-rulers, rotating multi-ring segmented reticles, 3D perspective wireframe projections with upward scan planes, right-to-left scramble-decoding typography, and lock-on targeting brackets.",
+  "source": "Adapted from Lemo-Opuscar styles/hologram-hud (MIT: demo/engine/holo.js, demo/engine/hud.js) ported to lightweight deterministic SVG/CSS with vimo-kit palettes and DrawSlots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#101F2B",
+    "surface": "#223D50",
+    "ink": "#E6F7FD",
+    "muted": "#BCC4BC",
+    "accent": "#7AE0DB",
+    "accent2": "#6DA6CB",
+    "accent3": "#E6F7FD",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Dark-field holographic HUD with counter-rotating segmented reticle rings, vertical side micro-rulers, bottom-up 3D wireframe scan reveals, and scramble-decoding telemetry cards. Preserve quiet dark negative space around the hologram and keep text panels legible with dark translucent backplates.",
+  "pacing": "Illuminate the projection base ring first, sweep the horizontal scan beam upward to reveal the 3D wireframe, snap the lock-on reticle into alignment, then expand telemetry panels and settle rolling numeric readouts.",
+  "doList": [
+    "Pair luminous cyan-teal wireframe contours with quiet dark navy negative space",
+    "Use right-to-left scramble decoding and crisp lock-on brackets for telemetry emphasis",
+    "Keep glowing accents restrained so text panels maintain high contrast"
+  ],
+  "dontList": [
+    "Do not render heavy opaque 3D metallic shading or warm paper textures",
+    "Do not clutter the entire screen with overlapping HUD widgets",
+    "Do not add bouncy overshoot or motion blur"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 660,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.15,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0.4,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "clean dark-mode holographic technical wireframe schematic with crisp luminous cyan-blue structural contour lines, fine tick marks, and translucent scan-line interior",
+    "enforcePalette": true,
+    "forbidden": [
+      "opaque heavy solid 3D metal",
+      "photorealistic shading",
+      "muddy dark solid blocks",
+      "wooden or warm paper textures",
+      "background HUD clutter"
+    ],
+    "container": "HoloReticle dark-field stage or center of ReticleRing (preserve luminous dark-field contours, flanked by TelemetryCard panels)",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": ["wipeleft"],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "HoloBackdrop",
+      "layer": "stage",
+      "usage": "Dark-field HUD backdrop with radial glow, perspective dot field, corner L-brackets, and scrolling side micro-rulers."
+    },
+    {
+      "name": "HoloHeadline",
+      "layer": "typography",
+      "usage": "Right-to-left scramble-decoding headline with restrained holographic glow."
+    },
+    {
+      "name": "HoloGraphic",
+      "layer": "shape",
+      "usage": "Render vector shapes as floating dual-pass glowing wireframes with an elliptical base ring and upward scan beam."
+    },
+    {
+      "name": "HoloEmphasis",
+      "layer": "emphasis",
+      "usage": "Rotating lock-on targeting reticle brackets that snap into alignment with a brief white flash and LOCKED badge."
+    },
+    {
+      "name": "scrambleDecodeText",
+      "layer": "typography",
+      "usage": "Deterministic scramble-decode helper that locks characters from right to left based on progress, frame, and seed."
+    },
+    {
+      "name": "createHoloMesh",
+      "layer": "shape",
+      "usage": "Build a procedural 3D wireframe mesh ('core' dual-ring turbine or 'sphere' latitude-longitude globe) for HoloWireframe."
+    },
+    {
+      "name": "ReticleRing",
+      "layer": "subject",
+      "usage": "SVG counter-rotating segmented reticle rings with 72 micro-ticks and four-way crosshair indices."
+    },
+    {
+      "name": "HoloWireframe",
+      "layer": "subject",
+      "usage": "3D perspective holographic wireframe projector with base graduation ring, depth-bucketed glowing edges, and vertical scan plane."
+    },
+    {
+      "name": "TelemetryCard",
+      "layer": "foreground",
+      "usage": "Translucent dark telemetry panel with expanding frame, scramble-decoding metric value, progress bar, and optional note."
+    }
+  ],
+  "tags": ["hologram", "hud", "reticle", "telemetry", "wireframe", "sci-fi", "dark-mode", "vector"]
+}

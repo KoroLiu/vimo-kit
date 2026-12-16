@@ -1,0 +1,8 @@
+{
+  "id": "misprint",
+  "title": "Risograph Misprint",
+  "effectKind": "hero-post-fx",
+  "summary": "Paper fiber texture paired with bold ink-plate registration offset and subtle ink speckle for printmaking styles.",
+  "tags": ["post-fx", "hero", "misprint", "risograph", "print", "webgl"],
+  "aspects": ["16:9", "9:16"]
+}

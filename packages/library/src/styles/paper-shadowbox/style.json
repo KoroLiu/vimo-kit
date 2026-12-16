@@ -1,0 +1,187 @@
+{
+  "id": "paper-shadowbox",
+  "title": "Paper Shadowbox",
+  "summary": "Backlit fibrous paper sheets layered in depth with hand-cut silhouettes casting soft inter-layer shadows.",
+  "description": "A physical backlit paper lightbox stage where stacked fibrous pulp sheets transmit warm Gaussian lamp glow through hand-cut silhouettes, projecting crisp depth shadows between foreground and background layers.",
+  "source": "Adapted from Lemomo / LemoLab, styles/paper-lantern (MIT)",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#07132A",
+    "surface": "#193059",
+    "ink": "#EFE8D2",
+    "muted": "#526E9B",
+    "accent": "#F9BD70",
+    "accent2": "#31579A",
+    "accent3": "#A7B6C3",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "The physical stage provides the backlit lightbox frame automatically. Pass silhouettes ordered from far to near into PaperLayer inside PaperScene, using warm accent light for window apertures and placing typography outside the artwork.",
+  "pacing": "Paper depth scene appears immediately, layers parallax smoothly as warm light sweeps along cut edges, and settles at 3.55 seconds.",
+  "doList": [
+    "Order PaperLayer elements back-to-front inside PaperScene",
+    "Pass transparent cut-paper assets via the image prop with normal blend mode",
+    "Use warm accent highlights for backlit slits and keep headlines outside the cutout"
+  ],
+  "dontList": [
+    "Do not use photorealistic metallic gloss or specular reflections",
+    "Do not bake cast shadows or lettering into cut-paper assets",
+    "Do not add white sticker outlines around transparent sheets"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "circle",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.25,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Orthographic cut-paper illustration on thin matte fibrous stock, hand-cut edges and translucent pulp with crisp negative-space slits",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic surfaces",
+      "metallic specular gloss",
+      "baked cast shadows",
+      "lettering inside illustration"
+    ],
+    "container": "Invoke PaperLayer inside PaperScene with image={{ key, x, y, w, h }} and cutout contours; composite via SVG image in normal mode with no sticker border and all text outside.",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "ShadowboxBackdrop",
+      "layer": "stage",
+      "usage": "Backlit lightbox gradient plate overlaid with procedural seamless fibrous pulp grain.",
+      "props": [
+        { "name": "width", "type": "number" },
+        { "name": "height", "type": "number" }
+      ],
+      "locked": [
+        "Aspect-adaptive lamp center"
+      ]
+    },
+    {
+      "name": "ShadowboxHeadline",
+      "layer": "typography",
+      "usage": "Paper-tab display typography with crisp directional shadow.",
+      "props": [
+        { "name": "text", "type": "string" },
+        { "name": "fontSize", "type": "number" }
+      ],
+      "locked": [
+        "Directional drop-shadow angle"
+      ]
+    },
+    {
+      "name": "ShadowboxGraphic",
+      "layer": "shape",
+      "usage": "Converts layered VectorShape parts into stacked backlit paper sheets.",
+      "props": [
+        { "name": "shape", "type": "node" },
+        { "name": "width", "type": "number" },
+        { "name": "height", "type": "number" }
+      ],
+      "locked": [
+        "Role-to-palette layer color mapping"
+      ]
+    },
+    {
+      "name": "ShadowboxEmphasis",
+      "layer": "emphasis",
+      "usage": "Draws a knife-cut tapered wedge underline.",
+      "props": [
+        { "name": "progress", "type": "number", "range": [0, 1] },
+        { "name": "color", "type": "string" }
+      ],
+      "locked": [
+        "Tapered chisel-cut tip geometry"
+      ]
+    },
+    {
+      "name": "PaperScene",
+      "layer": "subject",
+      "usage": "Responsive SVG viewport container hosting stacked PaperLayer nodes.",
+      "props": [
+        { "name": "viewBox", "type": "string" },
+        { "name": "width", "type": "number" },
+        { "name": "height", "type": "number" },
+        { "name": "children", "type": "node" }
+      ],
+      "locked": [
+        "Uniform slice aspect cropping"
+      ]
+    },
+    {
+      "name": "PaperLayer",
+      "layer": "subject",
+      "usage": "Renders vector cutout paper with Gaussian backlight and pulp texture, or clips a transparent raster asset cleanly inside the contour.",
+      "props": [
+        { "name": "contours", "type": "node" },
+        { "name": "content", "type": "node" },
+        { "name": "depth", "type": "number", "range": [0, 1] },
+        { "name": "translucency", "type": "number", "range": [0, 1] },
+        { "name": "color", "type": "string" },
+        { "name": "progress", "type": "number", "range": [0, 1] },
+        { "name": "image", "type": "object", "description": "Optional { key, x, y, w, h } referencing shot assets inside SVG coordinates" }
+      ],
+      "locked": [
+        "Pulp scale, Gaussian backlight falloff, and shadow projection vector",
+        "Native-color asset compositing with direct alpha pass-through"
+      ]
+    }
+  ],
+  "tags": [
+    "paper",
+    "shadowbox",
+    "lightbox",
+    "backlit",
+    "cutout",
+    "stage",
+    "v2"
+  ]
+}

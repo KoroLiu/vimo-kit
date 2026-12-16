@@ -1,0 +1,11 @@
+{
+  "id": "chromatic",
+  "title": "Chromatic Aberration",
+  "effectKind": "simple-post-fx",
+  "summary": "Subtle horizontal red/blue channel fringing for analog lens or CRT screen aesthetics.",
+  "tags": ["post-fx", "chromatic", "rgb", "lens", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "rgbashift=rh=-2:bh=2"
+  }
+}

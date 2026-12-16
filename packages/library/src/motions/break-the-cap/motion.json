@@ -1,0 +1,78 @@
+{
+  "id": "break-the-cap",
+  "title": "Break The Cap",
+  "category": "metric",
+  "summary": "Vertical scrolling scale tape stalls beneath an old limit, snaps the barrier, and sprints past to lock on the new record.",
+  "description": "A fixed readout window and pointer watch a vertical measurement tape scroll past. The value crawls up to a dashed reference limit, stalls, snaps the limit line, anticipates backward, sprints past the target with overshoot, and settles as the conclusion headline rises.",
+  "suitableFor": [
+    "Showing a value dramatically surpassing a familiar benchmark (Mount Everest, prior record, old cap)",
+    "Illustrating breakthrough scale, speed, bandwidth, or height"
+  ],
+  "unsuitableFor": [
+    "Standalone numbers without a reference cap (use big-number)",
+    "Downward trends or decreases"
+  ],
+  "tags": ["metric", "scale", "breakthrough", "benchmark", "tape"],
+  "knobs": [
+    { "name": "CRAWL_FRAMES", "description": "Duration in 30fps frames to crawl up and stall under the limit." },
+    { "name": "SPRINT_FRAMES", "description": "Duration of the high-speed sprint past the broken cap." },
+    { "name": "OVERSHOOT", "description": "Overshoot beyond target as a fraction of one major tick interval." },
+    { "name": "MAJOR_PX", "description": "Pixel spacing per major scale tick." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft tape-scroll-fixed-pointer)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4.5,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["title", "limit", "limitLabel", "target", "targetLabel", "unit"],
+    "properties": {
+      "kicker": { "type": "string", "maxLength": 48, "description": "Optional eyebrow label above the two-line title." },
+      "title": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "string", "minLength": 1, "maxLength": 28 },
+        "description": "Two-line title: line 1 introduces the subject, line 2 rises after lock with the takeaway."
+      },
+      "limit": { "type": "number", "exclusiveMinimum": 0, "description": "Reference benchmark value." },
+      "limitLabel": { "type": "string", "minLength": 1, "maxLength": 28, "description": "Label next to the dashed limit line." },
+      "target": { "type": "number", "exclusiveMinimum": 0, "description": "Final breakthrough target (should exceed limit by at least 1.3x)." },
+      "targetLabel": { "type": "string", "minLength": 1, "maxLength": 28, "description": "Label next to the new target marker." },
+      "unit": { "type": "string", "minLength": 1, "maxLength": 8, "description": "Short unit shown inside the readout window." },
+      "decimals": { "type": "integer", "minimum": 0, "maximum": 2, "description": "Optional fixed decimal places." },
+      "chip": { "type": "string", "maxLength": 28, "description": "Optional pill badge revealed on lock." },
+      "recap": { "type": "string", "maxLength": 48, "description": "Optional summary note beside the chip." }
+    }
+  },
+  "textLimits": {
+    "kicker": { "maxCharsEn": 36, "maxWordsEn": 6, "maxCharsZh": 14 },
+    "title[]": { "maxCharsEn": 22, "maxWordsEn": 4, "maxCharsZh": 7 },
+    "limitLabel": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 8 },
+    "targetLabel": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 8 },
+    "chip": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 10 },
+    "recap": { "maxCharsEn": 36, "maxWordsEn": 6, "maxCharsZh": 12 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "kicker": "FOLD 24 TO 27",
+      "title": ["Paper Stack", "Passes Everest."],
+      "limit": 8.848,
+      "limitLabel": "Everest 8.8 km",
+      "target": 13.4,
+      "targetLabel": "27th Fold",
+      "unit": "km",
+      "chip": "+13.4 km",
+      "recap": "Everest is only 8.8 km"
+    },
+    "sentences": [
+      { "text": "Each fold doubles the stack height,", "start": 0.3, "end": 1.6 },
+      { "text": "and by fold twenty-seven it towers past Mount Everest.", "start": 2.0, "end": 4.6 }
+    ]
+  }
+}

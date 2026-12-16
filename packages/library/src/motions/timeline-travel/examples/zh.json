@@ -1,0 +1,73 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "timeline-travel",
+  "data": {
+    "kicker": "对折里程碑",
+    "title": "每多折一次，就翻一倍",
+    "stops": [
+      {
+        "label": "第 27 次",
+        "sub": "13 公里",
+        "title": "超过珠峰",
+        "desc": "珠峰才 8.8 公里高。",
+        "metric": "1.3 亿层",
+        "far": "27"
+      },
+      {
+        "label": "第 32 次",
+        "sub": "429 公里",
+        "title": "超过空间站",
+        "desc": "空间站在 400 公里高空。",
+        "metric": "43 亿层",
+        "far": "32"
+      },
+      {
+        "label": "第 39 次",
+        "sub": "5.5 万公里",
+        "title": "比赤道还长",
+        "desc": "绕地球一圈才 4 万公里。",
+        "metric": "5500 亿层",
+        "far": "39"
+      },
+      {
+        "label": "第 42 次",
+        "sub": "44 万公里",
+        "title": "够到月球",
+        "desc": "地球到月球 38 万公里。",
+        "metric": "4.4 万亿层",
+        "far": "42"
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "第 32 次超过空间站，",
+      "start": 0.3,
+      "end": 1.8
+    },
+    {
+      "text": "第 39 次能绕地球一圈，",
+      "start": 2,
+      "end": 3.3
+    },
+    {
+      "text": "第 42 次，够到月球。",
+      "start": 3.5,
+      "end": 4.8
+    }
+  ]
+}

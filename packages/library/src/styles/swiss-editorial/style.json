@@ -1,0 +1,78 @@
+{
+  "id": "swiss-editorial",
+  "title": "Swiss Editorial",
+  "summary": "International Typographic Style grid, heavy grotesque headings, crisp hairline rules, and one vivid signal accent.",
+  "description": "Precision editorial layout governed by a strict 12-column typographic grid, a single neo-grotesque sans-serif family, monochrome ink and neutral grays, and strictly one signal accent color. Elements enter via fast snap-stop grid wipes without bounce.",
+  "source": "Original vimo-kit implementation of International Typographic Style motion graphics",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F2F0EB",
+    "surface": "#FFFFFF",
+    "ink": "#111111",
+    "muted": "#6E6E6E",
+    "accent": "#E30613",
+    "accent2": "#3A3A3A",
+    "accent3": "#B8B8B8",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Strict 12-column grid, one sans-serif typeface, and a single signal color (only accent is chromatic; accent2 and accent3 remain neutral dark and light gray). Compute all coordinates from the grid helper and reveal elements with crisp snap-stop wipes without bounce or wobble.",
+  "pacing": "Reveal each element in 0.4-0.5s with a sharp ease-out stop; stagger grouped elements by 0.08-0.15s; lead headlines with a signal block to anchor the viewer's eye.",
+  "doList": [
+    "Align all typography, rules, and blocks to the 12-column grid",
+    "Restrict chromatic emphasis to the single signal accent color",
+    "Use crisp masked grid wipes with zero bounce"
+  ],
+  "dontList": [
+    "Do not add rounded corners, soft drop shadows, or glow effects",
+    "Do not introduce decorative gradients or secondary chromatic hues"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.8,
+      "shadow": "none",
+      "card": "none"
+    },
+    "glow": 0,
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Swiss International Typographic Style minimalist flat 2D geometric diagram with razor-sharp grid alignment, monochrome dark ink and neutral grey fills plus strictly one vibrant signal accent color",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "multi-color rainbow palette",
+      "decorative textures",
+      "gradients",
+      "soft drop shadows",
+      "sketchy lines"
+    ],
+    "container": "Strict grid column region on light paper with multiply blend, paired with numbered indices and hairline rules outside the frame",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": ["barn-doors", "slideleft", "wipeup"],
+    "transitionSeconds": 0.35,
+    "postFx": ["grain"],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": ["headline", "caption", "emphasis", "card", "backdrop", "graphic"],
+  "tags": ["swiss", "editorial", "grid", "typography", "light", "minimal"]
+}

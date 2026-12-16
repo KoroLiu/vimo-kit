@@ -1,0 +1,145 @@
+{
+  "id": "live-curve",
+  "title": "Live Curve",
+  "category": "chart",
+  "summary": "Oscilloscope trace streams left from a live write head, spikes on the cue with an event pin, then brakes and pushes in.",
+  "description": "Draws a live oscilloscope-style waveform centered around a baseline reading with continuous fluctuation and a 3-frame sample-and-hold readout in the top-left. On the second sentence cue, the write head draws a dramatic Gaussian spike (with precursor and aftershock) in the secondary accent color, scales up the readout, pins an event tag to the peak, and finally decelerates to a halt with a gentle push-in toward the spike.",
+  "suitableFor": [
+    "Sudden anomalies or shocks (heart rate spike, seismic wave, flash crash, latency surge)",
+    "Real-time telemetry and continuously fluctuating live metrics",
+    "Contrasting a calm baseline with a sudden event moment"
+  ],
+  "unsuitableFor": [
+    "Long-term historical trends across discrete periods (use chart-grow)",
+    "Steady flat metrics with no sudden event",
+    "Comparing multiple overlapping series simultaneously"
+  ],
+  "tags": [
+    "data",
+    "curve",
+    "oscilloscope",
+    "live",
+    "spike",
+    "anomaly"
+  ],
+  "knobs": [
+    {
+      "name": "HEAD_AT",
+      "description": "Horizontal fraction of the plot width where the live write head sits"
+    },
+    {
+      "name": "SPEED",
+      "description": "Constant horizontal scroll speed in pixels per frame at 30fps"
+    },
+    {
+      "name": "SPIKE_W",
+      "description": "Width in world pixels of the highlighted spike segment"
+    },
+    {
+      "name": "BRAKE",
+      "description": "Deceleration duration in frames (30fps) with continuous initial velocity"
+    },
+    {
+      "name": "HOLD_FRAMES",
+      "description": "Sample-and-hold refresh interval in frames for the numeric readout"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "label",
+      "base",
+      "swing",
+      "peak",
+      "max"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32,
+        "description": "Metric name such as 'Heart Rate' or 'API Latency'"
+      },
+      "unit": {
+        "type": "string",
+        "maxLength": 16,
+        "description": "Optional unit displayed beside the readout such as 'bpm' or 'ms'"
+      },
+      "base": {
+        "type": "number",
+        "description": "Baseline steady-state value"
+      },
+      "swing": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Normal fluctuation amplitude in the same units as base"
+      },
+      "peak": {
+        "type": "number",
+        "description": "Spike peak value"
+      },
+      "max": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Upper limit of the Y-axis (slightly above peak)"
+      },
+      "event": {
+        "type": "string",
+        "maxLength": 20,
+        "description": "Optional short event pill pinned to the peak"
+      }
+    }
+  },
+  "textLimits": {
+    "label": {
+      "maxCharsEn": 32,
+      "maxWordsEn": 4,
+      "maxCharsZh": 10
+    },
+    "unit": {
+      "maxCharsEn": 16,
+      "maxWordsEn": 2,
+      "maxCharsZh": 6
+    },
+    "event": {
+      "maxCharsEn": 20,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    }
+  },
+  "example": {
+    "seconds": 5.5,
+    "data": {
+      "label": "Heart Rate",
+      "unit": "bpm",
+      "base": 72,
+      "swing": 8,
+      "peak": 168,
+      "max": 200,
+      "event": "Startle"
+    },
+    "sentences": [
+      {
+        "text": "At rest, heart rate floats gently around seventy-two beats per minute.",
+        "start": 0.3,
+        "end": 2.3
+      },
+      {
+        "text": "One sudden bang sends it spiking straight to one sixty-eight.",
+        "start": 2.6,
+        "end": 4.6
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "seconds": 7,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "layer-explode",
+  "data": {
+    "title": "地球像一个煮鸡蛋",
+    "layers": [
+      {
+        "name": "内核",
+        "note": "固态 · 铁和镍"
+      },
+      {
+        "name": "外核",
+        "note": "液态金属"
+      },
+      {
+        "name": "地幔",
+        "note": "最厚的一层"
+      },
+      {
+        "name": "地壳",
+        "note": "我们住的这层"
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "text": "把地球切开，它其实分成四层：",
+      "start": 0.3,
+      "end": 2.2
+    },
+    {
+      "text": "地壳、地幔、外核和内核。",
+      "start": 2.4,
+      "end": 4.4
+    },
+    {
+      "text": "就像一个煮鸡蛋。",
+      "start": 5,
+      "end": 6.2
+    }
+  ]
+}

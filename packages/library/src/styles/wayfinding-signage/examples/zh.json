@@ -1,0 +1,59 @@
+{
+  "id": "wayfinding-signage-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "wayfinding-signage",
+  "palette": {
+    "bg": "#F1ECDB",
+    "surface": "#DFDBC6",
+    "ink": "#163E42",
+    "muted": "#615E5A",
+    "accent": "#D39125",
+    "accent2": "#258F89",
+    "accent3": "#C04731",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 850,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "导视系统",
+    "title": "公共标识网格",
+    "subtitle": "模块化象形标牌与贯穿粗导向箭头带。"
+  },
+  "sentences": [
+    {
+      "text": "清晰的模块化导视标牌，让复杂动线一目了然。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["模块化导视标牌"]
+    }
+  ]
+}

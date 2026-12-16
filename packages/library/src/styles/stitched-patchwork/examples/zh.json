@@ -1,0 +1,32 @@
+{
+  "id": "stitched-patchwork-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "stitched-patchwork",
+  "palette": {
+    "bg": "#EFE7D6",
+    "surface": "#E3D7BE",
+    "ink": "#3B342B",
+    "muted": "#8C8069",
+    "accent": "#C0765C",
+    "accent2": "#7C9270",
+    "accent3": "#D6A54C",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "经纬布面拼缝",
+    "subtitle": "亚麻布纹、毛边布片与粗线针脚"
+  },
+  "sentences": [
+    {
+      "text": "一块块毛边布片沿着轮廓细密缝合在亚麻底布上。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["毛边布片"]
+    }
+  ]
+}

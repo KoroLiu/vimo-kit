@@ -1,0 +1,11 @@
+{
+  "id": "grain",
+  "title": "Film Grain",
+  "effectKind": "simple-post-fx",
+  "summary": "Subtle static paper and film grain overlay that adds tactile grit without heavy bitrate bloat.",
+  "tags": ["post-fx", "grain", "texture", "film", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "noise=alls=8:allf=u"
+  }
+}

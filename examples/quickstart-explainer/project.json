@@ -1,0 +1,230 @@
+{
+  "title": "Why Deterministic Code Videos Scale (Bilingual Quickstart)",
+  "language": "en",
+  "aspect": "16:9",
+  "fps": 30,
+  "defaultStyleId": "briefing-board",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "aigcMetadata": {
+    "enabled": true,
+    "language": "en",
+    "comment": "Rendered programmatically with vimo-kit"
+  },
+  "ttsProvider": {
+    "provider": "silent",
+    "wordsPerSecondEn": 2.6,
+    "charsPerSecondZh": 4.5
+  },
+  "imageProvider": {
+    "provider": "import",
+    "assetsDir": "assets"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "seconds": 4,
+      "fps": 30,
+      "aspect": "16:9",
+      "language": "en",
+      "styleId": "briefing-board",
+      "palette": {
+        "bg": "#F4F1EA",
+        "surface": "#FFFFFF",
+        "ink": "#182026",
+        "muted": "#5C6873",
+        "accent": "#C94A38",
+        "accent2": "#2563EB",
+        "accent3": "#D97706",
+        "font": "sans"
+      },
+      "source": "motion",
+      "motionId": "title-card",
+      "data": {
+        "title": "Code-Driven Video",
+        "subtitle": "Deterministic rendering for any coding agent"
+      },
+      "sentences": [
+        {
+          "text": "Any coding agent can direct and render deterministic videos with zero API keys.",
+          "start": 0.25,
+          "end": 3.5,
+          "highlight": ["deterministic"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "rise",
+          "at": 0.15,
+          "volume": 0.45
+        }
+      ],
+      "transition": "smoothleft",
+      "useTransition": true
+    },
+    {
+      "id": "S02",
+      "seconds": 4.5,
+      "fps": 30,
+      "aspect": "16:9",
+      "language": "zh",
+      "styleId": "swiss-editorial",
+      "palette": {
+        "bg": "#111318",
+        "surface": "#1C2029",
+        "ink": "#F5F2EB",
+        "muted": "#9AA3B2",
+        "accent": "#F0C15A",
+        "accent2": "#5BC0EB",
+        "accent3": "#EF476F",
+        "font": "sans"
+      },
+      "source": "motion",
+      "motionId": "big-number",
+      "data": {
+        "value": 35,
+        "unit": "套",
+        "label": "首发全 CPU 确定性画风",
+        "note": "中英双语原生支持"
+      },
+      "sentences": [
+        {
+          "text": "首发内置三十五套全 CPU 确定性画风",
+          "start": 0.3,
+          "end": 2.2,
+          "highlight": ["三十五套"]
+        },
+        {
+          "text": "中英双语字幕与版式测量一步到位",
+          "start": 2.35,
+          "end": 4.1,
+          "highlight": ["中英双语"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "scan",
+          "at": 0.35,
+          "volume": 0.4
+        }
+      ],
+      "transition": "fade",
+      "useTransition": true
+    },
+    {
+      "id": "S03",
+      "seconds": 5.5,
+      "fps": 30,
+      "aspect": "16:9",
+      "language": "en",
+      "styleId": "terminal",
+      "palette": {
+        "bg": "#0D1117",
+        "surface": "#161B22",
+        "ink": "#E6EDF3",
+        "muted": "#8B949E",
+        "accent": "#3FB950",
+        "accent2": "#58A6FF",
+        "accent3": "#F85149",
+        "font": "mono"
+      },
+      "source": "motion",
+      "motionId": "bullet-points",
+      "data": {
+        "title": "Closed-Loop Quality Gate",
+        "points": [
+          "L0-L1 catalog discovery",
+          "tsc + sandbox check",
+          "6x6 sheet + text defects"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "First, browse the compact catalog without reading raw library source.",
+          "start": 0.25,
+          "end": 1.9,
+          "highlight": ["catalog"]
+        },
+        {
+          "text": "Next, run static type checks and the CSP browser gate.",
+          "start": 2.05,
+          "end": 3.6,
+          "highlight": ["gate"]
+        },
+        {
+          "text": "Both vision and text-only models fix layout defects automatically.",
+          "start": 3.75,
+          "end": 5.2,
+          "highlight": ["text-only"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "slide",
+          "at": 0.25,
+          "volume": 0.4
+        },
+        {
+          "id": "check",
+          "at": 3.75,
+          "volume": 0.45
+        }
+      ],
+      "transition": "smoothleft",
+      "useTransition": true
+    },
+    {
+      "id": "S04",
+      "seconds": 4,
+      "fps": 30,
+      "aspect": "16:9",
+      "language": "zh",
+      "styleId": "briefing-board",
+      "palette": {
+        "bg": "#F4F1EA",
+        "surface": "#FFFFFF",
+        "ink": "#182026",
+        "muted": "#5C6873",
+        "accent": "#C94A38",
+        "accent2": "#2563EB",
+        "accent3": "#D97706",
+        "font": "sans"
+      },
+      "source": "motion",
+      "motionId": "verdict-stamp",
+      "data": {
+        "lead": "需要付费 SaaS 后端吗？",
+        "stamp": "零依赖"
+      },
+      "sentences": [
+        {
+          "text": "需要付费后端或 API 密钥吗？",
+          "start": 0.3,
+          "end": 1.85
+        },
+        {
+          "text": "零密钥本地直出可播成片。",
+          "start": 2.0,
+          "end": 3.6,
+          "highlight": ["零密钥"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp",
+          "at": 2.0,
+          "volume": 0.55
+        }
+      ],
+      "useTransition": false
+    }
+  ]
+}

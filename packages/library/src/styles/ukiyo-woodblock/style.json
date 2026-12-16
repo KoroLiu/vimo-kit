@@ -1,0 +1,171 @@
+{
+  "id": "ukiyo-woodblock",
+  "title": "Ukiyo Woodblock",
+  "summary": "Washi paper holds flat mineral pigments while wood grain, baren rubbing marks, and tapered carved keylines run across the print.",
+  "description": "Traditional Japanese woodblock relief print stage featuring procedural washi fiber texture, cedar wood grain, circular baren rub marks, double-rule print borders, tapered carved keylines, and vermilion seal accents.",
+  "source": "Lemo-Opuscar by Lemomo (LemoLab), styles/ukiyoe/demo/print.js, wave.js, nature.js, and core/lib.js; pinned commit f9e204293930952b61ba921cd8944d05f121beee.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#EFE0BE",
+    "surface": "#FFF4D8",
+    "ink": "#272A35",
+    "muted": "#776E5F",
+    "accent": "#234572",
+    "accent2": "#7496B1",
+    "accent3": "#B24B37",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Treat carved outlines as the keyblock, apply flat pigment fills with bokashi gradations along contours, and reserve raw washi white for foam, snowlines, and highlights. Place typography outside the print frame.",
+  "pacing": "Color blocks are present from frame 0; pigment plates register and settle cleanly within 3.6 seconds.",
+  "doList": [
+    "Use tapered carved keylines and flat mineral pigment bands with visible wood grain",
+    "Reserve unprinted washi paper highlights for foam, snow, and negative-space separation",
+    "Frame subject prints inside PrintFrame and place titles or callouts outside the border"
+  ],
+  "dontList": [
+    "Avoid 3D renders, photorealistic shading, or metallic gloss",
+    "Do not embed labels or opaque white rectangular backdrops inside generated artwork",
+    "Avoid bounce or motion blur on print registration"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Japanese woodblock relief print, orthographic flat view, tapered carved keylines and layered flat pigments with visible wood grain",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic shading",
+      "metallic gloss",
+      "embedded labels or rectangular white backdrop"
+    ],
+    "container": "Place transparent subject artwork inside PrintFrame with multiply blend onto the bright washi paper, disable extra stroke outlines, and place all labels outside the frame.",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "WoodblockPlate",
+      "layer": "subject",
+      "usage": "Pass a canvas draw callback, dimensions, and progress to composite woodblock artwork beneath unified wood grain and baren rubbing texture.",
+      "props": [
+        {
+          "name": "width",
+          "type": "number"
+        },
+        {
+          "name": "height",
+          "type": "number"
+        },
+        {
+          "name": "progress",
+          "type": "number"
+        },
+        {
+          "name": "draw",
+          "type": "node"
+        }
+      ],
+      "locked": [
+        "Wood grain and baren rub marks stay locked to the print surface"
+      ]
+    },
+    {
+      "name": "PrintFrame",
+      "layer": "subject",
+      "usage": "Mount a WoodblockPlate or transparent subject inside a double-ruled border with multiply compositing; place captions outside the frame.",
+      "props": [
+        {
+          "name": "children",
+          "type": "node"
+        }
+      ],
+      "locked": [
+        "Multiply blend onto bright paper with double-ruled ink border"
+      ]
+    },
+    {
+      "name": "VermilionSeal",
+      "layer": "emphasis",
+      "usage": "Stamp an irregular chisel-cut vermilion underline stroke beneath a title or key phrase.",
+      "props": [
+        {
+          "name": "width",
+          "type": "number"
+        },
+        {
+          "name": "height",
+          "type": "number"
+        },
+        {
+          "name": "color",
+          "type": "string"
+        },
+        {
+          "name": "progress",
+          "type": "number"
+        }
+      ],
+      "locked": [
+        "Tapered wedge-cut ends matching a woodblock chisel stroke"
+      ]
+    }
+  ],
+  "tags": [
+    "woodblock",
+    "ukiyo-e",
+    "printmaking",
+    "washi",
+    "physical-stage",
+    "light"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@vimo-kit/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "vimo": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@vimo-kit/engine": "0.1.0",
+    "@vimo-kit/mcp": "0.1.0",
+    "@vimo-kit/schema": "0.1.0"
+  }
+}

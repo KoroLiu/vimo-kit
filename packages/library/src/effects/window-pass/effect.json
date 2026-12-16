@@ -1,0 +1,12 @@
+{
+  "id": "window-pass",
+  "title": "Window Pass",
+  "effectKind": "transition",
+  "summary": "Framed rectangular portal expands rapidly from the center, diving through into the incoming shot.",
+  "tags": ["transition", "portal", "window", "ui", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "expr": "if(lt(abs(X-W/2),(W/2*((1-P)*(1-P)*(3-2*(1-P)))*((1-P)*(1-P)*(3-2*(1-P)))*1.04)-max(3,W/220))*lt(abs(Y-H/2),(H/2*((1-P)*(1-P)*(3-2*(1-P)))*((1-P)*(1-P)*(3-2*(1-P)))*1.04)-max(3,W/220)),B,if(lt(abs(X-W/2),(W/2*((1-P)*(1-P)*(3-2*(1-P)))*((1-P)*(1-P)*(3-2*(1-P)))*1.04)+max(3,W/220))*lt(abs(Y-H/2),(H/2*((1-P)*(1-P)*(3-2*(1-P)))*((1-P)*(1-P)*(3-2*(1-P)))*1.04)+max(3,W/220)),if(eq(PLANE,0),if(gt(A,128),24,232),128),A))",
+    "durationMultiplier": 1.2
+  }
+}

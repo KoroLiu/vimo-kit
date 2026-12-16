@@ -1,0 +1,60 @@
+{
+  "id": "hub-spoke",
+  "title": "Hub & Spoke",
+  "category": "structure-flow",
+  "summary": "Central hub card surrounded by 3 to 8 satellite chips connected by simultaneously growing light pipes and continuous energy pulses.",
+  "description": "Introduces a central hub card, pops 3 to 8 surrounding satellites onto an ellipse in unison, then connects all spokes simultaneously on the second narration beat with junction ripples and flowing data pulses.",
+  "suitableFor": [
+    "One core system connecting to multiple inputs, channels, or organs",
+    "Platform integration or ecosystem hub diagrams"
+  ],
+  "unsuitableFor": [
+    "Sequential step-by-step pipelines (use timeline-travel)",
+    "More than 8 satellite nodes"
+  ],
+  "tags": ["structure", "hub", "network", "diagram", "flow"],
+  "knobs": [
+    { "name": "GROW", "description": "Duration in 30fps frames for all spoke pipes to grow simultaneously." },
+    { "name": "FLOW_SPEED", "description": "Pixels per frame for flowing pulse dashes along each spoke." },
+    { "name": "HOLD", "description": "Minimum hold frames between satellite reveal and pipe connection." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft integration-hub-map)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["center", "items"],
+    "properties": {
+      "center": { "type": "string", "minLength": 1, "maxLength": 28 },
+      "centerNote": { "type": "string", "maxLength": 44 },
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 8,
+        "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+      }
+    }
+  },
+  "textLimits": {
+    "center": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 8 },
+    "centerNote": { "maxCharsEn": 32, "maxWordsEn": 5, "maxCharsZh": 14 },
+    "items[]": { "maxCharsEn": 16, "maxWordsEn": 3, "maxCharsZh": 7 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "center": "vimo-kit",
+      "centerNote": "One Video Engine",
+      "items": ["Claude Code", "Gemini CLI", "Codex", "DeepSeek", "Antigravity", "MCP"]
+    },
+    "sentences": [
+      { "text": "One open video toolkit sits at the center,", "start": 0.25, "end": 1.8 },
+      { "text": "connecting seamlessly to every major coding agent.", "start": 2.0, "end": 4.4 }
+    ]
+  }
+}

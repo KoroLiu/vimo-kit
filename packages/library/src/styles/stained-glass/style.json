@@ -1,0 +1,98 @@
+{
+  "id": "stained-glass",
+  "title": "Stained Glass",
+  "summary": "Leaded stained-glass mosaic panes with backlit translucent luminescence, pot-metal streaks, and dark lead cames.",
+  "description": "WebGL2 backlit stained-glass compositor and mosaic craft featuring individually dyed translucent glass facets, hand-blown pot-metal glass streaks, grisaille edge matting, crisp dark lead cames, and radiant bloom.",
+  "source": "Adapted from Lemo-Opuscar styles/stained-glass (MIT) into palette-driven TypeScript with WebGL2 backlit luminescence and draw slots.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#111924",
+    "surface": "#273647",
+    "ink": "#F4EAD1",
+    "muted": "#ABC1C1",
+    "accent": "#E4AD51",
+    "accent2": "#397EA7",
+    "accent3": "#F4DFB9",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Deep cathedral-dark ground illuminating translucent dyed glass pieces separated by crisp dark lead cames. Sweep warm backlight smoothly across mosaic facets while keeping serif inscriptions luminous and legible against dark margins.",
+  "pacing": "Establish the dark leaded outlines first, then sweep warm backlit radiance across translucent glass facets while lead seams hold sharp contrast.",
+  "doList": [
+    "Separate luminous dyed glass facets with crisp dark lead cames",
+    "Use subtle backlit bloom and pot-metal glass grain on dark grounds",
+    "Keep light cream inscriptions high-contrast outside dense glass panes"
+  ],
+  "dontList": [
+    "Avoid opaque flat gray blocks, sketchy pencil outlines, or glossy 3D metal",
+    "Avoid washing out dark lead seams with muddy low-contrast backgrounds"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 820,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.3,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "stained-glass mosaic illustration composed of individual luminous dyed translucent glass pieces separated by crisp dark lead cames with clean geometric facet divisions",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic 3D metal",
+      "blurry airbrush gradients",
+      "sketchy pencil lines",
+      "solid flat opaque gray blocks",
+      "window frame border"
+    ],
+    "container": "Backlit stained-glass panel over deep dark ground with luminous cream inscriptions",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft"
+    ],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "graphic"
+  ],
+  "tags": [
+    "stained-glass",
+    "mosaic",
+    "luminescent",
+    "webgl",
+    "dark"
+  ]
+}

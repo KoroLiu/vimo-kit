@@ -1,0 +1,29 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "pick-one",
+  "data": {
+    "question": "Three doors: should you switch?",
+    "options": ["Stay", "Switch", "Same Odds"],
+    "pick": 1,
+    "result": "Switch!",
+    "resultNote": "Switching doubles your odds to 2/3"
+  },
+  "sentences": [
+    { "text": "The host opens an empty door and asks if you want to switch.", "start": 0.3, "end": 2.0 },
+    { "text": "The answer is simple: always switch.", "start": 2.2, "end": 3.8 }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "before-after",
+  "data": {
+    "title": "Beijing to Shanghai",
+    "before": { "label": "1990", "big": "20 hrs", "note": "Overnight express train" },
+    "after": { "label": "TODAY", "big": "4.5 hrs", "note": "High-speed rail" }
+  },
+  "sentences": [
+    { "text": "In 1990, the train from Beijing to Shanghai took twenty hours.", "start": 0.3, "end": 2.4 },
+    { "text": "Today, high-speed rail makes the trip in four and a half hours.", "start": 2.7, "end": 4.6 }
+  ]
+}

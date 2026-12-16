@@ -1,0 +1,262 @@
+{
+  "$ref": "#/definitions/Timeline",
+  "definitions": {
+    "Timeline": {
+      "type": "object",
+      "properties": {
+        "fps": {
+          "type": "integer",
+          "minimum": 24,
+          "maximum": 60
+        },
+        "totalFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "totalSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "en",
+            "zh"
+          ]
+        },
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "shotId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "index": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "startFrame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "endFrame": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "durationFrames": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "startSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "durationSec": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "audioStartSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "audioStartFrame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "audioPath": {
+                "type": "string"
+              },
+              "subtitles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "startSec": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "endSec": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "startFrame": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "endFrame": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "highlight": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "startSec",
+                    "endSec",
+                    "startFrame",
+                    "endFrame"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "valleys": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "centerSec": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "durationSec": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "avgEnergy": {
+                      "type": "number",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "centerSec",
+                    "durationSec",
+                    "avgEnergy"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "shotId",
+              "index",
+              "startFrame",
+              "endFrame",
+              "durationFrames",
+              "startSec",
+              "durationSec",
+              "subtitles"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "subtitles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "endSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "startFrame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "endFrame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "highlight": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "text",
+              "startSec",
+              "endSec",
+              "startFrame",
+              "endFrame"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "audioTracks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "voice",
+                  "sfx",
+                  "bgm"
+                ]
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "startFrame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "durationSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "durationFrames": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "volumeDb": {
+                "type": "number",
+                "minimum": -60,
+                "maximum": 12
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "path",
+              "startSec",
+              "startFrame"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "fps",
+        "totalFrames",
+        "totalSeconds",
+        "language",
+        "shots",
+        "subtitles",
+        "audioTracks"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

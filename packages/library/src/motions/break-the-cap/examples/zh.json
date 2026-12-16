@@ -1,0 +1,33 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "break-the-cap",
+  "data": {
+    "kicker": "第 24 → 27 次对折",
+    "title": ["纸堆的高度", "超过珠峰。"],
+    "limit": 8.848,
+    "limitLabel": "珠峰 8848米",
+    "target": 13.4,
+    "targetLabel": "第 27 次",
+    "unit": "km",
+    "chip": "▲ 13.4 公里",
+    "recap": "珠峰只有 8.8 公里"
+  },
+  "sentences": [
+    { "text": "纸越叠越高，", "start": 0.3, "end": 1.6 },
+    { "text": "折到第 27 次，已经比珠穆朗玛峰还高。", "start": 2.0, "end": 4.6 }
+  ]
+}

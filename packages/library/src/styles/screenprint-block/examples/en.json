@@ -1,0 +1,32 @@
+{
+  "id": "screenprint-block-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "screenprint-block",
+  "palette": {
+    "bg": "#F1E3CA",
+    "surface": "#D3C5A7",
+    "ink": "#282B33",
+    "muted": "#615E5A",
+    "accent": "#CC372D",
+    "accent2": "#57758A",
+    "accent3": "#282B33",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "FOUR INK PASSES",
+    "subtitle": "Silkscreen registration and halftone craft"
+  },
+  "sentences": [
+    {
+      "text": "Every screenprint poster is built one flat ink pass at a time.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["flat ink pass"]
+    }
+  ]
+}

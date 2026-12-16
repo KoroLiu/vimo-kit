@@ -1,0 +1,57 @@
+{
+  "id": "math-proof-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "math-proof",
+  "palette": {
+    "bg": "#10161E",
+    "surface": "#26323D",
+    "ink": "#F6F2E8",
+    "muted": "#A4B2BA",
+    "accent": "#F9BE62",
+    "accent2": "#68D6C8",
+    "accent3": "#BC9EE1",
+    "font": "serif"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 600,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 2,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "curve": "linear",
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "定理推演",
+    "title": "条件概率的分母",
+    "subtitle": "保留同一幅样本空间，用范围框限定新的分母。"
+  },
+  "sentences": [
+    {
+      "text": "当给定条件圈出新范围，分母就随之收缩到青色框内。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["青色框内"]
+    }
+  ]
+}

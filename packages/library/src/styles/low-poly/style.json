@@ -1,0 +1,88 @@
+{
+  "id": "low-poly",
+  "title": "Low Poly",
+  "summary": "Faceted 2D/Canvas polygonal geometry with pure-math 3D projection, flat-shaded triangular facets, and rippling waves.",
+  "description": "Pure-math 3D perspective projection onto Canvas 2D and SVG with real-time per-face normal flat shading, hexagonal terrain prisms, four-frequency sinusoidal ocean ripples, chamfered faceted cards, and crystalline emblem titles with zero WebGL or three.js dependency.",
+  "source": "Adapted from Lemo-Opuscar (MIT) low-poly faceted projection algorithms into deterministic Canvas 2D / SVG Remotion draw slots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#162E45",
+    "surface": "#274A61",
+    "ink": "#EEF1D9",
+    "muted": "#BCC4BC",
+    "accent": "#F8BA64",
+    "accent2": "#70AEA0",
+    "accent3": "#EEF1D9",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Low-poly faceted geometry: construct mountains, hexagonal prisms, and undulating oceans from shared-vertex triangular meshes shaded flat per face against a directional key light. Pair warm sunlit facets with cool deep shadows, crystal-emblem titles, chamfered cards, and 3D prismatic emphasis ribbons while keeping top and bottom ocean bands calm for readable titles and subtitles.",
+  "pacing": "Rise terrain prisms and headlines with a crisp damped bounce; let the triangular ocean facets ripple continuously under a gentle camera yaw.",
+  "doList": [
+    "Render sharp flat-shaded triangular facets with distinct lit and shadowed planes",
+    "Use pure-math Canvas 2D painter's algorithm projection without WebGL",
+    "Keep top and bottom gradient washes calm for high-contrast typography"
+  ],
+  "dontList": [
+    "Do not import three.js or rely on WebGL shaders",
+    "Do not use blurry smooth shading, photorealistic reflections, or sketchy ink outlines"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 660,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.3,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "clean faceted low-poly geometric illustration composed of flat-shaded triangular polygon facets with sharp ridge edges and crisp directional light-vs-shadow planar faces",
+    "enforcePalette": true,
+    "forbidden": [
+      "photorealistic smooth skin or metal",
+      "glossy specular reflections",
+      "sketchy hand-drawn ink lines",
+      "blurry gradients",
+      "background scene"
+    ],
+    "container": "Primary dark low-poly stage or chamfered faceted card with external titles",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": ["wipeleft"],
+    "transitionSeconds": 0.3,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": ["low-poly", "faceted", "geometry", "canvas", "3d-projection", "dark"]
+}

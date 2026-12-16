@@ -1,0 +1,228 @@
+{
+  "id": "chart-grow",
+  "title": "Chart Grow",
+  "category": "chart",
+  "summary": "Hero total rolls up while a bar, line, or ring chart grows in, then spotlights one item with a takeaway note.",
+  "description": "Displays a top title and rolling hero total above an animated chart that grows from zero: staggered rising bars (chart='bar'), a self-drawing line with area fill and live head readout (chart='line'), or a sweeping percentage ring (chart='ring'). On the second sentence cue, non-highlighted bars dim while a spring-animated conclusion badge pops into the top-right corner.",
+  "suitableFor": [
+    "Comparing 2 to 8 categories side by side (months, regions, products)",
+    "Showing a numeric metric trending over time with a line chart",
+    "Highlighting a single percentage share or proportion with a ring"
+  ],
+  "unsuitableFor": [
+    "Presenting a single standalone number without breakdown",
+    "Showing an explosive spike that breaks the axis ceiling (use chart-overflow)",
+    "Dense datasets with more than 8 bars or 20 line points"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "bar",
+    "line",
+    "ring",
+    "trend",
+    "comparison"
+  ],
+  "knobs": [
+    {
+      "name": "HEAD_ROLL_SECONDS",
+      "description": "Duration for the top hero total to count up before settling"
+    },
+    {
+      "name": "CHART_AT",
+      "description": "Start time in seconds for chart growth after the total begins rolling"
+    },
+    {
+      "name": "BAR_STAGGER",
+      "description": "Delay in seconds between consecutive bars rising"
+    },
+    {
+      "name": "BAR_GROW",
+      "description": "Duration in seconds for each individual bar to grow"
+    },
+    {
+      "name": "LINE_SECONDS",
+      "description": "Duration in seconds for the line chart stroke to draw across"
+    },
+    {
+      "name": "RING_SECONDS",
+      "description": "Duration in seconds for the proportion ring arc to sweep"
+    },
+    {
+      "name": "FOCUS_FALLBACK",
+      "description": "Fallback time in seconds to dim non-highlighted bars when only one sentence cue exists"
+    },
+    {
+      "name": "FOCUS_SECONDS",
+      "description": "Transition duration for dimming non-highlighted bars"
+    },
+    {
+      "name": "DIM",
+      "description": "Residual opacity for dimmed bars during spotlight focus"
+    },
+    {
+      "name": "NOTE_SPRING",
+      "description": "Spring configuration for the takeaway conclusion badge pop-in"
+    },
+    {
+      "name": "PUSH",
+      "description": "Subtle camera scale-in across the shot duration"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 3,
+  "maxSeconds": 15,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "title",
+      "chart"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 48,
+        "description": "Top-left chart title indicating metric and context"
+      },
+      "value": {
+        "type": "number",
+        "description": "Optional hero total number that rolls up below the title"
+      },
+      "unit": {
+        "type": "string",
+        "maxLength": 16,
+        "description": "Unit label displayed next to the hero total"
+      },
+      "chart": {
+        "enum": [
+          "bar",
+          "line",
+          "ring"
+        ],
+        "description": "Chart type: 'bar' for comparison, 'line' for time series, 'ring' for proportion"
+      },
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "value"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 16
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "description": "Bar entries used when chart is 'bar'"
+      },
+      "points": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 20,
+        "items": {
+          "type": "number"
+        },
+        "description": "Ordered numeric values from left to right when chart is 'line'"
+      },
+      "share": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Proportion from 0 to 1 when chart is 'ring'"
+      },
+      "highlight": {
+        "type": "string",
+        "maxLength": 24,
+        "description": "Bar item name to spotlight (chart='bar') or caption below the ring (chart='ring')"
+      },
+      "note": {
+        "type": "string",
+        "maxLength": 36,
+        "description": "Optional takeaway badge that pops in on the second sentence cue"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 48,
+      "maxWordsEn": 8,
+      "maxCharsZh": 18
+    },
+    "unit": {
+      "maxCharsEn": 16,
+      "maxWordsEn": 2,
+      "maxCharsZh": 6
+    },
+    "highlight": {
+      "maxCharsEn": 24,
+      "maxWordsEn": 4,
+      "maxCharsZh": 12
+    },
+    "note": {
+      "maxCharsEn": 36,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "title": "Monthly New GitHub Stars",
+      "value": 11700,
+      "unit": "Stars",
+      "chart": "bar",
+      "items": [
+        {
+          "name": "Jan",
+          "value": 1200
+        },
+        {
+          "name": "Feb",
+          "value": 2100
+        },
+        {
+          "name": "Mar",
+          "value": 4800
+        },
+        {
+          "name": "Apr",
+          "value": 3600
+        }
+      ],
+      "highlight": "Mar",
+      "note": "Doubled after launch"
+    },
+    "sentences": [
+      {
+        "text": "Over four months, the project gained more than eleven thousand stars.",
+        "start": 0.2,
+        "end": 2.1
+      },
+      {
+        "text": "March saw the biggest surge right after the v1 release.",
+        "start": 2.3,
+        "end": 4.5
+      }
+    ]
+  }
+}

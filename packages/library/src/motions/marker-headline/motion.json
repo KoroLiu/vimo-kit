@@ -1,0 +1,120 @@
+{
+  "id": "marker-headline",
+  "title": "Marker Headline",
+  "category": "title-hook",
+  "summary": "Settle a crisp headline, pause a beat, then slash a textured marker underline beneath the key phrase.",
+  "description": "A centered headline slides cleanly into focus with subtle blur, pauses for a beat, and then a tapered, rough-edged marker stroke sweeps left-to-right beneath the highlighted keyword timed to the second narration cue, accompanied by an optional subline.",
+  "suitableFor": [
+    "Punchy closing takeaways and thesis statements",
+    "Slogans or principles where one keyword must stick",
+    "Chapter title cards spotlighting a central concept"
+  ],
+  "unsuitableFor": [
+    "Numeric data reveals (use big-number or gauge)",
+    "Long multi-sentence explanations",
+    "Lists of multiple parallel items"
+  ],
+  "tags": [
+    "title",
+    "headline",
+    "emphasis",
+    "marker",
+    "conclusion"
+  ],
+  "knobs": [
+    {
+      "name": "LAND_FRAMES",
+      "description": "Frames at 30fps for the headline to settle with blur slide-in"
+    },
+    {
+      "name": "LINE2_LAG",
+      "description": "Frame delay for the supporting subline to create a staggered entrance"
+    },
+    {
+      "name": "MARK_AT",
+      "description": "Earliest frame at 30fps to begin the marker slash when no second sentence exists"
+    },
+    {
+      "name": "MARK_FRAMES",
+      "description": "Duration in frames of the fast marker sweep"
+    },
+    {
+      "name": "PUSH",
+      "description": "Gentle overall zoom factor across the shot duration"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 3,
+  "maxSeconds": 8,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "title",
+      "mark"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 44,
+        "description": "Headline text containing the target keyword"
+      },
+      "mark": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 22,
+        "description": "Exact substring inside title to underline with the marker stroke"
+      },
+      "sub": {
+        "type": "string",
+        "maxLength": 90,
+        "description": "Optional explanatory line below the headline"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 38,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    },
+    "mark": {
+      "maxCharsEn": 18,
+      "maxWordsEn": 3,
+      "maxCharsZh": 6
+    },
+    "sub": {
+      "maxCharsEn": 84,
+      "maxWordsEn": 16,
+      "maxCharsZh": 30
+    }
+  },
+  "example": {
+    "seconds": 4,
+    "data": {
+      "title": "Never Underestimate Doubling",
+      "mark": "Doubling",
+      "sub": "Real paper folds barely a dozen times, yet the math still rules."
+    },
+    "sentences": [
+      {
+        "text": "So remember this one rule:",
+        "start": 0.2,
+        "end": 0.95
+      },
+      {
+        "text": "never underestimate the power of doubling.",
+        "start": 1.15,
+        "end": 3.0
+      }
+    ]
+  }
+}

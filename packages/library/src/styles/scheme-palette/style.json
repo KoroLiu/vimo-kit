@@ -1,0 +1,25 @@
+{
+  "id": "scheme-palette",
+  "title": "Scheme Palette",
+  "summary": "Default palette-driven clean look with no custom brush slots, inheriting the shot or storyboard color scheme directly.",
+  "description": "Neutral, palette-only style with no custom brush overrides. Renders motion templates and primitives in their clean default form using whichever color palette is defined in the project plan, falling back to warm gold on deep charcoal.",
+  "source": "Original vimo-kit palette-driven default style",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "usesPaletteOnly": true,
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": [],
+  "promptGuide": "No decorative brush pack: let the storyboard palette drive every shot while motion templates and primitives render with clean default typography, cards, rules, and numbers (with subtle dust and vignette on dark backgrounds). Ideal when the narrative content itself should lead without stylistic texture.",
+  "tags": ["default", "palette", "clean", "minimal", "neutral"]
+}

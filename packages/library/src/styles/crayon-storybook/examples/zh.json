@@ -1,0 +1,32 @@
+{
+  "id": "crayon-storybook-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "crayon-storybook",
+  "palette": {
+    "bg": "#F7F1E3",
+    "surface": "#FFFDF7",
+    "ink": "#3B2F2A",
+    "muted": "#7D6D62",
+    "accent": "#E07A5F",
+    "accent2": "#6A9FB5",
+    "accent3": "#81B29A",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "温暖蜡笔绘本",
+    "subtitle": "水彩晕染、彩铅排线与手写定格"
+  },
+  "sentences": [
+    {
+      "text": "淡淡水彩铺色配上手绘蜡笔轮廓，让画面有了绘本的温度。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["绘本的温度"]
+    }
+  ]
+}

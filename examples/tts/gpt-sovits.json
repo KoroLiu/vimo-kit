@@ -1,0 +1,19 @@
+{
+  "provider": "local-http",
+  "url": "http://127.0.0.1:9880/tts",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "bodyTemplate": {
+    "text": "{{text}}",
+    "text_lang": "{{language}}",
+    "ref_audio_path": "{{env.VIMO_GPT_SOVITS_REF_AUDIO}}",
+    "prompt_lang": "{{language}}",
+    "prompt_text": "{{env.VIMO_GPT_SOVITS_PROMPT_TEXT}}",
+    "media_type": "wav",
+    "speed_factor": "{{speed}}"
+  },
+  "responseType": "audio",
+  "timeoutMs": 60000
+}

@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "diagram-journal",
+  "aspect": "16:9",
+  "language": "en",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#F6F5F0",
+    "surface": "#E5E3DB",
+    "ink": "#14181D",
+    "muted": "#5A5955",
+    "accent": "#E84718",
+    "accent2": "#69828D",
+    "accent3": "#2A323B",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "SECTION A-A · ISO 128",
+    "headline": "THERMAL CORE CUTAWAY",
+    "sub": "Archival technical journal diagram with 45-degree section hatching"
+  },
+  "sentences": [
+    {
+      "text": "A sweeping section plane exposes the internal thermal core with strict 45-degree hatching.",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["section plane", "45-degree hatching"]
+    }
+  ]
+}

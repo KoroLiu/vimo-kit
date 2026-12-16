@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "id": "graphic",
+      "title": "Graphic",
+      "summary": "Style-aware vector part renderer delegating any VectorShape to the active theme's graphic DrawSlot.",
+      "tags": ["vector", "renderer", "slot", "core"],
+      "exports": ["Graphic", "DefaultGraphic", "ShapeSvg", "ShapePath", "defaultRoleColors", "sampleGrid"]
+    },
+    {
+      "id": "avatar",
+      "title": "Avatar",
+      "summary": "Customizable Open Peeps head vector shapes with 48 hair styles and 30 facial expressions.",
+      "tags": ["character", "head", "avatar", "open-peeps"],
+      "exports": ["avatarShape", "HAIR_STYLES", "EXPRESSIONS"]
+    },
+    {
+      "id": "character",
+      "title": "Character",
+      "summary": "Articulated vector character with pose interpolation, stride cycles, body types, outfits, and held props.",
+      "tags": ["character", "skeleton", "pose", "animation"],
+      "exports": ["Character", "characterShape", "POSE_MAP", "POSES", "BODY_TYPES", "OUTFITS", "SKIN_TONES", "HAND_SHAPES"]
+    },
+    {
+      "id": "posed-character",
+      "title": "Posed Character",
+      "summary": "Full-body Open Peeps character with 37 standing and seated presets and swappable head/expression.",
+      "tags": ["character", "full-body", "open-peeps", "seated"],
+      "exports": ["PosedCharacter", "posedCharacterShape", "POSED_PRESETS"]
+    },
+    {
+      "id": "cutout-bitmap",
+      "title": "Cutout Bitmap",
+      "summary": "Tintable monochrome silhouettes, vintage collage engravings, torn paper scraps, and ransom letters.",
+      "tags": ["bitmap", "silhouette", "collage", "paper", "cutout"],
+      "exports": ["Silhouette", "StickerCutout", "silhouetteSvg", "collageBitmap", "paperScrap", "clippedLetter"]
+    },
+    {
+      "id": "tabler-icons",
+      "title": "Tabler Icons",
+      "summary": "11 hand gesture icons and 199 everyday prop vector shapes sourced from Tabler Icons.",
+      "tags": ["icons", "hands", "props", "tabler"],
+      "exports": ["HAND_ICONS", "PROP_ICONS"]
+    },
+    {
+      "id": "arrow",
+      "title": "Arrow",
+      "summary": "Hand-drawn curved pointer arrow connecting two canvas points, styled via the graphic DrawSlot.",
+      "tags": ["annotation", "arrow", "pointer", "callout"],
+      "exports": ["Arrow", "arrowShape"]
+    },
+    {
+      "id": "crowd-row",
+      "title": "Crowd Row",
+      "summary": "Row of varied standing characters with per-person dimming for visualizing ratios and attrition.",
+      "tags": ["character", "crowd", "ratio", "cohort"],
+      "exports": ["CrowdRow"]
+    },
+    {
+      "id": "tear-calendar",
+      "title": "Tear Calendar",
+      "summary": "Animated wall tear-off calendar with flying pages styled through card, headline, caption, and graphic slots.",
+      "tags": ["time", "calendar", "counter", "years"],
+      "exports": ["TearCalendar"]
+    },
+    {
+      "id": "gauge-part",
+      "title": "Gauge Part",
+      "summary": "Semicircular dial gauge with active accent arc, tick marks, and rotating needle.",
+      "tags": ["metric", "gauge", "dial", "meter"],
+      "exports": ["GaugePart", "gaugeShape"]
+    },
+    {
+      "id": "waveform-part",
+      "title": "Waveform Part",
+      "summary": "Symmetrical animated voice waveform bars driven by smooth deterministic noise.",
+      "tags": ["audio", "voice", "waveform", "sound"],
+      "exports": ["WaveformPart", "waveformShape"]
+    }
+  ]
+}

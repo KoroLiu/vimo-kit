@@ -1,0 +1,120 @@
+{
+  "id": "bullet-points",
+  "title": "Bullet Points",
+  "category": "structure-flow",
+  "summary": "Parallel list of 2 to 4 points that reveal one by one with narration while previous points dim.",
+  "description": "Displays an optional kicker title above 2 to 4 parallel bullet points. Each point slides in as its corresponding narration cue begins, while earlier points dim so attention stays on the active point.",
+  "suitableFor": [
+    "Narration covering 2 to 4 parallel points",
+    "Checklists, grouped reasons, or key takeaways"
+  ],
+  "unsuitableFor": [
+    "A single headline statement (use title-card instead)",
+    "More than 4 items (split across two shots)",
+    "Strict causal or sequential dependencies between items"
+  ],
+  "tags": [
+    "list",
+    "bullets",
+    "parallel",
+    "text",
+    "takeaways"
+  ],
+  "knobs": [
+    {
+      "name": "POINT_IN_SECONDS",
+      "description": "Slide-in duration for each bullet point in seconds"
+    },
+    {
+      "name": "SLIDE_PX",
+      "description": "Horizontal slide offset in pixels on entrance"
+    },
+    {
+      "name": "DIM_OPACITY",
+      "description": "Opacity applied to previously revealed points"
+    },
+    {
+      "name": "TITLE_IN_SECONDS",
+      "description": "Fade-in duration for the optional top title"
+    },
+    {
+      "name": "FIRST_AT_SECONDS",
+      "description": "Fallback reveal time for the first point when narration cues are sparse"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 3,
+  "maxSeconds": 25,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "points"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "maxLength": 48,
+        "description": "Optional section title shown above the list"
+      },
+      "points": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 4,
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "description": "2 to 4 concise points ordered to match the narration"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 40,
+      "maxWordsEn": 7,
+      "maxCharsZh": 12
+    },
+    "points[]": {
+      "maxCharsEn": 52,
+      "maxWordsEn": 9,
+      "maxCharsZh": 14
+    }
+  },
+  "example": {
+    "seconds": 6,
+    "data": {
+      "title": "Three Moments the Sky Changes Color",
+      "points": [
+        "Noon: deep blue",
+        "Sunset: warm orange-red",
+        "Foggy day: pale gray-white"
+      ]
+    },
+    "sentences": [
+      {
+        "text": "At noon, direct sunlight scatters blue wavelengths the most.",
+        "start": 0.35,
+        "end": 2
+      },
+      {
+        "text": "At sunset, light travels through a much thicker layer of air.",
+        "start": 2.16,
+        "end": 4
+      },
+      {
+        "text": "In fog, large droplets scatter every color equally into gray.",
+        "start": 4.16,
+        "end": 5.6
+      }
+    ]
+  }
+}

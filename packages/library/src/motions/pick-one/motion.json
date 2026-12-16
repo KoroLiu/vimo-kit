@@ -1,0 +1,66 @@
+{
+  "id": "pick-one",
+  "title": "Pick One",
+  "category": "compare-turn",
+  "summary": "Option pills stagger in under a question; on the answer cue the winning pill clicks, inverts, rises, and reveals the takeaway.",
+  "description": "Displays a prompt question above 2 to 6 selectable option pills. On the reveal cue, the chosen pill flashes, inverts polarity while unselected pills dim in place, then slides up to center as the bold answer and explanation rise beneath.",
+  "suitableFor": [
+    "Multiple-choice reveals and puzzles ('Three doors: switch or stay?')",
+    "Picking one winning candidate or correct explanation out of several"
+  ],
+  "unsuitableFor": [
+    "More than 6 options",
+    "Long multi-sentence option descriptions"
+  ],
+  "tags": ["compare", "choice", "quiz", "selection", "reveal"],
+  "knobs": [
+    { "name": "STAGGER", "description": "Frame delay between incoming option pills." },
+    { "name": "FLIP", "description": "Linear click-invert duration in frames." },
+    { "name": "DIM", "description": "Opacity of unselected pills after the click." },
+    { "name": "HOLD", "description": "Hold frames before unselected pills exit and the winner collapses upward." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft chip-grid-single-select-blackout)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["question", "options", "pick", "result"],
+    "properties": {
+      "question": { "type": "string", "minLength": 1, "maxLength": 64 },
+      "options": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 6,
+        "items": { "type": "string", "minLength": 1, "maxLength": 28 }
+      },
+      "pick": { "type": "integer", "minimum": 0, "maximum": 5 },
+      "result": { "type": "string", "minLength": 1, "maxLength": 24 },
+      "resultNote": { "type": "string", "maxLength": 64 }
+    }
+  },
+  "textLimits": {
+    "question": { "maxCharsEn": 44, "maxWordsEn": 8, "maxCharsZh": 16 },
+    "options[]": { "maxCharsEn": 20, "maxWordsEn": 3, "maxCharsZh": 10 },
+    "result": { "maxCharsEn": 18, "maxWordsEn": 3, "maxCharsZh": 8 },
+    "resultNote": { "maxCharsEn": 48, "maxWordsEn": 8, "maxCharsZh": 18 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "question": "Three doors: should you switch?",
+      "options": ["Stay", "Switch", "Same Odds"],
+      "pick": 1,
+      "result": "Switch!",
+      "resultNote": "Switching doubles your odds to 2/3"
+    },
+    "sentences": [
+      { "text": "The host opens an empty door and asks if you want to switch.", "start": 0.3, "end": 2.0 },
+      { "text": "The answer is simple: always switch.", "start": 2.2, "end": 3.8 }
+    ]
+  }
+}

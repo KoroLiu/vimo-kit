@@ -1,0 +1,32 @@
+{
+  "id": "paper-cutout-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "paper-cutout",
+  "palette": {
+    "bg": "#F5EAD4",
+    "surface": "#E7D8BC",
+    "ink": "#871D29",
+    "muted": "#7D5144",
+    "accent": "#AE1B26",
+    "accent2": "#CA3A3F",
+    "accent3": "#BD955C",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "CARVED IN PAPER",
+    "subtitle": "Symmetrical rosettes and connecting bridges"
+  },
+  "sentences": [
+    {
+      "text": "One folded sheet unfolds into an intricate symmetrical paper silhouette.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["paper silhouette"]
+    }
+  ]
+}

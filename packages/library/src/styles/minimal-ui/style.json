@@ -1,0 +1,68 @@
+{
+  "id": "minimal-ui",
+  "title": "Minimal UI",
+  "summary": "Clean light-mode software UI cards, subtle borders, spring physics, and interactive cursor cues.",
+  "description": "Crisp light-mode product explainer aesthetic built from clean HTML/SVG interface components: soft-shadowed rounded cards, pill buttons, toggle switches, staggered lists, and a guided cursor with click ripples.",
+  "source": "Original vimo-kit implementation of minimalist product UI motion graphics",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F4F5F7",
+    "surface": "#FFFFFF",
+    "ink": "#111318",
+    "muted": "#6B7280",
+    "accent": "#2563EB",
+    "accent2": "#10B981",
+    "accent3": "#F43F5E",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Clean light-mode product UI: construct crisp vector cards, pill buttons, toggle switches, and lists rather than pasting static screenshots. Animate with spring physics, move one focus element at a time, and guide attention with a subtle pointer click.",
+  "pacing": "Pop cards in over 0-0.4s; stagger list rows by 0.12s; start moving the cursor 0.4s before the key phrase and trigger the click ripple (0.45s) on the beat.",
+  "doList": [
+    "Use soft-elevated white surface cards with clean rounded corners",
+    "Animate one UI control at a time using damped springs",
+    "Guide viewer focus with cursor movement and click ripples"
+  ],
+  "dontList": [
+    "Do not add dark-mode glow, heavy grunge textures, or busy simultaneous animations",
+    "Do not use hand-drawn wobble or sharp retro borders"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "tone": "light",
+    "glow": 0,
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "ultra-clean modern flat product-design vector technical diagram with crisp minimal neutral strokes, soft flat solid fills, and a single disciplined UI accent color",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D photorealistic render",
+      "metallic specular gloss",
+      "grunge or vintage textures",
+      "heavy drop shadows",
+      "hand-drawn sketchy wobble"
+    ],
+    "container": "Inside a minimal light UI card container using multiply blend with external labels",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": ["window-pass", "smoothleft", "smoothup"],
+    "transitionSeconds": 0.4,
+    "postFx": []
+  },
+  "drawSlots": ["headline", "caption", "emphasis", "card", "graphic"],
+  "tags": ["ui", "minimal", "product", "light", "spring", "saas"]
+}

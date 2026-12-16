@@ -1,0 +1,32 @@
+{
+  "id": "paper-cutout-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "paper-cutout",
+  "palette": {
+    "bg": "#F5EAD4",
+    "surface": "#E7D8BC",
+    "ink": "#871D29",
+    "muted": "#7D5144",
+    "accent": "#AE1B26",
+    "accent2": "#CA3A3F",
+    "accent3": "#BD955C",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "红纸镂空窗花",
+    "subtitle": "团花对称剪口与细密纸桥"
+  },
+  "sentences": [
+    {
+      "text": "一张染色纸折剪展开，便成通透对称的民间窗花。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["民间窗花"]
+    }
+  ]
+}

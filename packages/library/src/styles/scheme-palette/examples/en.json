@@ -1,0 +1,33 @@
+{
+  "id": "scheme-palette-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "scheme-palette",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "DEFAULT THEME",
+    "title": "Scheme Palette",
+    "subtitle": "Clean default rendering driven purely by your storyboard palette."
+  },
+  "sentences": [
+    {
+      "text": "When content leads the story, a clean palette-only look stays out of the way.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["palette-only look"]
+    }
+  ]
+}

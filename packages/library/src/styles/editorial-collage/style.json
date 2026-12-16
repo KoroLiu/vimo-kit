@@ -1,0 +1,76 @@
+{
+  "id": "editorial-collage",
+  "title": "Editorial Collage",
+  "summary": "Torn paper cutouts, ransom-style clipped headlines, masking tape, marker circles, and stepped 12fps motion.",
+  "description": "Tactile print-collage motion language built around jagged torn paper scraps, translucent masking tape strips, mixed-typeface cutout letters, hand-drawn marker circles, paper fiber grain, and stop-motion 12fps timing.",
+  "source": "Original vimo-kit implementation of tactile editorial collage motion graphics",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#EDE6D8",
+    "surface": "#FBF8F1",
+    "ink": "#1D1A16",
+    "muted": "#6F675B",
+    "accent": "#E2412E",
+    "accent2": "#2F5DA8",
+    "accent3": "#F2C230",
+    "font": "serif"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Stop-motion magazine collage: slap torn paper scraps onto warm paper with translucent masking tape, ransom-style clipped lettering, marker circles, and subtle paper fiber grain. Quantize all motion to 12fps steps instead of smooth digital easing.",
+  "pacing": "Quantize motion to 12fps; slap each paper cutout in over 3 steps (oversized and tilted to settled); stagger cutouts by 0.25-0.4s; draw marker circles or tape on key narration beats.",
+  "doList": [
+    "Use 12fps stepped stop-motion cadence with slight per-step micro-jitter",
+    "Combine torn paper cutouts, masking tape corners, and hard offset paper shadows",
+    "Use hand-drawn marker circles to emphasize key statements"
+  ],
+  "dontList": [
+    "Do not use smooth glossy gradients, neon glow, or sleek UI typography",
+    "Do not disable stepped timing for primary cutout entrances"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 900,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.3,
+      "shadow": "hard"
+    },
+    "glow": 0,
+    "emphasis": "circle",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "feel": "stepped12",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "tactile editorial cut-paper collage illustration with hand-torn matte paper cutout layers, crisp cut edges, muted print halftone texture, and restrained marker accent",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D CGI render",
+      "glossy plastic or metal reflections",
+      "neon glow",
+      "smooth digital airbrush gradients",
+      "background collage board"
+    ],
+    "container": "Torn paper cutout card taped at corners on warm paper, paired with clipped headlines and marker circles outside the frame",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": ["venetian-blinds", "slideleft", "wipeup", "squeezeh"],
+    "transitionSeconds": 0.4,
+    "postFx": ["grain", "warm"],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": ["headline", "caption", "emphasis", "card", "backdrop", "graphic"],
+  "tags": ["collage", "editorial", "paper", "stop-motion", "cutout", "light"]
+}

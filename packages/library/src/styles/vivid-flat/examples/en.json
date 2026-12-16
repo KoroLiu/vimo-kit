@@ -1,0 +1,64 @@
+{
+  "id": "vivid-flat-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "vivid-flat",
+  "palette": {
+    "bg": "#1B1446",
+    "surface": "#2E2577",
+    "ink": "#F7F4FF",
+    "muted": "#A9A2D9",
+    "accent": "#FFD23F",
+    "accent2": "#3FD8D0",
+    "accent3": "#FF4F8B",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600,
+      "fonts": {
+        "title": "sans",
+        "body": "sans",
+        "number": "sans"
+      }
+    },
+    "shape": {
+      "radiusScale": 2.2,
+      "strokeScale": 0,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0.6,
+    "emphasis": "highlight",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.6,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "COSMIC SCALE",
+    "title": "Vivid Flat Vector",
+    "subtitle": "Unstroked geometric color blocks over deep twinkling starlight."
+  },
+  "sentences": [
+    {
+      "text": "High-saturation flat blocks and pulsing neon rings make complex ideas pop.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["pulsing neon rings"]
+    }
+  ]
+}

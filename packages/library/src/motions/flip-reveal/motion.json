@@ -1,0 +1,74 @@
+{
+  "id": "flip-reveal",
+  "title": "Flip Reveal",
+  "category": "compare-turn",
+  "summary": "Row of 2 to 4 cards flips 180 degrees in 3D one by one to reveal high-contrast answers on the reverse.",
+  "description": "Displays 2 to 4 numbered front cards posing questions, labels, or guesses. Synced to narration cues, each card anticipates backward, lifts toward the camera, flips past 180 degrees with spring overshoot, and lands on an inverted high-contrast answer face.",
+  "suitableFor": [
+    "Guess-then-reveal comparisons across 2 to 4 items",
+    "Side-by-side outcome cards with front prompt and back answer"
+  ],
+  "unsuitableFor": [
+    "More than 4 cards (split across shots)",
+    "Long paragraphs inside cards"
+  ],
+  "tags": ["compare", "flip", "3d", "cards", "reveal"],
+  "knobs": [
+    { "name": "STAGGER", "description": "Default frame stagger between consecutive card flips." },
+    { "name": "PRE", "description": "Reverse anticipation wind-up frames before flipping." },
+    { "name": "FLIP", "description": "Main 3D flip duration in frames." },
+    { "name": "PEAK_DEG", "description": "Overshoot peak angle in degrees before springing back to 180." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft card-flip-reveal)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["cards"],
+    "properties": {
+      "title": { "type": "string", "maxLength": 48 },
+      "cards": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 4,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["front", "back"],
+          "properties": {
+            "front": { "type": "string", "minLength": 1, "maxLength": 24 },
+            "frontNote": { "type": "string", "maxLength": 36 },
+            "back": { "type": "string", "minLength": 1, "maxLength": 20 },
+            "backNote": { "type": "string", "maxLength": 36 }
+          }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "title": { "maxCharsEn": 36, "maxWordsEn": 6, "maxCharsZh": 14 },
+    "cards[].front": { "maxCharsEn": 18, "maxWordsEn": 3, "maxCharsZh": 6 },
+    "cards[].back": { "maxCharsEn": 14, "maxWordsEn": 2, "maxCharsZh": 6 },
+    "cards[].backNote": { "maxCharsEn": 28, "maxWordsEn": 5, "maxCharsZh": 12 }
+  },
+  "example": {
+    "seconds": 5.5,
+    "data": {
+      "title": "How Long Do Batteries Last?",
+      "cards": [
+        { "front": "Phone", "frontNote": "Daily cycles", "back": "2 yrs", "backNote": "80% capacity" },
+        { "front": "Laptop", "frontNote": "Work use", "back": "4 yrs", "backNote": "1,000 cycles" },
+        { "front": "EV Pack", "frontNote": "Active cooling", "back": "12 yrs", "backNote": "300k+ miles" }
+      ]
+    },
+    "sentences": [
+      { "text": "How long do lithium batteries actually last?", "start": 0.3, "end": 1.6 },
+      { "text": "Phones around two years, laptops four, and EVs over twelve.", "start": 1.9, "end": 4.8 }
+    ]
+  }
+}

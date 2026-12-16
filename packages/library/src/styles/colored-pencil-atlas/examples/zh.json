@@ -1,0 +1,32 @@
+{
+  "id": "colored-pencil-atlas-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "colored-pencil-atlas",
+  "palette": {
+    "bg": "#F3ECD9",
+    "surface": "#E5D9BC",
+    "ink": "#383A31",
+    "muted": "#716956",
+    "accent": "#A44937",
+    "accent2": "#587957",
+    "accent3": "#567580",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "博物彩铅图鉴",
+    "subtitle": "浅暖粗纹纸与方向排线注记"
+  },
+  "sentences": [
+    {
+      "text": "自然图鉴用细密彩铅排线与纸边注记，讲清每一处结构细节。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["彩铅排线"]
+    }
+  ]
+}

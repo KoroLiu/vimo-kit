@@ -1,0 +1,35 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "marker-headline",
+  "data": {
+    "title": "别小看翻倍",
+    "mark": "翻倍",
+    "sub": "真实的纸最多只能折十来次，但道理是一样的。"
+  },
+  "sentences": [
+    {
+      "text": "所以，",
+      "start": 0.2,
+      "end": 0.8
+    },
+    {
+      "text": "别小看每一次翻倍。",
+      "start": 1.1,
+      "end": 2.8
+    }
+  ]
+}

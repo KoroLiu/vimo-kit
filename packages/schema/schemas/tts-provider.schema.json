@@ -1,0 +1,218 @@
+{
+  "$ref": "#/definitions/TtsProviderConfig",
+  "definitions": {
+    "TtsProviderConfig": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "silent"
+            },
+            "wordsPerSecondEn": {
+              "type": "number",
+              "exclusiveMinimum": 0.5,
+              "maximum": 8
+            },
+            "charsPerSecondZh": {
+              "type": "number",
+              "exclusiveMinimum": 1,
+              "maximum": 12
+            }
+          },
+          "required": [
+            "provider"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "byo"
+            },
+            "audioDir": {
+              "type": "string",
+              "minLength": 1
+            },
+            "files": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "provider"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "openai"
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1,
+              "default": "gpt-4o-mini-tts"
+            },
+            "voice": {
+              "type": "string",
+              "minLength": 1,
+              "default": "alloy"
+            },
+            "baseUrl": {
+              "type": "string",
+              "format": "uri"
+            },
+            "apiKeyEnv": {
+              "type": "string",
+              "minLength": 1,
+              "default": "OPENAI_API_KEY"
+            },
+            "speed": {
+              "type": "number",
+              "minimum": 0.25,
+              "maximum": 4
+            },
+            "format": {
+              "type": "string",
+              "enum": [
+                "wav",
+                "mp3",
+                "pcm"
+              ]
+            }
+          },
+          "required": [
+            "provider"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "bailian"
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1,
+              "default": "cosyvoice-v2"
+            },
+            "voice": {
+              "type": "string",
+              "minLength": 1,
+              "default": "longxiaochun_v2"
+            },
+            "baseUrl": {
+              "type": "string",
+              "format": "uri"
+            },
+            "apiKeyEnv": {
+              "type": "string",
+              "minLength": 1,
+              "default": "DASHSCOPE_API_KEY"
+            }
+          },
+          "required": [
+            "provider"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "fish"
+            },
+            "referenceId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "baseUrl": {
+              "type": "string",
+              "format": "uri"
+            },
+            "apiKeyEnv": {
+              "type": "string",
+              "minLength": 1,
+              "default": "FISH_AUDIO_API_KEY"
+            }
+          },
+          "required": [
+            "provider",
+            "referenceId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string",
+              "const": "local-http"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "method": {
+              "type": "string",
+              "enum": [
+                "POST",
+                "GET"
+              ],
+              "default": "POST"
+            },
+            "headers": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "bodyTemplate": {},
+            "queryTemplate": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "responseType": {
+              "type": "string",
+              "enum": [
+                "audio",
+                "json-base64",
+                "json-url"
+              ],
+              "default": "audio"
+            },
+            "audioField": {
+              "type": "string",
+              "minLength": 1
+            },
+            "timeoutMs": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 300000,
+              "default": 60000
+            }
+          },
+          "required": [
+            "provider",
+            "url"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

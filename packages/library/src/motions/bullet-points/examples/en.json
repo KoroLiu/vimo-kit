@@ -1,0 +1,43 @@
+{
+  "seconds": 6,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "bullet-points",
+  "data": {
+    "title": "Three Moments the Sky Changes Color",
+    "points": [
+      "Noon: deep blue",
+      "Sunset: warm orange-red",
+      "Foggy day: pale gray-white"
+    ]
+  },
+  "sentences": [
+    {
+      "text": "At noon, direct sunlight scatters blue wavelengths the most.",
+      "start": 0.35,
+      "end": 2
+    },
+    {
+      "text": "At sunset, light travels through a much thicker layer of air.",
+      "start": 2.16,
+      "end": 4
+    },
+    {
+      "text": "In fog, large droplets scatter every color equally into gray.",
+      "start": 4.16,
+      "end": 5.6
+    }
+  ]
+}

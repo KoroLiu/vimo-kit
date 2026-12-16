@@ -1,0 +1,20 @@
+{
+  "provider": "local-http",
+  "url": "http://127.0.0.1:8000/v1/audio/speech",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer {{env.VIMO_QWEN_TTS_TOKEN}}"
+  },
+  "bodyTemplate": {
+    "model": "qwen-tts-local",
+    "input": "{{text}}",
+    "voice": "{{voice}}",
+    "language": "{{language}}",
+    "speed": "{{speed}}",
+    "response_format": "wav"
+  },
+  "responseType": "json-base64",
+  "audioField": "audio",
+  "timeoutMs": 60000
+}

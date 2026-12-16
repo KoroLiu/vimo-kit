@@ -1,0 +1,12 @@
+{
+  "name": "vimo-kit",
+  "version": "0.1.0",
+  "description": "Agent-native programmatic video toolkit with Remotion rendering engine, deterministic quality gates, and 35 visual styles.",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": {
+    "vimo-kit": {
+      "command": "npx",
+      "args": ["-y", "vimo-kit", "mcp"]
+    }
+  }
+}

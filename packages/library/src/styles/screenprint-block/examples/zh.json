@@ -1,0 +1,32 @@
+{
+  "id": "screenprint-block-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "screenprint-block",
+  "palette": {
+    "bg": "#F1E3CA",
+    "surface": "#D3C5A7",
+    "ink": "#282B33",
+    "muted": "#615E5A",
+    "accent": "#CC372D",
+    "accent2": "#57758A",
+    "accent3": "#282B33",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "四道丝网套印",
+    "subtitle": "刮刀色面、粗网点与错位套色"
+  },
+  "sentences": [
+    {
+      "text": "每一张丝网版画，都由四道硬边专色依次刮印叠成。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["硬边专色"]
+    }
+  ]
+}

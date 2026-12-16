@@ -1,0 +1,29 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "pick-one",
+  "data": {
+    "question": "三扇门，你换不换？",
+    "options": ["不换", "换", "无所谓"],
+    "pick": 1,
+    "result": "换！",
+    "resultNote": "换了赢的机会是 2/3"
+  },
+  "sentences": [
+    { "text": "主持人打开一扇空门，问你换不换。", "start": 0.3, "end": 2.0 },
+    { "text": "答案是：一定要换。", "start": 2.2, "end": 3.6 }
+  ]
+}

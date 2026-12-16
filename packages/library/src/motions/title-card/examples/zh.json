@@ -1,0 +1,29 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "天为什么是蓝的",
+    "subtitle": "一束白光撞进空气以后"
+  },
+  "sentences": [
+    {
+      "text": "天其实不是蓝色的东西。",
+      "start": 0.15,
+      "end": 2.2
+    }
+  ]
+}

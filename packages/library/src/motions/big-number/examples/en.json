@@ -1,0 +1,28 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "big-number",
+  "data": {
+    "value": 5.5,
+    "unit": "x",
+    "label": "BLUE LIGHT SCATTERS MORE THAN RED",
+    "note": "That is why the sky looks blue"
+  },
+  "sentences": [
+    { "text": "Short-wavelength blue light scatters in air", "start": 0.3, "end": 1.85 },
+    { "text": "more than five times as strongly as red.", "start": 2.0, "end": 3.5 }
+  ]
+}

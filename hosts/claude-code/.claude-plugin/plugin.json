@@ -1,0 +1,11 @@
+{
+  "name": "vimo-kit",
+  "version": "0.1.0",
+  "description": "Agent-native programmatic video toolkit with Remotion rendering engine, deterministic quality gates, bilingual subtitles, and 35 visual styles.",
+  "author": {
+    "name": "vimo-kit contributors"
+  },
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

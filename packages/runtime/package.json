@@ -1,0 +1,28 @@
+{
+  "name": "@vimo-kit/runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./public": {
+      "types": "./dist/public.d.ts",
+      "import": "./dist/public.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@vimo-kit/schema": "0.1.0",
+    "@remotion/effects": "4.0.539",
+    "@remotion/fonts": "4.0.539",
+    "react": "19.2.3",
+    "remotion": "4.0.539"
+  }
+}

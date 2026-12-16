@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "paper-shadowbox",
+  "palette": {
+    "bg": "#07132A",
+    "surface": "#193059",
+    "ink": "#EFE8D2",
+    "muted": "#526E9B",
+    "accent": "#F9BD70",
+    "accent2": "#31579A",
+    "accent3": "#A7B6C3",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "BACKLIT CUTOUT",
+    "headline": "Layered Paper Shadowbox",
+    "sub": "Warm lamp glow diffusing through fibrous pulp silhouettes"
+  },
+  "sentences": [
+    {
+      "text": "Warm backlighting reveals every hand-cut fibrous paper layer.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["hand-cut"]
+    }
+  ]
+}

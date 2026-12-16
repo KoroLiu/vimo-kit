@@ -1,0 +1,32 @@
+{
+  "id": "etched-celluloid-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "etched-celluloid",
+  "palette": {
+    "bg": "#08070A",
+    "surface": "#17151D",
+    "ink": "#FFF4DC",
+    "muted": "#A8A296",
+    "accent": "#FFC81C",
+    "accent2": "#2F86FF",
+    "accent3": "#FF3220",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "DIRECT ON FILM",
+    "subtitle": "35mm hand-scratched emulsion at 12fps"
+  },
+  "sentences": [
+    {
+      "text": "Light breaks through black emulsion wherever the needle carves.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["black emulsion"]
+    }
+  ]
+}

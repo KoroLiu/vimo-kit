@@ -1,0 +1,11 @@
+{
+  "id": "scanlines",
+  "title": "Scanlines",
+  "effectKind": "simple-post-fx",
+  "summary": "Crisp 4px horizontal CRT scanline grid overlay for terminal and broadcast themes.",
+  "tags": ["post-fx", "scanlines", "crt", "terminal", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "drawgrid=w=iw:h=4:t=1:c=black@0.18"
+  }
+}

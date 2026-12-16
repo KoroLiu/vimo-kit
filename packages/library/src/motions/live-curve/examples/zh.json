@@ -1,0 +1,39 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#E5484D",
+    "accent3": "#6FB7E6",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "live-curve",
+  "data": {
+    "label": "心率",
+    "unit": "次/分",
+    "base": 72,
+    "swing": 8,
+    "peak": 168,
+    "max": 200,
+    "event": "惊吓"
+  },
+  "sentences": [
+    {
+      "text": "安静时，心率在 72 上下轻轻起伏，",
+      "start": 0.3,
+      "end": 2.3
+    },
+    {
+      "text": "突然一声巨响，一下冲到 168！",
+      "start": 2.6,
+      "end": 4.4
+    }
+  ]
+}

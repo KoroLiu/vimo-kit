@@ -1,0 +1,30 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "gauge",
+  "data": {
+    "title": "一次体检",
+    "gauges": [
+      { "name": "收缩压", "value": 128, "max": 200, "unit": "mmHg" },
+      { "name": "心率", "value": 72, "max": 180, "unit": "次/分" },
+      { "name": "血氧", "value": 98, "max": 100, "unit": "%" }
+    ]
+  },
+  "sentences": [
+    { "text": "来看一次体检，", "start": 0.3, "end": 1.3 },
+    { "text": "血压 128，心率 72，血氧 98。", "start": 1.6, "end": 3.8 }
+  ]
+}

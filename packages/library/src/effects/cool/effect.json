@@ -1,0 +1,11 @@
+{
+  "id": "cool",
+  "title": "Cool Grade",
+  "effectKind": "simple-post-fx",
+  "summary": "Gentle cyan-blue midtone color balance shift for blueprint, science, and tech styles.",
+  "tags": ["post-fx", "color-grade", "cool", "blue", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "filter": "colorbalance=rm=-0.04:bm=0.04"
+  }
+}

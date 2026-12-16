@@ -1,0 +1,48 @@
+{
+  "id": "minimal-ui-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "minimal-ui",
+  "palette": {
+    "bg": "#F4F5F7",
+    "surface": "#FFFFFF",
+    "ink": "#111318",
+    "muted": "#6B7280",
+    "accent": "#2563EB",
+    "accent2": "#10B981",
+    "accent3": "#F43F5E",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "tone": "light",
+    "glow": 0,
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "PRODUCT UPDATE",
+    "title": "Clean Interface Flow",
+    "subtitle": "Light surfaces, spring physics, one clear focus at a time."
+  },
+  "sentences": [
+    {
+      "text": "Clean cards and spring interactions guide viewers through every step.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["spring interactions"]
+    }
+  ]
+}

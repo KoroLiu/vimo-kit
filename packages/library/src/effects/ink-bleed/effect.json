@@ -1,0 +1,12 @@
+{
+  "id": "ink-bleed",
+  "title": "Ink Bleed",
+  "effectKind": "transition",
+  "summary": "Organic ink blot blooms outward from center with dark feathered edges revealing the next shot.",
+  "tags": ["transition", "ink", "organic", "paper", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "expr": "if(lt((hypot(X-W/2,Y-H/2)/hypot(W/2,H/2)+0.07*sin(X/W*29+3*sin(Y/H*36))+0.05*sin(Y/H*66+2*sin(X/W*18))),((1-P)*1.25)-0.012),B,if(lt((hypot(X-W/2,Y-H/2)/hypot(W/2,H/2)+0.07*sin(X/W*29+3*sin(Y/H*36))+0.05*sin(Y/H*66+2*sin(X/W*18))),((1-P)*1.25)),if(eq(PLANE,0),24,128),A))",
+    "durationMultiplier": 1.6
+  }
+}

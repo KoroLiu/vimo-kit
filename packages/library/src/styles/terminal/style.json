@@ -1,0 +1,231 @@
+{
+  "id": "terminal",
+  "title": "Terminal",
+  "summary": "Monospace TUI windows, blinking block cursor, character-by-character typing, ASCII shading art, and live scrolling log streams.",
+  "description": "High-contrast retro terminal user interface style built entirely from a monospace character grid: typing commands with a 0.5s blinking block cursor, ASCII luminance art, progress bars, line-by-line log streams, and inverted-selection highlights.",
+  "source": "Original implementation inspired by terminal-ascii motion syntax (MIT).",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#0C0C0C",
+    "surface": "#141414",
+    "ink": "#E6E6E6",
+    "muted": "#7A7A7A",
+    "accent": "#FFB000",
+    "accent2": "#5AF78E",
+    "accent3": "#FF5F56",
+    "font": "mono"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Compose everything from a monospace character grid: type commands character by character, use the blinking block cursor as a metronome, and render graphics as ASCII luminance fields. Keep commands and output authentic—avoid green Matrix rain, fake gibberish code, and clichéd ACCESS GRANTED banners.",
+  "pacing": "Block cursor blinks every 0.5s; typing runs at ~20 chars/sec; output logs stream line by line (~0.2s per line); ASCII art or progress bars complete on key narration beats.",
+  "doList": [
+    "Render commands, metrics, and diagrams strictly within a monospace character grid",
+    "Use realistic CLI flags, timestamps, and structured log lines",
+    "Use inverted-color selection sweeps and scanline-stepped TUI window reveals"
+  ],
+  "dontList": [
+    "Avoid green-on-black Matrix character rain",
+    "Do not fill screens with fake scrolling hacker gibberish or ACCESS GRANTED banners",
+    "Avoid soft drop shadows, rounded corners, or bouncy spring easing"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0.35,
+    "emphasis": "invert",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "minimalist crisp retro terminal monochrome line-art schematic and block-character technical diagram rendered in clean bright phosphor-accent wireframe strokes on transparent dark ground",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "heavy blurry glow clouds",
+      "Matrix green character rain",
+      "opaque colorful gradients",
+      "terminal window border"
+    ],
+    "container": "Mount inside TerminalWindow main pane with screen blend on the dark surface, paired with TypeLine and LogStream outside the graphic bounds.",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "glitch-bands",
+      "pixelize",
+      "hlslice"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": [
+      "scanlines",
+      "chromatic",
+      "vignette"
+    ],
+    "heroPostFx": "glow-scanlines"
+  },
+  "drawSlots": [
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "backdrop",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "BlockCursor",
+      "layer": "emphasis",
+      "usage": "Render a solid monospace block cursor blinking at 0.5s intervals (or steady when active).",
+      "props": [
+        {
+          "name": "fontSize",
+          "type": "number"
+        },
+        {
+          "name": "color",
+          "type": "string"
+        },
+        {
+          "name": "solid",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "TypeLine",
+      "layer": "typography",
+      "usage": "Type a command or output line character by character with an optional prompt prefix and trailing block cursor.",
+      "props": [
+        {
+          "name": "text",
+          "type": "string"
+        },
+        {
+          "name": "start",
+          "type": "number"
+        },
+        {
+          "name": "charsPerSecond",
+          "type": "number"
+        },
+        {
+          "name": "prompt",
+          "type": "string"
+        },
+        {
+          "name": "showCursor",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "AsciiArt",
+      "layer": "shape",
+      "usage": "Render a cols x rows ASCII shading field driven by a luminance(col, row, seconds) callback.",
+      "props": [
+        {
+          "name": "luminance",
+          "type": "node"
+        },
+        {
+          "name": "cols",
+          "type": "number"
+        },
+        {
+          "name": "rows",
+          "type": "number"
+        },
+        {
+          "name": "fontSize",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "LogStream",
+      "layer": "subject",
+      "usage": "Reveal timestamped log lines sequentially with the newest line highlighted in primary ink.",
+      "props": [
+        {
+          "name": "lines",
+          "type": "node"
+        },
+        {
+          "name": "start",
+          "type": "number"
+        },
+        {
+          "name": "secondsPerLine",
+          "type": "number"
+        },
+        {
+          "name": "maxVisible",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "TerminalWindow",
+      "layer": "stage",
+      "usage": "Render a bordered TUI panel with an optional title badge and clipped inner viewport.",
+      "props": [
+        {
+          "name": "x",
+          "type": "number"
+        },
+        {
+          "name": "y",
+          "type": "number"
+        },
+        {
+          "name": "width",
+          "type": "number"
+        },
+        {
+          "name": "height",
+          "type": "number"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "name": "children",
+          "type": "node"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "terminal",
+    "ascii",
+    "tui",
+    "monospace",
+    "cli",
+    "dark"
+  ]
+}

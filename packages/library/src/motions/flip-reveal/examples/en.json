@@ -1,0 +1,30 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "flip-reveal",
+  "data": {
+    "title": "How Long Do Batteries Last?",
+    "cards": [
+      { "front": "Phone", "frontNote": "Daily cycles", "back": "2 yrs", "backNote": "80% capacity" },
+      { "front": "Laptop", "frontNote": "Work use", "back": "4 yrs", "backNote": "1,000 cycles" },
+      { "front": "EV Pack", "frontNote": "Active cooling", "back": "12 yrs", "backNote": "300k+ miles" }
+    ]
+  },
+  "sentences": [
+    { "text": "How long do lithium batteries actually last?", "start": 0.3, "end": 1.6 },
+    { "text": "Phones around two years, laptops four, and EVs over twelve.", "start": 1.9, "end": 4.8 }
+  ]
+}

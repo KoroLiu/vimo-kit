@@ -1,0 +1,32 @@
+{
+  "id": "etched-celluloid-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "etched-celluloid",
+  "palette": {
+    "bg": "#08070A",
+    "surface": "#17151D",
+    "ink": "#FFF4DC",
+    "muted": "#A8A296",
+    "accent": "#FFC81C",
+    "accent2": "#2F86FF",
+    "accent3": "#FF3220",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "黑底胶片针刻",
+    "subtitle": "35mm 片孔与 12fps 手绘抖动光痕"
+  },
+  "sentences": [
+    {
+      "text": "针尖划开黑色乳剂，高饱和光痕在胶片上跃动。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["黑色乳剂"]
+    }
+  ]
+}

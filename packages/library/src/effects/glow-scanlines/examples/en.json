@@ -1,0 +1,12 @@
+{
+  "effectId": "glow-scanlines",
+  "language": "en",
+  "label": "Terminal Hero Shot",
+  "props": {
+    "glowRadius": 14,
+    "glowIntensity": 0.7,
+    "chromaticAmount": 2,
+    "scanlineAmount": 0.18,
+    "scanlineSpacing": 4
+  }
+}

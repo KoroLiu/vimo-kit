@@ -1,0 +1,32 @@
+{
+  "id": "ink-wash-en",
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "ink-wash",
+  "palette": {
+    "bg": "#F2ECDE",
+    "surface": "#E6DFCD",
+    "ink": "#15120F",
+    "muted": "#7A8189",
+    "accent": "#B02E22",
+    "accent2": "#A3A8A6",
+    "accent3": "#3B3733",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "FIVE TONES OF INK",
+    "subtitle": "Wet diffusion, flying white, and vermilion seal"
+  },
+  "sentences": [
+    {
+      "text": "One drop of sumi ink blooms across warm Xuan paper into five living tones.",
+      "start": 0,
+      "end": 5,
+      "highlight": ["five living tones"]
+    }
+  ]
+}

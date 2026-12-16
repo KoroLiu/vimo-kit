@@ -1,0 +1,38 @@
+{
+  "seconds": 7,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "chart-overflow",
+  "data": {
+    "title": "Annual EV Sales",
+    "labels": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021"],
+    "values": [75, 331, 507, 777, 1256, 1206, 1367, 3521],
+    "unit": "Thousands",
+    "valueText": "3.52M",
+    "note": "2.6x in a single year"
+  },
+  "sentences": [
+    {
+      "text": "Electric vehicle sales climbed steadily year after year.",
+      "start": 0.3,
+      "end": 2.3
+    },
+    {
+      "text": "Then in 2021, volume shattered the chart and surged past three point five million.",
+      "start": 2.6,
+      "end": 5.5
+    }
+  ]
+}

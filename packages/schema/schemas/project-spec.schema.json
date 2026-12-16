@@ -1,0 +1,1186 @@
+{
+  "$ref": "#/definitions/ProjectSpec",
+  "definitions": {
+    "ProjectSpec": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "en",
+            "zh"
+          ],
+          "default": "en"
+        },
+        "aspect": {
+          "type": "string",
+          "enum": [
+            "16:9",
+            "9:16"
+          ],
+          "default": "16:9"
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 24,
+          "maximum": 60,
+          "default": 30
+        },
+        "defaultStyleId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "default": "scheme-palette"
+        },
+        "palette": {
+          "type": "object",
+          "properties": {
+            "bg": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Canvas background color"
+            },
+            "surface": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Card or elevated surface color"
+            },
+            "ink": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Primary foreground text and ink color"
+            },
+            "muted": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Secondary or muted label color"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Primary accent color"
+            },
+            "accent2": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Secondary accent color"
+            },
+            "accent3": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Warning or tertiary accent color"
+            },
+            "font": {
+              "type": "string",
+              "enum": [
+                "sans",
+                "serif",
+                "mono"
+              ],
+              "description": "Default font family role"
+            }
+          },
+          "required": [
+            "bg",
+            "surface",
+            "ink",
+            "muted",
+            "accent",
+            "accent2",
+            "accent3",
+            "font"
+          ],
+          "additionalProperties": false
+        },
+        "contract": {
+          "type": "object",
+          "properties": {
+            "typography": {
+              "type": "object",
+              "properties": {
+                "fonts": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    },
+                    "body": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    },
+                    "number": {
+                      "type": "string",
+                      "enum": [
+                        "sans",
+                        "serif",
+                        "mono"
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "boldWeight": {
+                  "type": "number",
+                  "minimum": 100,
+                  "maximum": 900
+                },
+                "regularWeight": {
+                  "type": "number",
+                  "minimum": 100,
+                  "maximum": 900
+                }
+              },
+              "additionalProperties": false
+            },
+            "shape": {
+              "type": "object",
+              "properties": {
+                "radiusScale": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "strokeScale": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "shadow": {
+                  "type": "string",
+                  "enum": [
+                    "soft",
+                    "hard",
+                    "none"
+                  ]
+                },
+                "card": {
+                  "type": "string",
+                  "enum": [
+                    "solid",
+                    "outline",
+                    "none"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            "glow": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "emphasis": {
+              "type": "string",
+              "enum": [
+                "highlight",
+                "invert",
+                "underline",
+                "circle"
+              ]
+            },
+            "tone": {
+              "type": "string",
+              "enum": [
+                "dark",
+                "light"
+              ]
+            },
+            "atmosphere": {
+              "type": "object",
+              "properties": {
+                "dust": {
+                  "type": "boolean"
+                },
+                "vignette": {
+                  "type": "boolean"
+                },
+                "grain": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "motion": {
+              "type": "object",
+              "properties": {
+                "feel": {
+                  "type": "string",
+                  "enum": [
+                    "smooth",
+                    "stepped12"
+                  ]
+                },
+                "bounce": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "curve": {
+                  "type": "string",
+                  "enum": [
+                    "eased",
+                    "linear"
+                  ]
+                },
+                "blur": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "rhythm": {
+          "type": "object",
+          "properties": {
+            "openingLead": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3,
+              "default": 0.35
+            },
+            "shotLead": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.18
+            },
+            "sentenceGap": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.16
+            },
+            "shotTail": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.22
+            },
+            "outroTail": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5,
+              "default": 0.6
+            },
+            "secondsPerCharZh": {
+              "type": "number",
+              "exclusiveMinimum": 0.05,
+              "maximum": 1,
+              "default": 0.22
+            },
+            "secondsPerWordEn": {
+              "type": "number",
+              "exclusiveMinimum": 0.1,
+              "maximum": 2,
+              "default": 0.38
+            }
+          },
+          "additionalProperties": false
+        },
+        "bgm": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "volumeDb": {
+              "type": "number",
+              "minimum": -40,
+              "maximum": 6
+            },
+            "duckDb": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "pauseRecoveryDb": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 18
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "additionalProperties": false
+        },
+        "aigcMetadata": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "default": true
+            },
+            "language": {
+              "type": "string",
+              "enum": [
+                "en",
+                "zh"
+              ]
+            },
+            "comment": {
+              "type": "string",
+              "maxLength": 200
+            }
+          },
+          "additionalProperties": false
+        },
+        "ttsProvider": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "silent"
+                },
+                "wordsPerSecondEn": {
+                  "type": "number",
+                  "exclusiveMinimum": 0.5,
+                  "maximum": 8
+                },
+                "charsPerSecondZh": {
+                  "type": "number",
+                  "exclusiveMinimum": 1,
+                  "maximum": 12
+                }
+              },
+              "required": [
+                "provider"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "byo"
+                },
+                "audioDir": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "files": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "provider"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "openai"
+                },
+                "model": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "gpt-4o-mini-tts"
+                },
+                "voice": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "alloy"
+                },
+                "baseUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "apiKeyEnv": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "OPENAI_API_KEY"
+                },
+                "speed": {
+                  "type": "number",
+                  "minimum": 0.25,
+                  "maximum": 4
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "wav",
+                    "mp3",
+                    "pcm"
+                  ]
+                }
+              },
+              "required": [
+                "provider"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "bailian"
+                },
+                "model": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "cosyvoice-v2"
+                },
+                "voice": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "longxiaochun_v2"
+                },
+                "baseUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "apiKeyEnv": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "DASHSCOPE_API_KEY"
+                }
+              },
+              "required": [
+                "provider"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "fish"
+                },
+                "referenceId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "baseUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "apiKeyEnv": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "FISH_AUDIO_API_KEY"
+                }
+              },
+              "required": [
+                "provider",
+                "referenceId"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "local-http"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "POST",
+                    "GET"
+                  ],
+                  "default": "POST"
+                },
+                "headers": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "bodyTemplate": {},
+                "queryTemplate": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "responseType": {
+                  "type": "string",
+                  "enum": [
+                    "audio",
+                    "json-base64",
+                    "json-url"
+                  ],
+                  "default": "audio"
+                },
+                "audioField": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "timeoutMs": {
+                  "type": "integer",
+                  "minimum": 1000,
+                  "maximum": 300000,
+                  "default": 60000
+                }
+              },
+              "required": [
+                "provider",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "imageProvider": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "import"
+                },
+                "assetsDir": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "assets"
+                }
+              },
+              "required": [
+                "provider"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "const": "openai-compatible"
+                },
+                "baseUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "model": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "apiKeyEnv": {
+                  "type": "string",
+                  "minLength": 1,
+                  "default": "OPENAI_API_KEY"
+                },
+                "size": {
+                  "type": "string",
+                  "minLength": 3
+                },
+                "allowedHosts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "required": [
+                "provider",
+                "baseUrl",
+                "model"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]{1,48}$"
+              },
+              "seconds": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 120,
+                "description": "Shot duration in seconds"
+              },
+              "fps": {
+                "type": "integer",
+                "minimum": 24,
+                "maximum": 60,
+                "default": 30
+              },
+              "durationFrames": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Exact integer frame count; defaults to Math.round(seconds * fps)"
+              },
+              "aspect": {
+                "type": "string",
+                "enum": [
+                  "16:9",
+                  "9:16"
+                ]
+              },
+              "language": {
+                "type": "string",
+                "enum": [
+                  "en",
+                  "zh"
+                ],
+                "default": "en"
+              },
+              "styleId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$",
+                "description": "Visual style id from catalog"
+              },
+              "palette": {
+                "type": "object",
+                "properties": {
+                  "bg": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Canvas background color"
+                  },
+                  "surface": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Card or elevated surface color"
+                  },
+                  "ink": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Primary foreground text and ink color"
+                  },
+                  "muted": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Secondary or muted label color"
+                  },
+                  "accent": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Primary accent color"
+                  },
+                  "accent2": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Secondary accent color"
+                  },
+                  "accent3": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$",
+                    "description": "Warning or tertiary accent color"
+                  },
+                  "font": {
+                    "type": "string",
+                    "enum": [
+                      "sans",
+                      "serif",
+                      "mono"
+                    ],
+                    "description": "Default font family role"
+                  }
+                },
+                "required": [
+                  "bg",
+                  "surface",
+                  "ink",
+                  "muted",
+                  "accent",
+                  "accent2",
+                  "accent3",
+                  "font"
+                ],
+                "additionalProperties": false
+              },
+              "contract": {
+                "type": "object",
+                "properties": {
+                  "typography": {
+                    "type": "object",
+                    "properties": {
+                      "fonts": {
+                        "type": "object",
+                        "properties": {
+                          "title": {
+                            "type": "string",
+                            "enum": [
+                              "sans",
+                              "serif",
+                              "mono"
+                            ]
+                          },
+                          "body": {
+                            "type": "string",
+                            "enum": [
+                              "sans",
+                              "serif",
+                              "mono"
+                            ]
+                          },
+                          "number": {
+                            "type": "string",
+                            "enum": [
+                              "sans",
+                              "serif",
+                              "mono"
+                            ]
+                          }
+                        },
+                        "additionalProperties": false
+                      },
+                      "boldWeight": {
+                        "type": "number",
+                        "minimum": 100,
+                        "maximum": 900
+                      },
+                      "regularWeight": {
+                        "type": "number",
+                        "minimum": 100,
+                        "maximum": 900
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "shape": {
+                    "type": "object",
+                    "properties": {
+                      "radiusScale": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 3
+                      },
+                      "strokeScale": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 3
+                      },
+                      "shadow": {
+                        "type": "string",
+                        "enum": [
+                          "soft",
+                          "hard",
+                          "none"
+                        ]
+                      },
+                      "card": {
+                        "type": "string",
+                        "enum": [
+                          "solid",
+                          "outline",
+                          "none"
+                        ]
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "glow": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "emphasis": {
+                    "type": "string",
+                    "enum": [
+                      "highlight",
+                      "invert",
+                      "underline",
+                      "circle"
+                    ]
+                  },
+                  "tone": {
+                    "type": "string",
+                    "enum": [
+                      "dark",
+                      "light"
+                    ]
+                  },
+                  "atmosphere": {
+                    "type": "object",
+                    "properties": {
+                      "dust": {
+                        "type": "boolean"
+                      },
+                      "vignette": {
+                        "type": "boolean"
+                      },
+                      "grain": {
+                        "type": "boolean"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "motion": {
+                    "type": "object",
+                    "properties": {
+                      "feel": {
+                        "type": "string",
+                        "enum": [
+                          "smooth",
+                          "stepped12"
+                        ]
+                      },
+                      "bounce": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "curve": {
+                        "type": "string",
+                        "enum": [
+                          "eased",
+                          "linear"
+                        ]
+                      },
+                      "blur": {
+                        "type": "boolean"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "additionalProperties": false
+              },
+              "source": {
+                "type": "string",
+                "enum": [
+                  "motion",
+                  "code"
+                ]
+              },
+              "motionId": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Template motion id when source is 'motion'"
+              },
+              "data": {
+                "type": "object",
+                "additionalProperties": {},
+                "description": "Motion template data payload"
+              },
+              "code": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60000,
+                "description": "Inline custom TSX shot code"
+              },
+              "codeFile": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 260,
+                "description": "Relative path to custom TSX shot file on disk"
+              },
+              "sentences": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "start": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "highlight": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60
+                      },
+                      "maxItems": 6
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "start",
+                    "end"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 30
+              },
+              "subtitles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "start": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "highlight": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60
+                      },
+                      "maxItems": 6
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "start",
+                    "end"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 30
+              },
+              "atmosphere": {
+                "type": "boolean"
+              },
+              "camera": {
+                "type": "object",
+                "properties": {
+                  "preset": {
+                    "type": "string",
+                    "enum": [
+                      "static",
+                      "push-in",
+                      "pull-out",
+                      "pan-left",
+                      "pan-right",
+                      "drift"
+                    ]
+                  },
+                  "intensity": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  }
+                },
+                "additionalProperties": false
+              },
+              "postFx": {
+                "type": "string",
+                "enum": [
+                  "glow-scanlines",
+                  "paper-grain",
+                  "retro-crt",
+                  "misprint"
+                ]
+              },
+              "transition": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "fade",
+                      "fadeblack",
+                      "fadewhite",
+                      "dissolve",
+                      "wipeleft",
+                      "wiperight",
+                      "wipeup",
+                      "wipedown",
+                      "slideleft",
+                      "slideright",
+                      "slideup",
+                      "slidedown",
+                      "smoothleft",
+                      "smoothup",
+                      "circleopen",
+                      "circleclose",
+                      "rectcrop",
+                      "radial",
+                      "pixelize",
+                      "hblur",
+                      "zoomin",
+                      "squeezeh",
+                      "hlslice",
+                      "vuslice",
+                      "diagtl",
+                      "vertopen",
+                      "horzopen"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                  }
+                ]
+              },
+              "useTransition": {
+                "type": "boolean",
+                "description": "Suppress internal fade in/out when joined with ffmpeg xfade"
+              },
+              "useStage": {
+                "type": "boolean",
+                "description": "Set false to disable style physical stage wrapper"
+              },
+              "sfx": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*$"
+                    },
+                    "at": {
+                      "type": "number",
+                      "minimum": 0,
+                      "description": "Offset in seconds from shot start"
+                    },
+                    "volume": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 2
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "at"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 16
+              },
+              "assets": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 600000
+                },
+                "propertyNames": {
+                  "pattern": "^[A-Za-z0-9_-]{1,48}$"
+                }
+              },
+              "assetsMeta": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "w": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 8192
+                    },
+                    "h": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 8192
+                    },
+                    "box": {
+                      "type": "array",
+                      "minItems": 4,
+                      "maxItems": 4,
+                      "items": [
+                        {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        }
+                      ]
+                    },
+                    "z": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 99
+                    },
+                    "label": {
+                      "type": "string",
+                      "maxLength": 64
+                    }
+                  },
+                  "required": [
+                    "w",
+                    "h"
+                  ],
+                  "additionalProperties": false
+                },
+                "propertyNames": {
+                  "pattern": "^[A-Za-z0-9_-]{1,48}$"
+                }
+              },
+              "measureMode": {
+                "type": "string",
+                "enum": [
+                  "fine",
+                  "coarse"
+                ],
+                "description": "Internal telemetry mode enabled during gate checks"
+              }
+            },
+            "required": [
+              "seconds",
+              "aspect",
+              "palette",
+              "source",
+              "sentences"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "title",
+        "shots"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

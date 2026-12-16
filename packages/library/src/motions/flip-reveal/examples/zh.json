@@ -1,0 +1,30 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "flip-reveal",
+  "data": {
+    "title": "锂电池能用几年？",
+    "cards": [
+      { "front": "手机", "frontNote": "每天一充", "back": "2 年", "backNote": "剩八成容量" },
+      { "front": "笔记本", "frontNote": "日常办公", "back": "4 年", "backNote": "约千次循环" },
+      { "front": "电动车", "frontNote": "液冷控温", "back": "12 年", "backNote": "跑五十万公里" }
+    ]
+  },
+  "sentences": [
+    { "text": "同样是锂电池，到底能用多少年？", "start": 0.3, "end": 1.6 },
+    { "text": "手机两年，笔记本四年，电动车能用十二年以上。", "start": 1.9, "end": 4.8 }
+  ]
+}

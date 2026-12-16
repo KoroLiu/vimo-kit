@@ -1,0 +1,136 @@
+{
+  "id": "keynote-stage",
+  "title": "Keynote Stage",
+  "summary": "Diagonal narrow spotlight sweeps across dark graphite exhibits with continuous surface reveal and subtle deck reflection.",
+  "description": "A dark product-launch physical stage where an angled narrow beam sweeps across matte industrial hardware, revealing crisp satin contours and casting a softly decaying floor reflection over a subtle dual-scale engineering grid.",
+  "source": "Adapted from Lemo-Opuscar / Lemomo (LemoLab), styles/dark-keynote (MIT)",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#080B11",
+    "surface": "#202734",
+    "ink": "#F0F2F4",
+    "muted": "#8996A6",
+    "accent": "#C1EF64",
+    "accent2": "#809CC6",
+    "accent3": "#AAB2C6",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Place transparent product exhibits inside SpotlightDeck with a single primary accent color. Keep lighting confined to the exhibit silhouette and place all typography outside the exhibit frame.",
+  "pacing": "Outline appears first, then the diagonal beam illuminates the surface and settles within 3.5 seconds.",
+  "doList": [
+    "Place transparent hardware exhibits inside SpotlightDeck for alpha-masked beam sweeps",
+    "Use tight-tracked bold sans headlines paired with a single crisp accent underline",
+    "Keep typography and metric callouts cleanly outside the exhibit silhouette"
+  ],
+  "dontList": [
+    "Do not bake studio backgrounds, floors, or sticker outlines into exhibit assets",
+    "Do not stack multiple competing neon light sources on the dark deck",
+    "Do not embed lettering inside the exhibit artwork"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.25,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Front elevation of a precision industrial exhibit, solid graphite plates, restrained satin bevels with a thin cool rim and sharply cut apertures, on transparent ground",
+    "enforcePalette": true,
+    "forbidden": [
+      "baked background or floor",
+      "white sticker outline",
+      "multiple neon light sources",
+      "lettering inside the exhibit"
+    ],
+    "container": "Place transparent subject inside SpotlightDeck with normal blend mode and outline disabled; keep all text outside the frame.",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "SpotlightDeck",
+      "layer": "subject",
+      "usage": "Projects a transparent exhibit onto an angled keynote deck where progress drives the illuminated region and specular beam front.",
+      "props": [
+        { "name": "width", "type": "number" },
+        { "name": "height", "type": "number" },
+        { "name": "progress", "type": "number", "range": [0, 1] },
+        { "name": "tilt", "type": "number" },
+        { "name": "children", "type": "node" }
+      ],
+      "locked": [
+        "0.62 rad beam normal with exhibit-proportional soft edge",
+        "Alpha-masked subject illumination with decaying bottom reflection"
+      ]
+    },
+    {
+      "name": "KeynoteEmphasis",
+      "layer": "emphasis",
+      "usage": "Draws a glowing accent cursor bar beneath key readings outside the exhibit.",
+      "props": [
+        { "name": "width", "type": "number" },
+        { "name": "height", "type": "number" },
+        { "name": "color", "type": "string" },
+        { "name": "progress", "type": "number", "range": [0, 1] }
+      ],
+      "locked": [
+        "Flush bottom-edge alignment under the highlighted reading"
+      ]
+    }
+  ],
+  "tags": [
+    "dark",
+    "keynote",
+    "launch",
+    "spotlight",
+    "product",
+    "stage",
+    "v2"
+  ]
+}

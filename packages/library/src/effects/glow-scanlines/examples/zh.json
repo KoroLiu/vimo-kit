@@ -1,0 +1,12 @@
+{
+  "effectId": "glow-scanlines",
+  "language": "zh",
+  "label": "终端关键镜头光晕扫描线",
+  "props": {
+    "glowRadius": 14,
+    "glowIntensity": 0.7,
+    "chromaticAmount": 2,
+    "scanlineAmount": 0.18,
+    "scanlineSpacing": 4
+  }
+}

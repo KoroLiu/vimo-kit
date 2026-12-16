@@ -1,0 +1,28 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "pivot",
+  "data": {
+    "before": "两千年来 地球 是宇宙的中心",
+    "after": "直到 哥白尼",
+    "mark": "哥白尼",
+    "beforeNote": "托勒密的地心说"
+  },
+  "sentences": [
+    { "text": "两千年来，人们都相信地球是宇宙的中心。", "start": 0.3, "end": 2.4 },
+    { "text": "直到哥白尼站了出来。", "start": 2.9, "end": 4.3 }
+  ]
+}

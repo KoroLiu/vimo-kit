@@ -1,0 +1,32 @@
+{
+  "id": "noir-manga-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "noir-manga",
+  "palette": {
+    "bg": "#F8F8F8",
+    "surface": "#E0E0E0",
+    "ink": "#101010",
+    "muted": "#606060",
+    "accent": "#101010",
+    "accent2": "#777777",
+    "accent3": "#B0B0B0",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "黑白漫画冲击",
+    "subtitle": "黑墨分格、网点与放射速度线"
+  },
+  "sentences": [
+    {
+      "text": "纯黑墨线、细密网点与放射冲击线，一格一拍拉满张力。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["放射冲击线"]
+    }
+  ]
+}

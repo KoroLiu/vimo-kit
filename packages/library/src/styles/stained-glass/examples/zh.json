@@ -1,0 +1,32 @@
+{
+  "id": "stained-glass-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "stained-glass",
+  "palette": {
+    "bg": "#111924",
+    "surface": "#273647",
+    "ink": "#F4EAD1",
+    "muted": "#ABC1C1",
+    "accent": "#E4AD51",
+    "accent2": "#397EA7",
+    "accent3": "#F4DFB9",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "透光镶嵌彩玻",
+    "subtitle": "深色铅缝与背光漫射色片"
+  },
+  "sentences": [
+    {
+      "text": "背光穿过逐片染色的彩玻，在深色铅缝间绽放通透光晕。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["通透光晕"]
+    }
+  ]
+}

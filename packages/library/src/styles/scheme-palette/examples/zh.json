@@ -1,0 +1,33 @@
+{
+  "id": "scheme-palette-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "scheme-palette",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "默认色板",
+    "title": "方案色板模式",
+    "subtitle": "不叠加画风纹理，完全由策划方案的色板驱动画面。"
+  },
+  "sentences": [
+    {
+      "text": "当内容本身足够有力时，干净的方案色板能保持最高可读性。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["方案色板"]
+    }
+  ]
+}

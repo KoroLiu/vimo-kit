@@ -1,0 +1,220 @@
+{
+  "$ref": "#/definitions/MotionManifest",
+  "definitions": {
+    "MotionManifest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "title-hook",
+            "metric",
+            "chart",
+            "compare-turn",
+            "structure-flow",
+            "evidence-outro",
+            "other"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "suitableFor": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unsuitableFor": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "knobs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "description"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "coverage": {
+          "type": "string",
+          "enum": [
+            "subject",
+            "fullscreen"
+          ],
+          "default": "subject"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "backlog"
+          ],
+          "default": "verified"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aspects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "16:9",
+              "9:16"
+            ]
+          },
+          "minItems": 1
+        },
+        "minSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "maxSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "dataSchema": {
+          "type": "object",
+          "additionalProperties": {}
+        },
+        "textLimits": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "maxCharsEn": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "maxCharsZh": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "maxWordsEn": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "example": {
+          "type": "object",
+          "properties": {
+            "seconds": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 60
+            },
+            "data": {
+              "type": "object",
+              "additionalProperties": {}
+            },
+            "sentences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 240
+                  },
+                  "start": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "end": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "highlight": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 60
+                    },
+                    "maxItems": 6
+                  }
+                },
+                "required": [
+                  "text",
+                  "start",
+                  "end"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "seconds",
+            "data",
+            "sentences"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "category",
+        "summary",
+        "description",
+        "suitableFor",
+        "unsuitableFor",
+        "tags",
+        "source",
+        "license",
+        "aspects",
+        "minSeconds",
+        "maxSeconds",
+        "dataSchema"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

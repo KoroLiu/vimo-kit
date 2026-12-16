@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "briefing-board",
+  "palette": {
+    "bg": "#F2EFE8",
+    "surface": "#FAF8F2",
+    "ink": "#23272E",
+    "muted": "#5E6570",
+    "accent": "#D33A21",
+    "accent2": "#1F4FC8",
+    "accent3": "#8F8B83",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "ENGINEERING BRIEF",
+    "headline": "Structural Load Analysis",
+    "sub": "Enamel whiteboard stage with magnetic callouts and steel scale"
+  },
+  "sentences": [
+    {
+      "text": "Every load path is pinned and verified on the engineering briefing board.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["briefing board"]
+    }
+  ]
+}

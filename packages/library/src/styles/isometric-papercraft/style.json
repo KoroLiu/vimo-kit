@@ -1,0 +1,203 @@
+{
+  "id": "isometric-papercraft",
+  "title": "Isometric Papercraft",
+  "summary": "Warm fibrous paper folds along 30-degree isometric axes into miniature architectural dioramas with hinged cutaway shells and paper figures.",
+  "description": "Physical 30-degree isometric folded-paper architectural stage with warm fibrous stock, normal-based three-value plane shading, depth-sorted diorama canvas, hinged cutaway shells, and articulated walking paper silhouettes.",
+  "source": "Lemomo (LemoLab), styles/isometric-picture-book/demo/engine.js, kit.js, and plane.js @ f9e204293930952b61ba921cd8944d05f121beee; isometric projection, depth queue, paper face shading, folding shells, and jointed paper figures ported to CPU Canvas2D.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#E7DDC9",
+    "surface": "#FBF4E4",
+    "ink": "#292C27",
+    "muted": "#655E52",
+    "accent": "#A44832",
+    "accent2": "#38695B",
+    "accent3": "#C2984E",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Warm fibrous paper and soft overhead light are built into the stage. Lay down the ground slab, structural shell, and walking figures in order, hinge open cutaway layers to reveal interior structure, and place short explanatory titles outside the diorama frame.",
+  "pacing": "Paper model is visible from frame 0; unfold the cutaway space in the first half, advance along the passage in the second half, and hold steady for reading.",
+  "doList": [
+    "Build scenes on the 30-degree isometric grid with three flat paper values per folded plane",
+    "Use hinged folding shells to reveal interior cross-sections cleanly",
+    "Place titles and explanatory notes outside the diorama frame"
+  ],
+  "dontList": [
+    "Avoid photographic textures, chrome reflections, or glossy plastic rendering",
+    "Do not bake lettering into generated papercraft artwork",
+    "Avoid overlapping typography on top of folded architectural subjects"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "circle",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.25,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Matte cut-paper architectural illustration in a 30-degree isometric view, fine printed hairlines, fibrous light stock and three flat values per folded plane.",
+    "enforcePalette": true,
+    "forbidden": [
+      "photographic textures",
+      "chrome reflections",
+      "glossy plastic rendering",
+      "lettering baked into artwork"
+    ],
+    "container": "Mount transparent illustrations inside PaperPlate aligned to front, ground, or wall plane; place titles and explanations outside the frame via draw slots.",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "PaperDiorama",
+      "layer": "subject",
+      "usage": "Provide an isometric 30-degree Canvas2D stage with layered depth sorting and paper-face shading.",
+      "props": [
+        {
+          "name": "camera",
+          "type": "object"
+        },
+        {
+          "name": "draw",
+          "type": "node"
+        }
+      ],
+      "locked": [
+        "30-degree dual-axis angle and vertical scale ratio",
+        "Normal-based three-value paper shading",
+        "Stable depth sorting within identical depth planes"
+      ]
+    },
+    {
+      "name": "foldPoint",
+      "layer": "shape",
+      "usage": "Rotate a 3D world vertex around a horizontal hinge axis to animate unfolding cutaway shells.",
+      "props": [
+        {
+          "name": "hingeX",
+          "type": "number"
+        },
+        {
+          "name": "hingeZ",
+          "type": "number"
+        },
+        {
+          "name": "angle",
+          "type": "number"
+        }
+      ],
+      "locked": [
+        "Rigid-body rotation about the far-side crease",
+        "Shared coordinate space between face geometry and surface decals"
+      ]
+    },
+    {
+      "name": "PageCaption",
+      "layer": "typography",
+      "usage": "Place a scene headline and kicker caption in a safe margin outside the paper diorama.",
+      "props": [
+        {
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "name": "subtitle",
+          "type": "string"
+        },
+        {
+          "name": "x",
+          "type": "number"
+        },
+        {
+          "name": "y",
+          "type": "number"
+        }
+      ],
+      "locked": [
+        "Typographic hierarchy between kicker and title",
+        "Font family inherited from active palette"
+      ]
+    },
+    {
+      "name": "PaperPlate",
+      "layer": "shape",
+      "usage": "Mount a transparent illustration or child node onto a front, ground, or wall isometric plane.",
+      "props": [
+        {
+          "name": "assetKey",
+          "type": "string"
+        },
+        {
+          "name": "children",
+          "type": "node"
+        },
+        {
+          "name": "plane",
+          "type": "enum",
+          "options": [
+            "front",
+            "ground",
+            "wall"
+          ]
+        }
+      ],
+      "locked": [
+        "Multiply compositing onto paper surface",
+        "Transparent pixels preserve background diorama"
+      ]
+    }
+  ],
+  "tags": [
+    "isometric",
+    "papercraft",
+    "diorama",
+    "architectural",
+    "physical-stage",
+    "light"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "chart-grow",
+  "data": {
+    "title": "Monthly New GitHub Stars",
+    "value": 11700,
+    "unit": "Stars",
+    "chart": "bar",
+    "items": [
+      { "name": "Jan", "value": 1200 },
+      { "name": "Feb", "value": 2100 },
+      { "name": "Mar", "value": 4800 },
+      { "name": "Apr", "value": 3600 }
+    ],
+    "highlight": "Mar",
+    "note": "Doubled after launch"
+  },
+  "sentences": [
+    {
+      "text": "Over four months, the project gained more than eleven thousand stars.",
+      "start": 0.2,
+      "end": 2.1
+    },
+    {
+      "text": "March saw the biggest surge right after the v1 release.",
+      "start": 2.3,
+      "end": 4.5
+    }
+  ]
+}

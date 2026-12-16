@@ -1,0 +1,118 @@
+{
+  "id": "spotlight-reveal",
+  "title": "Spotlight Reveal",
+  "category": "title-hook",
+  "summary": "Sweep a theatrical spotlight back and forth across a dark stage until it locks center and illuminates a hero term.",
+  "description": "A silhouetted hero word sits on a curtained stage while a pendulum spotlight flickers on, sweeps across the letters, damps to center on the second narration cue, and opens its iris to reveal the full word with an optional kicker and subline.",
+  "suitableFor": [
+    "Naming a concept after building suspense",
+    "Dramatic term or keyword reveals",
+    "Theatrical chapter openers"
+  ],
+  "unsuitableFor": [
+    "Full sentences that cannot fit as a single hero term",
+    "Numeric reveals (use big-number)",
+    "Shots shorter than 6 seconds where the pendulum sweep lacks room to settle"
+  ],
+  "tags": [
+    "title",
+    "reveal",
+    "spotlight",
+    "concept",
+    "dramatic"
+  ],
+  "knobs": [
+    {
+      "name": "PERIOD",
+      "description": "Frames at 30fps for one full back-and-forth pendulum cycle"
+    },
+    {
+      "name": "SWINGS",
+      "description": "Number of pendulum cycles before damping smoothly to center"
+    },
+    {
+      "name": "IRIS_FRAMES",
+      "description": "Duration in frames for the spotlight iris to expand to full illumination"
+    },
+    {
+      "name": "SHADOW",
+      "description": "Base opacity of the unlit hero word silhouette"
+    },
+    {
+      "name": "R0",
+      "description": "Initial spotlight radius during the sweep phase"
+    }
+  ],
+  "coverage": "fullscreen",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 6,
+  "maxSeconds": 10,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "word"
+    ],
+    "properties": {
+      "word": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20,
+        "description": "Hero word or short term to unveil"
+      },
+      "kicker": {
+        "type": "string",
+        "maxLength": 42,
+        "description": "Optional kicker line appearing above the word after reveal"
+      },
+      "sub": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Optional explanatory line appearing below the word after reveal"
+      }
+    }
+  },
+  "textLimits": {
+    "word": {
+      "maxCharsEn": 16,
+      "maxWordsEn": 2,
+      "maxCharsZh": 6
+    },
+    "kicker": {
+      "maxCharsEn": 36,
+      "maxWordsEn": 6,
+      "maxCharsZh": 12
+    },
+    "sub": {
+      "maxCharsEn": 72,
+      "maxWordsEn": 14,
+      "maxCharsZh": 24
+    }
+  },
+  "example": {
+    "seconds": 6.5,
+    "data": {
+      "word": "EXPONENTIAL",
+      "kicker": "THIS PATTERN HAS A NAME",
+      "sub": "Deceptively slow at first, then suddenly unstoppable."
+    },
+    "sentences": [
+      {
+        "text": "Deceptively slow at first, then suddenly unstoppable.",
+        "start": 0.4,
+        "end": 3.4
+      },
+      {
+        "text": "That is exponential growth.",
+        "start": 4.0,
+        "end": 5.8
+      }
+    ]
+  }
+}

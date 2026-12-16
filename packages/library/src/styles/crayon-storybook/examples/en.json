@@ -1,0 +1,32 @@
+{
+  "id": "crayon-storybook-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "crayon-storybook",
+  "palette": {
+    "bg": "#F7F1E3",
+    "surface": "#FFFDF7",
+    "ink": "#3B2F2A",
+    "muted": "#7D6D62",
+    "accent": "#E07A5F",
+    "accent2": "#6A9FB5",
+    "accent3": "#81B29A",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "A Warm Sketchbook",
+    "subtitle": "Wax crayon boil and watercolor wash"
+  },
+  "sentences": [
+    {
+      "text": "Hand-drawn crayon strokes and loose watercolor washes bring stories to life.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["watercolor washes"]
+    }
+  ]
+}

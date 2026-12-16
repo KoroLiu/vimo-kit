@@ -1,0 +1,32 @@
+{
+  "id": "stained-glass-en",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "stained-glass",
+  "palette": {
+    "bg": "#111924",
+    "surface": "#273647",
+    "ink": "#F4EAD1",
+    "muted": "#ABC1C1",
+    "accent": "#E4AD51",
+    "accent2": "#397EA7",
+    "accent3": "#F4DFB9",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "LIGHT THROUGH GLASS",
+    "subtitle": "Leaded mosaic panes and backlit luminescence"
+  },
+  "sentences": [
+    {
+      "text": "Backlight turns dyed glass facets and dark lead cames into radiant geometry.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["radiant geometry"]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "colored-pencil-atlas",
+  "title": "Colored Pencil Atlas",
+  "summary": "Naturalist field-guide colored pencil hatching, warm textured paper tooth, and botanical specimen plates.",
+  "description": "Scientific field-guide illustration style featuring warm toothy drawing paper, crisp graphite outlines with faint double-stroke shadows, directional colored-pencil hatching fills, and multi-pass sketched underlines.",
+  "source": "Adapted from Lemo-Opuscar styles/colored-pencil (MIT) into palette-driven SVG draw slots.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F3ECD9",
+    "surface": "#E5D9BC",
+    "ink": "#383A31",
+    "muted": "#716956",
+    "accent": "#A44937",
+    "accent2": "#587957",
+    "accent3": "#567580",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Warm textured field-guide paper supporting specimen illustrations with clear graphite contours and directional colored-pencil hatching inside shapes. Use gentle triple-pass pencil underlines for emphasis and leave quiet paper margins for marginalia annotations.",
+  "pacing": "Sketch outlines cleanly first, then layer directional hatching and specimen notes with narration while keeping the completed form intact.",
+  "doList": [
+    "Use directional colored-pencil hatching patterns inside filled regions",
+    "Keep graphite outlines delicate with subtle offset pencil echo strokes",
+    "Leave generous warm paper margins for botanical labels and captions"
+  ],
+  "dontList": [
+    "Avoid glossy airbrush gradients, metallic highlights, or 3D renders",
+    "Avoid harsh neon fills or heavy opaque drop shadows"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 710,
+      "regularWeight": 460
+    },
+    "shape": {
+      "radiusScale": 0.3,
+      "strokeScale": 1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "natural history scientific field-guide colored pencil illustration with gentle graphite outlines, directional colored-pencil cross-hatching shading, and subtle dry paper tooth texture",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "smooth airbrush gradients",
+      "metallic gloss",
+      "hard digital vector fills",
+      "cast drop shadows",
+      "paper background"
+    ],
+    "container": "Warm toothy field-guide paper plate with multiply blend mode and specimen labels",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft"
+    ],
+    "transitionSeconds": 0.3,
+    "postFx": [],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "graphic"
+  ],
+  "tags": [
+    "colored-pencil",
+    "atlas",
+    "botanical",
+    "hatching",
+    "light"
+  ]
+}

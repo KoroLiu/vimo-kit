@@ -1,0 +1,28 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "big-number",
+  "data": {
+    "value": 5.5,
+    "unit": "倍",
+    "label": "蓝光比红光散射得多",
+    "note": "所以满天都是蓝"
+  },
+  "sentences": [
+    { "text": "蓝光被撞散的次数", "start": 0.35, "end": 1.9 },
+    { "text": "是红光的五倍多", "start": 2.06, "end": 3.4 }
+  ]
+}

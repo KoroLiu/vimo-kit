@@ -1,0 +1,107 @@
+{
+  "id": "noir-manga",
+  "title": "Noir Manga",
+  "summary": "High-contrast monochrome manga panels, halftone screentone dots, radial speed lines, and speech bubbles.",
+  "description": "Crisp black-and-white technical manga aesthetic built with pure black ink outlines, halftone screentone dot fields, cross-hatching, hard-shadow comic panels, speech bubbles, and 12fps radial impact speed lines.",
+  "source": "Original monochrome manga screentone, speed-line, and panel craft implementation.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F8F8F8",
+    "surface": "#E0E0E0",
+    "ink": "#101010",
+    "muted": "#606060",
+    "accent": "#101010",
+    "accent2": "#777777",
+    "accent3": "#B0B0B0",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Render strictly in pure black ink outlines, halftone screentone dot patterns, and fine cross-hatching on crisp white paper with clean panel gutters. Frame captions in white black-bordered speech bubbles and reserve radial impact speed lines for dramatic punchlines.",
+  "pacing": "Enter comic panels cleanly in sequence with narration, burst radial speed lines at 12fps on key beats, and keep screentone patterns locked crisp and steady.",
+  "doList": [
+    "Maintain strictly monochrome black, white, and screentone gray values",
+    "Use hard-shadow ink panel frames with corner screentone shading",
+    "Reserve radial speed lines for high-impact focal emphasis"
+  ],
+  "dontList": [
+    "Never introduce color tints, soft airbrush gradients, or grayscale photo filters",
+    "Avoid rounded pastel UI cards that break the crisp comic gutter structure"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 900,
+      "regularWeight": 600
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.3,
+      "shadow": "hard",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "stepped12",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "crisp black-and-white Japanese manga technical ink illustration rendered strictly in pure black ink outlines, halftone screentone dots, and fine cross-hatching with clean white negative space",
+    "enforcePalette": true,
+    "forbidden": [
+      "any color or colored tint",
+      "3D render",
+      "photorealistic",
+      "grayscale photo filter",
+      "soft digital airbrush gradients",
+      "background panel border"
+    ],
+    "container": "Hard-bordered monochrome manga panel frame with multiply blend mode and bold ink captions",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "diagtl"
+    ],
+    "transitionSeconds": 0.3,
+    "postFx": [
+      "grain"
+    ],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "manga",
+    "monochrome",
+    "screentone",
+    "speedlines",
+    "stepped12",
+    "light"
+  ]
+}

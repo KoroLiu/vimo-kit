@@ -1,0 +1,98 @@
+{
+  "id": "title-card",
+  "title": "Title Card",
+  "category": "title-hook",
+  "summary": "Reveal a bold headline from soft focus with an expanding hairline rule and subtitle.",
+  "description": "A single-line display headline materializes character by character out of blur with subtle glow, followed by a centered hairline expanding outward and an optional subtitle below while the frame pushes gently forward.",
+  "suitableFor": [
+    "Opening title hooks that frame the core question",
+    "Chapter dividers between major sections",
+    "Closing takeaway statements"
+  ],
+  "unsuitableFor": [
+    "Multi-sentence paragraphs that cannot fit cleanly as a headline",
+    "Long middle explanations over 6 seconds without visual change",
+    "Numeric reveals, comparisons, or plot twists that have dedicated motions"
+  ],
+  "tags": [
+    "title",
+    "headline",
+    "opening",
+    "outro",
+    "typography"
+  ],
+  "knobs": [
+    {
+      "name": "PUSH_SCALE",
+      "description": "Target zoom scale across the full shot so the frame stays alive after text settles"
+    },
+    {
+      "name": "MAX_SIZE_TALL",
+      "description": "Maximum headline font size in pixels for 9:16 portrait frames"
+    },
+    {
+      "name": "MAX_SIZE_WIDE",
+      "description": "Maximum headline font size in pixels for 16:9 landscape frames"
+    },
+    {
+      "name": "TIGHT_FROM_UNITS",
+      "description": "Visual character unit threshold above which letter spacing tightens"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 1.5,
+  "maxSeconds": 20,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "title"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 48,
+        "description": "Primary display headline"
+      },
+      "subtitle": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Optional supporting line beneath the hairline rule"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 42,
+      "maxWordsEn": 7,
+      "maxCharsZh": 16
+    },
+    "subtitle": {
+      "maxCharsEn": 72,
+      "maxWordsEn": 14,
+      "maxCharsZh": 30
+    }
+  },
+  "example": {
+    "seconds": 4,
+    "data": {
+      "title": "Why the Sky Is Blue",
+      "subtitle": "What happens when white light hits the atmosphere"
+    },
+    "sentences": [
+      {
+        "text": "The sky is not actually made of blue stuff.",
+        "start": 0.15,
+        "end": 2.4
+      }
+    ]
+  }
+}

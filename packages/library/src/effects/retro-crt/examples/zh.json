@@ -1,0 +1,12 @@
+{
+  "effectId": "retro-crt",
+  "language": "zh",
+  "label": "复古显像管电视",
+  "props": {
+    "scanlineAmount": 0.3,
+    "scanlineSpacing": 3,
+    "chromaticAmount": 4,
+    "noiseAmount": 0.08,
+    "vignetteAmount": 0.5
+  }
+}

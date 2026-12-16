@@ -1,0 +1,32 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "styleId": "keynote-stage",
+  "palette": {
+    "bg": "#080B11",
+    "surface": "#202734",
+    "ink": "#F0F2F4",
+    "muted": "#8996A6",
+    "accent": "#C1EF64",
+    "accent2": "#809CC6",
+    "accent3": "#AAB2C6",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "HARDWARE LAUNCH",
+    "headline": "Precision Engineered for Speed",
+    "sub": "Satin graphite enclosure under diagonal spotlight"
+  },
+  "sentences": [
+    {
+      "text": "Precision engineered for speed under a crisp keynote spotlight.",
+      "start": 0,
+      "end": 4,
+      "highlight": ["Precision"]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "diagram-journal",
+  "title": "Diagram Journal",
+  "summary": "Industrial technical journal cross-section layout with ISO 128 45-degree hatching, numbered callout badges, and specimen title blocks.",
+  "description": "Precision industrial technical publication aesthetic on archival off-white drafting paper. Combines a 40px fine grid with 200px registration crosshairs, double-ruled journal margins, strict 45-degree ISO 128 section hatching revealed by a sweeping cut plane, center-out graduated dimension bars, numbered leader badges, and structured specification title blocks.",
+  "source": "Adapted from Lemo-Opuscar styles/hardcore-info (MIT: demo/main.js) rewritten as pure TypeScript/SVG with vimo-kit palettes and DrawSlots",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F6F5F0",
+    "surface": "#E5E3DB",
+    "ink": "#14181D",
+    "muted": "#5A5955",
+    "accent": "#E84718",
+    "accent2": "#69828D",
+    "accent3": "#2A323B",
+    "font": "sans"
+  },
+  "aspects": ["16:9", "9:16"],
+  "dependencies": ["remotion"],
+  "promptGuide": "Archival off-white technical journal sheet with a 40px grid, 200px registration crosshairs, and double-ruled editorial frame. Reserve strict 45-degree ISO 128 hatching strictly for cut material cross-sections, using three distinct line weights (heavy outer contour, medium occlusion, fine internal crease). Pair with center-out graduated dimension bars, numbered callout badges, and a single restrained industrial orange-red accent.",
+  "pacing": "Sweep open the cross-section along a dashed cutting plane first, then pop numbered callout badges and bent leaders in sequence, finishing with center-out dimension bars and specification title blocks. Zero glow and minimal bounce.",
+  "doList": [
+    "Use strict 45-degree engineering hatching exclusively for cut cross-section surfaces",
+    "Maintain three clear line weights: heavy outer contour, medium occlusion, fine internal line",
+    "Reserve industrial orange-red accent for one focal path, cut plane, or highlighted callout"
+  ],
+  "dontList": [
+    "Do not add neon glows, soft drop shadows, or heavy photographic gradients",
+    "Do not apply 3D isometric perspective or metallic specular shading",
+    "Do not overuse the orange-red accent across unrelated elements"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.2,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 0,
+    "emphasis": "underline",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.15,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "precision industrial technical journal 2D orthographic cutaway illustration with crisp dark ink tiered lineweights (thick outer contour, medium occlusion, fine internal line), strict 45-degree engineering section hatching on cut surfaces, and one restrained industrial orange-red accent",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "metallic specular gloss",
+      "heavy gradients",
+      "dramatic lighting",
+      "cast drop shadows",
+      "isometric 3D perspective",
+      "background grid or frame"
+    ],
+    "container": "Technical journal double-ruled viewport or SpecTitleBlock frame (light backdrop with blendMode='multiply' and no extra border, paired with SectionCallout)",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": ["wipeleft", "circleopen"],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "JournalBackdrop",
+      "layer": "stage",
+      "usage": "Archival technical journal grid paper with 200px registration crosshairs, double-ruled frame, header strip, and bottom ruler ticks."
+    },
+    {
+      "name": "JournalHeadline",
+      "layer": "typography",
+      "usage": "Crisp left-to-right wipe-revealed engineering headline with tabular numerals and zero glow."
+    },
+    {
+      "name": "JournalGraphic",
+      "layer": "shape",
+      "usage": "Render vector shapes with tiered line weights, ISO 128 45-degree section hatching, and a sweeping dashed cutting plane."
+    },
+    {
+      "name": "JournalEmphasis",
+      "layer": "emphasis",
+      "usage": "Center-out double-ended engineering dimension bar with fine ruler ticks, solid arrowheads, and SEC-A index badge."
+    },
+    {
+      "name": "SectionCallout",
+      "layer": "foreground",
+      "usage": "SVG bent leader callout with anchor ring, numbered circular badge, part label, and monospace specification."
+    },
+    {
+      "name": "SpecTitleBlock",
+      "layer": "foreground",
+      "usage": "SVG engineering specification title block with heavy outer border, fine internal grid, and staggered key-value rows."
+    }
+  ],
+  "tags": ["journal", "cutaway", "cross-section", "hatching", "iso-128", "technical", "editorial", "industrial"]
+}

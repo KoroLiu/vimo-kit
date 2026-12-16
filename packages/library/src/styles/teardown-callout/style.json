@@ -1,0 +1,139 @@
+{
+  "id": "teardown-callout",
+  "title": "Teardown Callout",
+  "summary": "Extruded assemblies separate along guide pins while projected leader lines track numbered component specs.",
+  "description": "A studio hardware-teardown physical stage where orthographic projected solids separate vertically along dashed alignment rods with wave-front staggering and dynamic leader callouts pointing to numbered specifications.",
+  "source": "Adapted from Lemomo (LemoLab), styles/teardown (MIT)",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": true,
+  "palette": {
+    "bg": "#101216",
+    "surface": "#303339",
+    "ink": "#F1EBDF",
+    "muted": "#A3A5A6",
+    "accent": "#F0734E",
+    "accent2": "#487E72",
+    "accent3": "#C99D61",
+    "font": "sans"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "Use the automatic studio teardown stage. Pass stacked ProjectedSolid layers from bottom to top into ExplodedRig, and let projected leader lines call out each numbered layer name and specification outside the assembly.",
+  "pacing": "Top layer lifts first with distance-based wave staggering; inspection gap opens cleanly and settles by 3.6 seconds.",
+  "doList": [
+    "Stack ProjectedSolid components bottom-to-top inside ExplodedRig",
+    "Place transparent component illustrations inside the top face of ProjectedSolid",
+    "Keep all numbered names and technical specifications in the external leader callout column"
+  ],
+  "dontList": [
+    "Do not bake cast shadows or studio backgrounds into component illustrations",
+    "Do not embed lettering or chrome mirror reflections inside parts",
+    "Do not place callout labels overlapping the exploded stack"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0.4,
+      "strokeScale": 1.2,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0,
+    "emphasis": "circle",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.25,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "Orthographic studio product cutaway, matte opaque component with chamfered edges, a soft rectangular key light and thin machinist linework, isolated on transparency.",
+    "enforcePalette": true,
+    "forbidden": [
+      "embedded lettering",
+      "baked cast shadows",
+      "chrome mirror reflections",
+      "background scenery"
+    ],
+    "container": "ProjectedSolid top face hosts transparent artwork containing only the component; all names, specs, and titles sit outside the frame.",
+    "blendMode": "normal"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "wipeleft",
+      "slideleft"
+    ],
+    "transitionSeconds": 0.35,
+    "postFx": []
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "crafts": [
+    {
+      "name": "ExplodedRig",
+      "layer": "subject",
+      "usage": "Renders stacked teardown layers along vertical guide pins with camera-projected anchor pins and anti-overlap numbered callouts.",
+      "props": [
+        { "name": "layers", "type": "node", "description": "Array of layer descriptors with name, spec, baseHeight, liftDistance, anchor, and render callback" },
+        { "name": "guidePins", "type": "node", "description": "Array of 2D alignment pin coordinates" },
+        { "name": "pitch", "type": "number", "range": [0.24, 0.9] },
+        { "name": "planeScale", "type": "number", "range": [0.65, 1.5], "description": "Scales horizontal part footprint while preserving vertical travel" }
+      ],
+      "locked": [
+        "Top-down layer activation sequence and wave stagger",
+        "Projected anchor pin and leader clearance",
+        "Landscape and portrait readout zones"
+      ]
+    },
+    {
+      "name": "ProjectedSolid",
+      "layer": "shape",
+      "usage": "Extrudes clockwise bottom and top contours with optional holes and thickness; renders children clipped to the projected top face.",
+      "props": [
+        { "name": "bottomRing", "type": "node" },
+        { "name": "topRing", "type": "node" },
+        { "name": "holes", "type": "node" },
+        { "name": "children", "type": "node" },
+        { "name": "thickness", "type": "number" },
+        { "name": "faceColor", "type": "string" }
+      ],
+      "locked": [
+        "Back-face culling and inverted hole-wall normals",
+        "Per-face studio lighting and top-plane projection matrix"
+      ]
+    }
+  ],
+  "tags": [
+    "teardown",
+    "exploded",
+    "hardware",
+    "callout",
+    "orthographic",
+    "stage",
+    "v2"
+  ]
+}

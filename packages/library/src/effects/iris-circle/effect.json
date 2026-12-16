@@ -1,0 +1,12 @@
+{
+  "id": "iris-circle",
+  "title": "Iris Circle",
+  "effectKind": "transition",
+  "summary": "Circular iris expands from the center of the frame to reveal the next shot.",
+  "tags": ["transition", "iris", "circle", "cinema", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "xfade": "circleopen",
+    "durationMultiplier": 1.2
+  }
+}

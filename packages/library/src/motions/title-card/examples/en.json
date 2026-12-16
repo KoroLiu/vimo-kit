@@ -1,0 +1,29 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "serif"
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "title": "Why the Sky Is Blue",
+    "subtitle": "What happens when white light enters Earth's air"
+  },
+  "sentences": [
+    {
+      "text": "The sky is not actually made of blue stuff.",
+      "start": 0.15,
+      "end": 2.4
+    }
+  ]
+}

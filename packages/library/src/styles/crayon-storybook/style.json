@@ -1,0 +1,104 @@
+{
+  "id": "crayon-storybook",
+  "title": "Crayon Storybook",
+  "summary": "Warm illustrated picture-book wax crayon, colored pencil, and watercolor wash strokes powered by p5.brush/standalone.",
+  "description": "Hand-illustrated storybook craft using p5.brush/standalone for real WebGL2 watercolor bleeds, pigment granulation, colored-pencil and charcoal strokes, diagonal hatching, and 12fps stop-motion line boil.",
+  "source": "Original p5.brush/standalone storybook brush implementation inspired by picture-book watercolor and wax crayon craft.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#F7F1E3",
+    "surface": "#FFFDF7",
+    "ink": "#3B2F2A",
+    "muted": "#7D6D62",
+    "accent": "#E07A5F",
+    "accent2": "#6A9FB5",
+    "accent3": "#81B29A",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion",
+    "p5.brush"
+  ],
+  "promptGuide": "Warm picture-book paper painted with p5.brush watercolor washes, wax crayon outlines, and diagonal pencil hatching. Let pigment bleed softly outside contours; step watercolor washes slowly at 2fps while linework and handwritten lettering boil gently at 12fps. Avoid sterile flat Flash vectors.",
+  "pacing": "Stepped stop-motion rhythm: linework and handwritten text boil at 12fps while watercolor washes breathe at 2fps. Draw elements over 0.5-1.0s and layer new hatching or motifs on narrative beats.",
+  "doList": [
+    "Use organic wobbly crayon/charcoal contours with 12fps boil",
+    "Let watercolor washes bleed slightly loosely beyond outlines",
+    "Pair warm cream paper textures with multiply-blended strokes"
+  ],
+  "dontList": [
+    "Avoid crisp flat Flash vectors, glossy 3D shading, or sterile gradients",
+    "Avoid smooth 60fps digital motion that breaks the hand-drawn storybook feel"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0.6,
+      "strokeScale": 1.2,
+      "shadow": "none"
+    },
+    "glow": 0,
+    "emphasis": "circle",
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "feel": "stepped12",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "warm hand-drawn children-book illustration using wax crayon, colored pencil, and loose watercolor wash with organic wobbly hand-drawn outlines, pigment granulation, and color slightly loose around edges",
+    "enforcePalette": true,
+    "forbidden": [
+      "3D render",
+      "photorealistic",
+      "crisp flat Flash vector shapes",
+      "metallic gloss",
+      "sterile digital gradients",
+      "paper background"
+    ],
+    "container": "Warm watercolor paper canvas with multiply blend mode and handwritten captions",
+    "blendMode": "multiply"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "ink-bleed",
+      "circleopen",
+      "dissolve"
+    ],
+    "transitionSeconds": 0.6,
+    "postFx": [
+      "grain",
+      "warm"
+    ],
+    "heroPostFx": "paper-grain"
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "graphic"
+  ],
+  "tags": [
+    "crayon",
+    "watercolor",
+    "storybook",
+    "p5-brush",
+    "stepped12",
+    "light"
+  ]
+}

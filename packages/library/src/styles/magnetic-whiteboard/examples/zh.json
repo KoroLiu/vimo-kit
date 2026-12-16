@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "magnetic-whiteboard",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#EFEEE8",
+    "surface": "#FAFAF6",
+    "ink": "#252B30",
+    "muted": "#646C72",
+    "accent": "#BA573B",
+    "accent2": "#285B9D",
+    "accent3": "#49734F",
+    "font": "sans"
+  },
+  "data": {
+    "kicker": "原理推演",
+    "headline": "为什么轨道时钟走得更快",
+    "sub": "用白板记号笔一步步拆解引力与速度的时间差"
+  },
+  "sentences": [
+    {
+      "text": "为什么轨道上的原子钟，每天都比地面快出几十微秒？",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["轨道上的原子钟"]
+    }
+  ]
+}

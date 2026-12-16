@@ -1,0 +1,64 @@
+{
+  "id": "vivid-flat-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "vivid-flat",
+  "palette": {
+    "bg": "#1B1446",
+    "surface": "#2E2577",
+    "ink": "#F7F4FF",
+    "muted": "#A9A2D9",
+    "accent": "#FFD23F",
+    "accent2": "#3FD8D0",
+    "accent3": "#FF4F8B",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 600,
+      "fonts": {
+        "title": "sans",
+        "body": "sans",
+        "number": "sans"
+      }
+    },
+    "shape": {
+      "radiusScale": 2.2,
+      "strokeScale": 0,
+      "shadow": "soft",
+      "card": "solid"
+    },
+    "glow": 0.6,
+    "emphasis": "highlight",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false,
+      "grain": false
+    },
+    "motion": {
+      "feel": "smooth",
+      "bounce": 0.6,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "视觉科普",
+    "title": "霓彩扁平风",
+    "subtitle": "深靛蓝星尘底、高饱和色块与呼吸光环。"
+  },
+  "sentences": [
+    {
+      "text": "高饱和扁平色块配合呼吸光环，让复杂概念一眼看懂。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["呼吸光环"]
+    }
+  ]
+}

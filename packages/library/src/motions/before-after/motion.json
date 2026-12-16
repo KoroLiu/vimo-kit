@@ -1,0 +1,79 @@
+{
+  "id": "before-after",
+  "title": "Before & After",
+  "category": "compare-turn",
+  "summary": "Stacked before/after cards revealed by a fast divider fling with overshoot, then a slow scrub back to a balanced split.",
+  "description": "Overlays a desaturated before state and a crisp after state inside one card frame. A vertical divider handle flings rapidly across the card with overshoot to reveal the after state, then scrubs smoothly back to rest near the middle so both states read side by side.",
+  "suitableFor": [
+    "Before-and-after improvements ('20 hours then vs 4.5 hours now')",
+    "Comparing an old benchmark against a new state of the same subject"
+  ],
+  "unsuitableFor": [
+    "Multi-step historical timelines (use timeline-travel)",
+    "Comparing 3 or more unrelated items (use flip-reveal or chart-grow)"
+  ],
+  "tags": ["compare", "before-after", "slider", "split", "transformation"],
+  "knobs": [
+    { "name": "PRE", "description": "Wind-up frames before the divider flings right." },
+    { "name": "FLING", "description": "Duration in 30fps frames of the fast reveal fling." },
+    { "name": "OVERSHOOT", "description": "Normalized peak position of the divider fling." },
+    { "name": "SCRUB", "description": "Duration of the slow scrub back to the resting split." },
+    { "name": "END_AT", "description": "Resting split position as a fraction of card width." }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft before-after-slider-scrub)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["before", "after"],
+    "properties": {
+      "title": { "type": "string", "maxLength": 48, "description": "Optional header title above the comparison card." },
+      "before": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "big"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "big": { "type": "string", "minLength": 1, "maxLength": 20 },
+          "note": { "type": "string", "maxLength": 48 }
+        }
+      },
+      "after": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "big"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "big": { "type": "string", "minLength": 1, "maxLength": 20 },
+          "note": { "type": "string", "maxLength": 48 }
+        }
+      }
+    }
+  },
+  "textLimits": {
+    "title": { "maxCharsEn": 38, "maxWordsEn": 6, "maxCharsZh": 16 },
+    "before.label": { "maxCharsEn": 16, "maxWordsEn": 3, "maxCharsZh": 6 },
+    "before.big": { "maxCharsEn": 14, "maxWordsEn": 2, "maxCharsZh": 6 },
+    "before.note": { "maxCharsEn": 32, "maxWordsEn": 6, "maxCharsZh": 16 },
+    "after.label": { "maxCharsEn": 16, "maxWordsEn": 3, "maxCharsZh": 6 },
+    "after.big": { "maxCharsEn": 14, "maxWordsEn": 2, "maxCharsZh": 6 },
+    "after.note": { "maxCharsEn": 32, "maxWordsEn": 6, "maxCharsZh": 16 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "title": "Beijing to Shanghai",
+      "before": { "label": "1990", "big": "20 hrs", "note": "Overnight express train" },
+      "after": { "label": "TODAY", "big": "4.5 hrs", "note": "High-speed rail" }
+    },
+    "sentences": [
+      { "text": "In 1990, the train from Beijing to Shanghai took twenty hours.", "start": 0.3, "end": 2.4 },
+      { "text": "Today, high-speed rail makes the trip in four and a half hours.", "start": 2.7, "end": 4.6 }
+    ]
+  }
+}

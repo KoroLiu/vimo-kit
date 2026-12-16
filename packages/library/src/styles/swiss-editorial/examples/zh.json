@@ -1,0 +1,55 @@
+{
+  "id": "swiss-editorial-zh",
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "zh",
+  "styleId": "swiss-editorial",
+  "palette": {
+    "bg": "#F2F0EB",
+    "surface": "#FFFFFF",
+    "ink": "#111111",
+    "muted": "#6E6E6E",
+    "accent": "#E30613",
+    "accent2": "#3A3A3A",
+    "accent3": "#B8B8B8",
+    "font": "sans"
+  },
+  "contract": {
+    "typography": {
+      "boldWeight": 800,
+      "regularWeight": 400
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 0.8,
+      "shadow": "none",
+      "card": "none"
+    },
+    "glow": 0,
+    "tone": "light",
+    "atmosphere": {
+      "dust": false,
+      "vignette": false
+    },
+    "motion": {
+      "bounce": 0,
+      "blur": false
+    }
+  },
+  "source": "motion",
+  "motionId": "title-card",
+  "data": {
+    "kicker": "第 01 期",
+    "title": "严格栅格秩序",
+    "subtitle": "一种字体、十二列网格、一个信号色。"
+  },
+  "sentences": [
+    {
+      "text": "严格的十二列网格，为每一行标题与细线定出精确落点。",
+      "start": 0,
+      "end": 4,
+      "highlight": ["十二列网格"]
+    }
+  ]
+}

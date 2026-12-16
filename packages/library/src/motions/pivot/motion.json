@@ -1,0 +1,58 @@
+{
+  "id": "pivot",
+  "title": "Narrative Pivot",
+  "category": "compare-turn",
+  "summary": "Dramatic full-screen polarity flip from old assumption to turning point with rising aurora glow.",
+  "description": "Presents the prior assumption while soft aurora blooms rise from below. On the turning-point cue, the canvas inverts polarity in 0.35 seconds, old words blur away, a clean beat of silence opens, and the new statement focuses in with a highlighted keyword.",
+  "suitableFor": [
+    "Narrative turning points ('For two thousand years... Until Copernicus')",
+    "Myth-busting or revealing a paradigm shift"
+  ],
+  "unsuitableFor": [
+    "Quantitative before/after deltas (use before-after)",
+    "Shots shorter than 4 seconds"
+  ],
+  "tags": ["pivot", "turn", "contrast", "narrative", "flip"],
+  "knobs": [
+    { "name": "FLIP_DUR", "description": "Duration in 30fps frames of the canvas polarity inversion." },
+    { "name": "GAP", "description": "Clean breathing beat in frames between old text exit and new text entry." },
+    { "name": "WORD_IN", "description": "Stagger in frames between incoming words." }
+  ],
+  "coverage": "fullscreen",
+  "status": "verified",
+  "source": "vimo-kit (inspired by video-shotcraft aurora-bloom-bg-flip)",
+  "license": "Apache-2.0",
+  "aspects": ["16:9", "9:16"],
+  "minSeconds": 4,
+  "maxSeconds": 9,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["before", "after"],
+    "properties": {
+      "before": { "type": "string", "minLength": 1, "maxLength": 64, "description": "Prior assumption statement (space-separated tokens stagger individually)." },
+      "after": { "type": "string", "minLength": 1, "maxLength": 56, "description": "Turning-point statement revealed after inversion." },
+      "mark": { "type": "string", "maxLength": 24, "description": "Optional keyword inside 'after' that retains accent emphasis." },
+      "beforeNote": { "type": "string", "maxLength": 56, "description": "Optional sub-caption beneath the prior statement." }
+    }
+  },
+  "textLimits": {
+    "before": { "maxCharsEn": 48, "maxWordsEn": 8, "maxCharsZh": 16 },
+    "after": { "maxCharsEn": 40, "maxWordsEn": 7, "maxCharsZh": 14 },
+    "mark": { "maxCharsEn": 18, "maxWordsEn": 2, "maxCharsZh": 6 },
+    "beforeNote": { "maxCharsEn": 44, "maxWordsEn": 7, "maxCharsZh": 18 }
+  },
+  "example": {
+    "seconds": 5,
+    "data": {
+      "before": "For 2,000 years Earth stood at the center",
+      "after": "Until Copernicus.",
+      "mark": "Copernicus",
+      "beforeNote": "Ptolemy's geocentric model"
+    },
+    "sentences": [
+      { "text": "For two thousand years, everyone believed Earth was the center.", "start": 0.3, "end": 2.4 },
+      { "text": "Until Copernicus stepped forward.", "start": 2.9, "end": 4.4 }
+    ]
+  }
+}

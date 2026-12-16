@@ -1,0 +1,32 @@
+{
+  "source": "motion",
+  "motionId": "title-card",
+  "styleId": "blueprint",
+  "aspect": "16:9",
+  "language": "zh",
+  "seconds": 4,
+  "fps": 30,
+  "palette": {
+    "bg": "#0D2A4A",
+    "surface": "#12365E",
+    "ink": "#E8F1FA",
+    "muted": "#8FB0CF",
+    "accent": "#FFD166",
+    "accent2": "#7FDBFF",
+    "accent3": "#FF6B6B",
+    "font": "mono"
+  },
+  "data": {
+    "kicker": "图纸编号 04-A · 比例 1:10",
+    "headline": "结构传力路径",
+    "sub": "正交工程蓝图与匀速绘图仪线条"
+  },
+  "sentences": [
+    {
+      "text": "每一条承重轮廓都以绘图仪匀速描出，再由中心向两端展开尺寸标尺。",
+      "start": 0.2,
+      "end": 3.6,
+      "highlight": ["绘图仪", "尺寸标尺"]
+    }
+  ]
+}

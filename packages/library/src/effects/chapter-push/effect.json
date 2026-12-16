@@ -1,0 +1,12 @@
+{
+  "id": "chapter-push",
+  "title": "Chapter Push",
+  "effectKind": "transition",
+  "summary": "Incoming shot pushes cleanly upward from the bottom edge, displacing the outgoing shot.",
+  "tags": ["transition", "push", "chapter", "vertical", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "xfade": "slideup",
+    "durationMultiplier": 1
+  }
+}

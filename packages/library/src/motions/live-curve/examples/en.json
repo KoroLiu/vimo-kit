@@ -1,0 +1,39 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#E5484D",
+    "accent3": "#6FB7E6",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "live-curve",
+  "data": {
+    "label": "Heart Rate",
+    "unit": "bpm",
+    "base": 72,
+    "swing": 8,
+    "peak": 168,
+    "max": 200,
+    "event": "Startle"
+  },
+  "sentences": [
+    {
+      "text": "At rest, heart rate floats gently around seventy-two beats per minute.",
+      "start": 0.3,
+      "end": 2.3
+    },
+    {
+      "text": "One sudden bang sends it spiking straight to one sixty-eight.",
+      "start": 2.6,
+      "end": 4.6
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "paper-grain",
+  "title": "Paper Grain",
+  "effectKind": "hero-post-fx",
+  "summary": "Delicate tactile paper fiber and subtle fold texture tinted to the active palette background for editorial and illustrated styles.",
+  "tags": ["post-fx", "hero", "paper", "texture", "editorial", "webgl"],
+  "aspects": ["16:9", "9:16"]
+}

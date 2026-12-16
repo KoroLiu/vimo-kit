@@ -1,0 +1,96 @@
+{
+  "id": "crystal-title",
+  "title": "Crystal Title",
+  "category": "title-hook",
+  "summary": "Quietly materialize a wide-tracked title as every glyph outline draws simultaneously, then fills solid above a hairline.",
+  "description": "Every character in the widely tracked title starts and finishes drawing its outline on the exact same frames, crystallizing into solid ink before an accent hairline expands underneath and an optional caption rises gently.",
+  "suitableFor": [
+    "Quiet chapter titles and contemplative outros",
+    "Naming a single abstract concept such as Entropy or Dark Matter"
+  ],
+  "unsuitableFor": [
+    "High-impact punchline reveals or dramatic plot twists",
+    "Long headlines that cannot fit cleanly on a single tracked line"
+  ],
+  "tags": [
+    "title",
+    "chapter",
+    "outro",
+    "outline",
+    "typography"
+  ],
+  "knobs": [
+    {
+      "name": "START",
+      "description": "Frame at 30fps when all character outlines begin drawing simultaneously"
+    },
+    {
+      "name": "DUR",
+      "description": "Duration in frames for every character outline to complete together"
+    },
+    {
+      "name": "TRACK",
+      "description": "Wide letter-spacing multiplier relative to font size"
+    },
+    {
+      "name": "FILL",
+      "description": "Duration in frames for outlines to transition into solid ink"
+    }
+  ],
+  "coverage": "subject",
+  "status": "verified",
+  "source": "vimo-kit",
+  "license": "MIT",
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "minSeconds": 3,
+  "maxSeconds": 7,
+  "dataSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "title"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 24,
+        "description": "Short concept or chapter title"
+      },
+      "note": {
+        "type": "string",
+        "maxLength": 64,
+        "description": "Optional subtitle beneath the expanding hairline"
+      }
+    }
+  },
+  "textLimits": {
+    "title": {
+      "maxCharsEn": 20,
+      "maxWordsEn": 3,
+      "maxCharsZh": 8
+    },
+    "note": {
+      "maxCharsEn": 56,
+      "maxWordsEn": 10,
+      "maxCharsZh": 20
+    }
+  },
+  "example": {
+    "seconds": 4,
+    "data": {
+      "title": "DARK MATTER",
+      "note": "The invisible 85% of the cosmos"
+    },
+    "sentences": [
+      {
+        "text": "There is something invisible making up eighty-five percent of all matter.",
+        "start": 0.3,
+        "end": 3.0
+      }
+    ]
+  }
+}

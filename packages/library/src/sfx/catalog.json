@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "license": "MIT",
+  "items": [
+    {
+      "id": "rise",
+      "title": "Rise Whoosh",
+      "durationSec": 0.9,
+      "mood": "airy",
+      "summary": "Band-passed pink noise swell (0.9s) for rising objects, fly-ins, and smooth scene lifts.",
+      "tags": ["whoosh", "entrance", "transition", "air"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "scan",
+      "title": "Electronic Scan",
+      "durationSec": 1.5,
+      "mood": "tech",
+      "summary": "Rising electronic frequency sweep with tremolo (1.5s) for HUD scans and callout sweeps.",
+      "tags": ["scan", "hud", "electronic", "sweep"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "slide",
+      "title": "Glass Slide Click",
+      "durationSec": 0.25,
+      "mood": "crisp",
+      "summary": "Crisp high-frequency glass slide and lock-in click (0.25s) for cards and UI panels.",
+      "tags": ["click", "ui", "card", "snap"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "check",
+      "title": "Confirm Chime",
+      "durationSec": 0.45,
+      "mood": "positive",
+      "summary": "Harmonic bell chime (0.45s) for checkmarks, matches, and verified outcomes.",
+      "tags": ["chime", "confirm", "success", "check"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "riser",
+      "title": "Tension Riser",
+      "durationSec": 0.7,
+      "mood": "tense",
+      "summary": "Accelerating pitch sweep layered with bright white-noise build (0.7s) preceding an impact.",
+      "tags": ["riser", "build", "anticipation", "impact"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "shatter",
+      "title": "Glass Shatter",
+      "durationSec": 1.6,
+      "mood": "dramatic",
+      "summary": "Low-end thud, decaying high-pass noise burst, and staggered crystalline chimes (1.6s).",
+      "tags": ["shatter", "impact", "break", "glass"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    },
+    {
+      "id": "stamp",
+      "title": "Verdict Stamp",
+      "durationSec": 0.6,
+      "mood": "decisive",
+      "summary": "Deep percussive thump with crisp transient attack (0.6s) for stamps and final verdicts.",
+      "tags": ["stamp", "thump", "verdict", "impact"],
+      "exports": ["synthesizeWav", "synthesizePcm"]
+    }
+  ]
+}

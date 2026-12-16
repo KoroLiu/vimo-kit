@@ -1,0 +1,105 @@
+{
+  "id": "etched-celluloid",
+  "title": "Etched Celluloid",
+  "summary": "Hand-scratched 35mm black-emulsion celluloid frames with sprocket holes, 12fps boil, and glowing etched lines.",
+  "description": "Direct-on-film 35mm experimental animation craft featuring black emulsion grain, running sprocket-hole chains, edge frame numbers, 12fps hand-drawn line boil, multi-pass needle scratches, aniline dye brush strokes, and luminous tip sparks.",
+  "source": "Adapted from Lemo-Opuscar styles/scratch-film (MIT) into palette-driven TypeScript with 35mm sprocket chains and eight draw slots.",
+  "license": "MIT",
+  "status": "official",
+  "hasStage": false,
+  "palette": {
+    "bg": "#08070A",
+    "surface": "#17151D",
+    "ink": "#FFF4DC",
+    "muted": "#A8A296",
+    "accent": "#FFC81C",
+    "accent2": "#2F86FF",
+    "accent3": "#FF3220",
+    "font": "serif"
+  },
+  "aspects": [
+    "16:9",
+    "9:16"
+  ],
+  "dependencies": [
+    "remotion"
+  ],
+  "promptGuide": "35mm black-emulsion film strip directly scratched by hand and brushed with translucent aniline dyes. Frame both sides with running 35mm sprocket holes and edge code markings. Animate all etched contours and dense hatch strokes at a 12fps boil cadence so scratched openings glow in warm gold, electric blue, and vermilion with hot tip sparks along active cuts.",
+  "pacing": "Advance at a 12fps stepped film cadence: etch outer silhouettes first with glowing tip sparks, sweep high-saturation dye washes and dense hatch scratches across the opened emulsion, then lock luminous data markers and scale ticks.",
+  "doList": [
+    "Preserve raw multi-pass needle scratch jitter at 12fps",
+    "Keep deep black emulsion negative space around bright etched strokes",
+    "Pair translucent dye washes with crisp white-hot core scratch lines"
+  ],
+  "dontList": [
+    "Avoid smooth 3D CGI, opaque pastel blocks, or sterile corporate vectors",
+    "Avoid smooth 60fps interpolation on hand-scratched contours"
+  ],
+  "contract": {
+    "typography": {
+      "boldWeight": 700,
+      "regularWeight": 500
+    },
+    "shape": {
+      "radiusScale": 0,
+      "strokeScale": 1.1,
+      "shadow": "none",
+      "card": "outline"
+    },
+    "glow": 1.2,
+    "emphasis": "underline",
+    "tone": "dark",
+    "atmosphere": {
+      "dust": false,
+      "vignette": true,
+      "grain": true
+    },
+    "motion": {
+      "feel": "stepped12",
+      "bounce": 0,
+      "curve": "eased",
+      "blur": false
+    }
+  },
+  "imageContract": {
+    "mediumAndView": "hand-scratched 35mm black-emulsion experimental film animation engraving with energetic high-saturation luminous etched strokes in warm gold, cyan, and vermilion on transparent ground",
+    "enforcePalette": true,
+    "forbidden": [
+      "smooth 3D CGI",
+      "photorealistic",
+      "opaque solid flat pastel blocks",
+      "clean corporate vector shapes",
+      "film sprockets or frame border"
+    ],
+    "container": "Black-emulsion 35mm film stage with screen blend mode so luminous scratches pop directly off the dark ground",
+    "blendMode": "screen"
+  },
+  "transitionPostFx": {
+    "transitions": [
+      "fadeblack",
+      "wipeleft"
+    ],
+    "transitionSeconds": 0.3,
+    "postFx": [
+      "grain",
+      "vignette"
+    ]
+  },
+  "drawSlots": [
+    "backdrop",
+    "headline",
+    "caption",
+    "emphasis",
+    "card",
+    "axis",
+    "point",
+    "graphic"
+  ],
+  "tags": [
+    "celluloid",
+    "film",
+    "etched",
+    "stepped12",
+    "dark"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "verdict-stamp",
+  "data": {
+    "lead": "吃糖真的会让孩子变得多动吗？",
+    "stamp": "谣言"
+  },
+  "sentences": [
+    { "text": "吃糖真的会让孩子变得多动吗？", "start": 0.2, "end": 1.6 },
+    { "text": "双盲实验证明，这只是谣言。", "start": 1.8, "end": 3.5 }
+  ]
+}

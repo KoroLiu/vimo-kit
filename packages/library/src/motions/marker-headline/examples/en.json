@@ -1,0 +1,35 @@
+{
+  "seconds": 4,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "marker-headline",
+  "data": {
+    "title": "Never Underestimate Doubling",
+    "mark": "Doubling",
+    "sub": "Real paper folds barely a dozen times, yet the math still rules."
+  },
+  "sentences": [
+    {
+      "text": "So remember this one rule:",
+      "start": 0.2,
+      "end": 0.95
+    },
+    {
+      "text": "never underestimate the power of doubling.",
+      "start": 1.15,
+      "end": 3.0
+    }
+  ]
+}

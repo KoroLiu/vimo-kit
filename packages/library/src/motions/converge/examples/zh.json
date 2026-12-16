@@ -1,0 +1,27 @@
+{
+  "seconds": 5.5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "converge",
+  "data": {
+    "sources": ["文案脚本", "画风合同", "语音旁白", "合成音效"],
+    "result": "成品视频",
+    "resultNote": "一次确定性渲染出片"
+  },
+  "sentences": [
+    { "text": "脚本、画风、旁白和音效四个通道，", "start": 0.25, "end": 2.1 },
+    { "text": "最终汇成一条可直接发布的成品视频。", "start": 2.4, "end": 4.8 }
+  ]
+}

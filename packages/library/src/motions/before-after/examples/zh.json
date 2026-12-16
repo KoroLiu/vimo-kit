@@ -1,0 +1,27 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "9:16",
+  "language": "zh",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "before-after",
+  "data": {
+    "title": "从北京到上海",
+    "before": { "label": "1990 年", "big": "20 小时", "note": "绿皮火车" },
+    "after": { "label": "现在", "big": "4.5 小时", "note": "高铁" }
+  },
+  "sentences": [
+    { "text": "1990 年，坐火车从北京到上海要 20 个小时。", "start": 0.3, "end": 2.4 },
+    { "text": "现在坐高铁，只要 4 个半小时。", "start": 2.7, "end": 4.5 }
+  ]
+}

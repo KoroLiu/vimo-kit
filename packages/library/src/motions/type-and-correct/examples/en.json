@@ -1,0 +1,29 @@
+{
+  "seconds": 5,
+  "fps": 30,
+  "aspect": "16:9",
+  "language": "en",
+  "palette": {
+    "bg": "#14161C",
+    "surface": "#1F232D",
+    "ink": "#F2EDE4",
+    "muted": "#9AA0AE",
+    "accent": "#E8C27A",
+    "accent2": "#6FB7E6",
+    "accent3": "#E5484D",
+    "font": "sans"
+  },
+  "source": "motion",
+  "motionId": "type-and-correct",
+  "data": {
+    "lead": "Folding paper to the Moon",
+    "keep": "It takes ",
+    "wrong": "1,000,000 folds",
+    "right": "only 42 folds",
+    "mark": "42 folds"
+  },
+  "sentences": [
+    { "text": "You might think it takes a million folds to reach the Moon.", "start": 0.25, "end": 2.3 },
+    { "text": "Actually, forty-two folds is enough.", "start": 2.6, "end": 4.5 }
+  ]
+}

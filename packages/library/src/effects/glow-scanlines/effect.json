@@ -1,0 +1,8 @@
+{
+  "id": "glow-scanlines",
+  "title": "Glow Scanlines",
+  "effectKind": "hero-post-fx",
+  "summary": "Luminous phosphor bloom, subtle RGB chromatic shift, and fine 4px CRT scanlines for terminal and dark HUD hero shots.",
+  "tags": ["post-fx", "hero", "glow", "scanlines", "terminal", "webgl"],
+  "aspects": ["16:9", "9:16"]
+}

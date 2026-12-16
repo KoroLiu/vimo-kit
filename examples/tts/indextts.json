@@ -1,0 +1,17 @@
+{
+  "provider": "local-http",
+  "url": "http://127.0.0.1:8080/v1/tts",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "bodyTemplate": {
+    "text": "{{text}}",
+    "language": "{{language}}",
+    "speaker": "{{voice}}",
+    "speed": "{{speed}}",
+    "format": "wav"
+  },
+  "responseType": "audio",
+  "timeoutMs": 60000
+}

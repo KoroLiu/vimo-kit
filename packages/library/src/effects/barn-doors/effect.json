@@ -1,0 +1,12 @@
+{
+  "id": "barn-doors",
+  "title": "Barn Doors",
+  "effectKind": "transition",
+  "summary": "Outgoing shot splits vertically down the center and slides open like double doors.",
+  "tags": ["transition", "split", "reveal", "doors", "ffmpeg"],
+  "aspects": ["16:9", "9:16"],
+  "ffmpeg": {
+    "xfade": "vertopen",
+    "durationMultiplier": 1
+  }
+}
