@@ -394,11 +394,15 @@ export async function runCli(argv: string[]): Promise<void> {
         return;
       }
 
-      const { project } = loadProjectFile(projectRoot, flagString(flags, "project"));
+      const { projectFile, project } = loadProjectFile(
+        projectRoot,
+        flagString(flags, "project") ?? positionals[1],
+      );
+      const effectiveRoot = path.dirname(projectFile);
       const config = TtsProviderConfigSchema.parse(
         providerConfigRaw ?? project.ttsProvider ?? { provider: "silent" },
       );
-      const outDir = path.resolve(projectRoot, flagString(flags, "out-dir") ?? "audio");
+      const outDir = path.resolve(effectiveRoot, flagString(flags, "out-dir") ?? "audio");
       const results = [];
 
       for (let i = 0; i < project.shots.length; i++) {
@@ -416,7 +420,7 @@ export async function runCli(argv: string[]): Promise<void> {
             voice: flagString(flags, "voice"),
             speed: flagNumber(flags, "speed"),
           },
-          { projectRoot },
+          { projectRoot: effectiveRoot },
         );
         results.push({ shotId, ...res });
       }
@@ -430,9 +434,13 @@ export async function runCli(argv: string[]): Promise<void> {
     }
 
     case "timeline": {
-      const { project } = loadProjectFile(projectRoot, flagString(flags, "project"));
-      const audioDir = path.resolve(projectRoot, flagString(flags, "audio-dir") ?? "audio");
-      const outPath = path.resolve(projectRoot, flagString(flags, "out") ?? "timeline.json");
+      const { projectFile, project } = loadProjectFile(
+        projectRoot,
+        flagString(flags, "project") ?? positionals[1],
+      );
+      const effectiveRoot = path.dirname(projectFile);
+      const audioDir = path.resolve(effectiveRoot, flagString(flags, "audio-dir") ?? "audio");
+      const outPath = path.resolve(effectiveRoot, flagString(flags, "out") ?? "timeline.json");
 
       const timeline = buildTimeline({
         fps: project.fps,
@@ -721,11 +729,15 @@ export async function runCli(argv: string[]): Promise<void> {
     }
 
     case "assemble": {
-      const { project } = loadProjectFile(projectRoot, flagString(flags, "project"));
-      const timelinePath = path.resolve(projectRoot, flagString(flags, "timeline") ?? "timeline.json");
-      const clipsDir = path.resolve(projectRoot, flagString(flags, "clips-dir") ?? "out");
-      const audioDir = path.resolve(projectRoot, flagString(flags, "audio-dir") ?? "audio");
-      const outPath = path.resolve(projectRoot, flagString(flags, "out") ?? path.join("out", "final.mp4"));
+      const { projectFile, project } = loadProjectFile(
+        projectRoot,
+        flagString(flags, "project") ?? positionals[1],
+      );
+      const effectiveRoot = path.dirname(projectFile);
+      const timelinePath = path.resolve(effectiveRoot, flagString(flags, "timeline") ?? "timeline.json");
+      const clipsDir = path.resolve(effectiveRoot, flagString(flags, "clips-dir") ?? "out");
+      const audioDir = path.resolve(effectiveRoot, flagString(flags, "audio-dir") ?? "audio");
+      const outPath = path.resolve(effectiveRoot, flagString(flags, "out") ?? path.join("out", "final.mp4"));
 
       const timeline: Timeline = fs.existsSync(timelinePath)
         ? TimelineSchema.parse(JSON.parse(fs.readFileSync(timelinePath, "utf8")) as unknown)
@@ -771,7 +783,7 @@ export async function runCli(argv: string[]): Promise<void> {
       }
 
       const res = assembleVideo({
-        projectRoot,
+        projectRoot: effectiveRoot,
         outputPath: outPath,
         fps: timeline.fps,
         aspect: project.aspect,
@@ -854,7 +866,9 @@ export async function runCli(argv: string[]): Promise<void> {
     }
 
     case "status": {
-      const dir = path.resolve(positionals[1] ?? projectRoot);
+      const rawArg = positionals[1];
+      const resolvedArg = rawArg ? path.resolve(projectRoot, rawArg) : projectRoot;
+      const dir = resolvedArg.endsWith(".json") ? path.dirname(resolvedArg) : resolvedArg;
       const status = getProjectStatus(dir);
       const lines = [
         `Project: ${status.title ?? "(uninitialized)"} (${status.projectDir})`,

@@ -2,7 +2,7 @@
 
 **Agent-native programmatic video toolkit** — turn any coding agent (Antigravity, Claude Code, Gemini CLI, Codex, or DeepSeek-powered OpenCode / Cline / Roo Code) into a deterministic bilingual (EN/ZH) video director and renderer.
 
-[中文文档](./README.zh-CN.md) · [Agent Skill](./hosts/skill/vimo-director/SKILL.md) · [Third-Party Notices](./THIRD_PARTY_NOTICES.md)
+[中文新手教程](./README.zh-CN.md) · [Beta Tester Acceptance Guide (ZH)](./docs/BETA_TEST_GUIDE.zh-CN.md) · [Agent Skill](./hosts/skill/vimo-director/SKILL.md) · [Third-Party Notices](./THIRD_PARTY_NOTICES.md)
 
 ---
 
@@ -18,107 +18,122 @@
 
 ---
 
-## Why `vimo-kit`?
+## How `vimo-kit` Works
 
-- **Pure Agent-Native (Zero Backend SaaS / Zero Python)**: Your host coding agent is the brain. `vimo-kit` is a single Node.js >= 22 + TypeScript npm package providing a unified CLI (`vimo`), an optional stdio MCP server (`vimo mcp`), and an open-standard `SKILL.md`.
-- **L0 -> L3 Progressive Disclosure**: Agents browse a compact catalog (`vimo catalog`), inspect only the schemas they need (`vimo describe`), and never waste context reading raw TSX library internals.
-- **Deterministic Quality Gates for Both Vision & Text-Only Agents**: `vimo gate` renders inside an isolated headless Chrome CSP sandbox and outputs **both** a 6x6 contact sheet (`contactSheetPath`) **and** structured plain-text diagnostics (`defects[]` + `textSummary` with `A1`–`F6` grid coordinates, timestamps, and text quotes) so text-only models like **DeepSeek** can repair layout/contrast/subtitle issues in a closed loop.
-- **Bilingual EN / ZH First-Class Support**: Language-aware timing, word-boundary English keyword highlighting, CJK + Latin font stacks (`vimo fonts install`), and bilingual layout measurement in both `16:9` and `9:16`.
-- **35 Official Visual Styles + 25 Verified Motions + Synthetic SFX**: Lightweight CPU-deterministic rendering (zero `three.js` / `d3-geo` bloat), 7 physical-stage v2 craft styles, and MIT synthesized SFX presets.
+`vimo-kit` has **zero backend LLM orchestration and zero Python dependencies**. Your coding agent is the director; `vimo-kit` provides 35 visual styles, 25 bilingual motion templates, a CSP-isolated headless Chrome render sandbox, layout/contrast quality gates, and audio/video assembly in one Node.js >= 22 npm package.
+
+Two ways to use it:
+1. **Agent-First Mode (Recommended)**: Connect `vimo-kit` MCP + `SKILL.md` to your coding agent, then ask in plain language (e.g., *"Create a 25-second 16:9 explainer video on how HTTP/3 works using the `blueprint` style"*). The agent browses the compact catalog, writes `project.json` or custom TSX shots, runs `shot_gate` to fix layout issues, and assembles the final MP4.
+2. **Direct CLI Mode**: Run `vimo` commands manually or in scripts for deterministic video pipelines.
 
 ---
 
-## 60-Second Quickstart (Zero API Key)
+## 3-Minute Beginner Quickstart (Zero API Keys)
 
-Prerequisites: **Node.js >= 22** and **ffmpeg** on your `PATH`.
+### Prerequisites
+- **Node.js >= 22** (`node -v`).
+- **No Python required.** **No system `ffmpeg` install required** (`vimo-kit` automatically falls back to Remotion's bundled `ffmpeg`/`ffprobe`). **No API keys required** for the quickstart.
+
+### 1. Install & Build (from source)
 
 ```bash
-# 1. Install dependencies and build (when running from source)
+git clone <repo-url> vimo-kit
+cd vimo-kit
 npm install
 npm run build
+```
 
-# 2. Check environment and optionally install Noto bilingual fonts
+### 2. Verify Your Environment
+
+```bash
 npx vimo doctor
+# Optional: download SIL OFL Noto Sans / Noto Sans SC bilingual fonts into user cache
 npx vimo fonts install
+```
 
-# 3. Run the zero-API-key bilingual explainer example end-to-end
+### 3. Render Your First Bilingual MP4
+
+```bash
+# 1. Generate zero-key silent placeholder voice tracks & integer-frame timeline
+npx vimo voice    examples/quickstart-explainer/project.json
 npx vimo timeline examples/quickstart-explainer/project.json
+
+# 2. Run security/type checks and the dual-mode quality gate (6x6 PNG + plain-text report)
 npx vimo check    examples/quickstart-explainer/project.json
 npx vimo gate     examples/quickstart-explainer/project.json --shot S01
+
+# 3. Render all shots and assemble final MP4 (H.264 + AAC, -16 LUFS, EN/ZH subtitles, SFX)
 npx vimo render   examples/quickstart-explainer/project.json
 npx vimo assemble examples/quickstart-explainer/project.json
 ```
 
-The assembled MP4 is written inside `examples/quickstart-explainer/output/` with bilingual EN/ZH subtitles, transitions, and synthesized SFX—no LLM, TTS, or image API keys required.
+Open **`examples/quickstart-explainer/out/final.mp4`** to watch the ~31-second 1080p bilingual explainer video, and inspect `examples/quickstart-explainer/out/gate/S01/contact-sheet.png` to see the 6×6 visual gate sheet.
+
+---
+
+## Connect to Your Coding Agent
+
+> **Pre-npm Local Testing Note**: Before `vimo-kit` is published to the public npm registry, point your host MCP config to the built local CLI instead of `npx -y vimo-kit mcp`:
+> ```json
+> {
+>   "command": "node",
+>   "args": ["<path-to-vimo-kit>/packages/cli/dist/index.js", "mcp"]
+> }
+> ```
+
+| Host Agent | Adapter Folder | Key Files | Setup |
+|---|---|---|---|
+| **Antigravity** | [`hosts/antigravity/`](./hosts/antigravity/) | `plugin.json`, `mcp_config.json`, `rules/AGENTS.md`, `skills/vimo-director/` | Copy to `.agents/plugins/vimo-kit` |
+| **Claude Code** | [`hosts/claude-code/`](./hosts/claude-code/) | `.claude-plugin/plugin.json`, `.mcp.json`, `skills/vimo-director/` | Self-contained plugin bundle; load directly or merge `.mcp.json` |
+| **Gemini CLI** | [`hosts/gemini-cli/`](./hosts/gemini-cli/) | `gemini-extension.json` | `gemini extensions install ./hosts/gemini-cli` |
+| **Codex** | [`hosts/codex/`](./hosts/codex/) | `config.toml`, `README.md` | Merge MCP block into `~/.codex/config.toml` + root `AGENTS.md` |
+| **DeepSeek Agents** (OpenCode / Cline / Roo Code) | [`hosts/deepseek-agents/`](./hosts/deepseek-agents/) | `opencode.json`, `cline_mcp_settings.json`, `roo_mcp_settings.json` | Pre-configured with `VIMO_MCP_INCLUDE_IMAGE=false` for text-only closed-loop repair |
+
+### Starter Prompts (Copy & Paste into Your Agent)
+- **Make a new video**: *"Using `vimo-kit`, initialize a `9:16` vertical explainer in `./demo-video` explaining why airplanes take off into the wind (3–4 shots, ~25s). Pick a clean technical style from `catalog_list`, run `shot_check` and `shot_gate` until every shot passes, then render and assemble `out/final.mp4`."*
+- **Restyle an existing project**: *"Switch `./demo-video/project.json` to `ukiyo-woodblock`, re-run `shot_gate` to verify text fits cleanly, and assemble the new MP4."*
 
 ---
 
 ## CLI & MCP Command Reference
 
-| Command | MCP Tool | Description |
+| CLI Command | MCP Tool (14 total) | Description |
 |---|---|---|
 | `vimo init [dir]` | `project_init` | Scaffold a new `project.json` workspace |
 | `vimo doctor` | `doctor` | Verify Node >= 22, ffmpeg, headless Chrome, and font cache |
-| `vimo fonts install` | — | Download SIL OFL Noto / JetBrains Mono / Fusion Pixel fonts to user cache |
-| `vimo catalog [--kind <k>]` | `catalog_list` | L0 compact catalog of styles, motions, primitives, parts, effects, SFX |
-| `vimo describe <kind> <id>` | `catalog_describe` | L1 full manifest, `dataSchema`, `textLimits`, `palette`, `promptGuide` |
-| `vimo image import <file> --key <k>` | `image_import` | Normalize & register an agent-generated or local image asset |
-| `vimo voice <project.json>` | `voice_synthesize` | Synthesize narration using configured `ttsProvider` |
-| `vimo timeline <project.json>` | `timeline_build` | Normalize audio to `pcm_s16le` mono WAV, detect energy valleys, emit integer-frame timeline |
-| `vimo check <project\|shot.tsx>` | `shot_check` | Static sandbox blacklist check + `tsc --noEmit` against `vimo-env.d.ts` |
-| `vimo measure <project\|shot.json>` | `shot_measure` | Measure bilingual DOM/SVG layout telemetry |
-| `vimo gate <project.json> --shot <id>` | `shot_gate` | Render in CSP sandbox; emit 6x6 contact sheet + structured `defects[]` + `textSummary` |
-| `vimo frame <project.json> --shot <id> --at <s>` | `shot_frame` | Render a single timestamp PNG frame |
-| `vimo render <project.json>` | `shot_render` | Render all (or selected) shots to MP4 |
-| `vimo assemble <project.json>` | `video_assemble` | Join shots with ffmpeg `xfade`, mix voice + SFX + ducked BGM, write final MP4 |
-| `vimo status <project.json>` | `project_status` | Inspect shot check/gate/render completion state |
-| `vimo mcp` | *(server)* | Start the stdio MCP server (14 tools) |
+| `vimo fonts [status\|install]` | — | Check or download SIL OFL bilingual fonts to user cache |
+| `vimo catalog [kind]` | `catalog_list` | L0 compact catalog (styles, motions, primitives, parts, effects, sfx) |
+| `vimo describe <kind> <id>` | `catalog_describe` | L1 manifest, `dataSchema`, `textLimits`, `palette`, bilingual examples |
+| `vimo image import <file> <key>` | `image_import` | Normalize & register an agent-generated or local image asset |
+| `vimo voice [project.json]` | `voice_synthesize` | Synthesize/normalize shot narration into mono PCM WAV |
+| `vimo timeline [project.json]` | `timeline_build` | Convert audio to `pcm_s16le` mono WAV, detect energy valleys, emit integer-frame timeline |
+| `vimo check <project.json\|shot.tsx>` | `shot_check` | Static sandbox blacklist + real `tsc --noEmit` against `vimo-env.d.ts` |
+| `vimo measure <project.json\|shot.json>` | `shot_measure` | Measure bilingual DOM/SVG layout telemetry |
+| `vimo gate <project.json> [--shot S01]` | `shot_gate` | Render in CSP sandbox; emit 6×6 contact sheet + structured `defects[]` + `textSummary` |
+| `vimo frame <project.json> --shot S01 --at 2.5` | `shot_frame` | Render a single timestamp PNG frame |
+| `vimo render <project.json> [--shot S01]` | `shot_render` | Render one shot or all shots to H.264 MP4 |
+| `vimo assemble [project.json]` | `video_assemble` | Join shots with `xfade`, mix voice + SFX + ducked BGM, write `out/final.mp4` |
+| `vimo status [project.json\|dir]` | `project_status` | Inspect shot check/gate/render completion state |
+| `vimo mcp` | *(server)* | Start the stdio MCP server |
 
 ---
 
 ## Visual Library Overview
 
-### 35 Official Visual Styles
-- **7 v2 Physical-Stage Craft Styles**: `briefing-board`, `keynote-stage`, `teardown-callout`, `paper-shadowbox`, `magnetic-whiteboard`, `ukiyo-woodblock`, `isometric-papercraft`
-- **Engineering & Technical (5)**: `terminal`, `blueprint`, `technical-cutaway`, `diagram-journal`, `holo-reticle`
-- **Editorial, UI, Geometry & Science (12)**: `swiss-editorial`, `minimal-ui`, `editorial-collage`, `science-glow`, `math-proof`, `vivid-flat`, `wayfinding-signage`, `geometric-titles`, `scheme-palette`, `low-poly`, `pixel-window`, `pixel-art`
-- **Printmaking, Tactile & Traditional Craft (11)**: `screenprint-block`, `brick-mosaic`, `etched-celluloid`, `stitched-patchwork`, `duotone-risograph`, `ink-wash`, `colored-pencil-atlas`, `paper-cutout`, `crayon-storybook`, `stained-glass`, `noir-manga`
-
-### 25 Verified Launch Motions
-- **Title & Hook (4)**: `title-card`, `marker-headline`, `crystal-title`, `spotlight-reveal`
-- **Metrics (4)**: `big-number`, `gauge`, `break-the-cap`, `dial-metric`
-- **Charts (4)**: `chart-grow`, `live-curve`, `chart-overflow`, `odds-grid`
-- **Compare & Turn (5)**: `before-after`, `pivot`, `pick-one`, `flip-reveal`, `type-and-correct`
-- **Structure & Flow (6)**: `bullet-points`, `timeline-travel`, `structure-tree`, `layer-explode`, `hub-spoke`, `converge`
-- **Evidence & Outro (2)**: `verdict-stamp`, `quote-explain`
-
-Plus reusable **primitives**, **vector parts**, **ffmpeg transitions & post-FX**, and **7 MIT synthetic SFX presets** (`rise`, `scan`, `slide`, `check`, `riser`, `shatter`, `stamp`).
+- **35 Official Visual Styles**:
+  - *7 v2 Physical-Stage Craft*: `briefing-board`, `keynote-stage`, `teardown-callout`, `paper-shadowbox`, `magnetic-whiteboard`, `ukiyo-woodblock`, `isometric-papercraft`
+  - *5 Engineering & Technical*: `terminal`, `blueprint`, `technical-cutaway`, `diagram-journal`, `holo-reticle`
+  - *12 Editorial, UI, Geometry & Science*: `swiss-editorial`, `minimal-ui`, `editorial-collage`, `science-glow`, `math-proof`, `vivid-flat`, `wayfinding-signage`, `geometric-titles`, `scheme-palette`, `low-poly`, `pixel-window`, `pixel-art`
+  - *11 Printmaking, Tactile & Traditional*: `screenprint-block`, `brick-mosaic`, `etched-celluloid`, `stitched-patchwork`, `duotone-risograph`, `ink-wash`, `colored-pencil-atlas`, `paper-cutout`, `crayon-storybook`, `stained-glass`, `noir-manga`
+- **25 Verified Launch Motions**: `title-card`, `marker-headline`, `crystal-title`, `spotlight-reveal`, `big-number`, `gauge`, `break-the-cap`, `dial-metric`, `chart-grow`, `live-curve`, `chart-overflow`, `odds-grid`, `before-after`, `pivot`, `pick-one`, `flip-reveal`, `type-and-correct`, `bullet-points`, `timeline-travel`, `structure-tree`, `layer-explode`, `hub-spoke`, `converge`, `verdict-stamp`, `quote-explain`.
+- **Plus**: 45 primitives, 11 vector part families, 20 ffmpeg transitions/post-FX recipes, and 7 MIT synthetic SFX presets (`rise`, `scan`, `slide`, `check`, `riser`, `shatter`, `stamp`).
 
 ---
 
-## Host Agent Setup
+## TTS & Image Providers
 
-| Host Agent | Adapter Folder | Key Files | Notes |
-|---|---|---|---|
-| **Antigravity** | [`hosts/antigravity/`](./hosts/antigravity/) | `plugin.json`, `mcp_config.json`, `rules/AGENTS.md`, `skills/vimo-director/` | Native plugin bundle; copy to `.agents/plugins/vimo-kit` |
-| **Claude Code** | [`hosts/claude-code/`](./hosts/claude-code/) | `.claude-plugin/plugin.json`, `.mcp.json` | Copy `.mcp.json` + `hosts/skill/vimo-director/` |
-| **Gemini CLI** | [`hosts/gemini-cli/`](./hosts/gemini-cli/) | `gemini-extension.json` | `gemini extensions install ./hosts/gemini-cli` |
-| **Codex** | [`hosts/codex/`](./hosts/codex/) | `config.toml`, `README.md` | Merge MCP block into `~/.codex/config.toml` + `AGENTS.md` |
-| **DeepSeek Agents** (OpenCode / Cline / Roo Code) | [`hosts/deepseek-agents/`](./hosts/deepseek-agents/) | `opencode.json`, `cline_mcp_settings.json`, `roo_mcp_settings.json` | Full text-only closed-loop repair via `vimo gate` `defects[]` + `textSummary` |
-
----
-
-## TTS & Image Provider Configuration
-
-### TTS Providers (`project.json` -> `ttsProvider`)
-- `silent` — Zero API key; estimates timing from language-aware speech rates (`wordsPerSecondEn`, `charsPerSecondZh`).
-- `byo` — Bring your own `.wav`/`.mp3` files per shot (`audioDir` or `files` map); aligned automatically via energy valleys.
-- `openai` / `bailian` / `fish` — Cloud TTS adapters reading API keys strictly from environment variables (`OPENAI_API_KEY`, `DASHSCOPE_API_KEY`, `FISH_AUDIO_API_KEY`).
-- `local-http` — Generic configurable HTTP template adapter for self-hosted TTS engines (see `examples/tts/` for `gpt-sovits.json`, `indextts.json`, `qwen-tts.json`).
-
-### Image Providers (`project.json` -> `imageProvider`)
-- `import` *(recommended)* — Generate images with your host agent's native image tool (or supply local PNG/WebP/JPEG), then run `vimo image import <file> --key <key> --project project.json`.
-- `openai-compatible` — Call an external OpenAI-compatible image endpoint with SSRF host validation (`allowedHosts`) and env-var API key lookup.
+- **TTS (`project.json` -> `ttsProvider`)**: `silent` (zero API key), `byo` (bring your own WAV/MP3 with automatic energy-valley alignment), `openai` / `bailian` / `fish` (env-var API keys only), or `local-http` (loopback-only generic HTTP template with `examples/tts/{gpt-sovits,indextts,qwen-tts}.json`).
+- **Images (`project.json` -> `imageProvider`)**: `import` *(recommended — use your host agent's native image generator then `vimo image import`)* or `openai-compatible` (with strict SSRF & host-allowlist validation).
 
 ---
 
@@ -126,7 +141,8 @@ Plus reusable **primitives**, **vector parts**, **ffmpeg transitions & post-FX**
 
 ```bash
 npm run gen              # Regenerate registries, L0 catalog, and vimo-env.d.ts
-node tools/check-all.mjs # Unified CI gate: gen:check, dep boundaries, typecheck, tests, sanitization, licenses, npm pack
+npm run build            # Compile all workspaces and rewrite portable dist imports
+node tools/check-all.mjs # Unified 7-gate CI check (gen:check, boundaries, tsc, 78 tests, sanitization, licenses, npm pack)
 ```
 
 ## License
