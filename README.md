@@ -37,7 +37,7 @@ Two ways to use it:
 ### 1. Install & Build (from source)
 
 ```bash
-git clone <repo-url> vimo-kit
+git clone https://github.com/KoroLiu/vimo-kit.git
 cd vimo-kit
 npm install
 npm run build

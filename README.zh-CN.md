@@ -37,7 +37,7 @@
 ### 第 1 步：安装与构建（当前源码运行）
 
 ```bash
-git clone <你的仓库地址> vimo-kit
+git clone https://github.com/KoroLiu/vimo-kit.git
 cd vimo-kit
 npm install
 npm run build

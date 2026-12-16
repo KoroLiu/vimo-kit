@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Agent-native programmatic video toolkit with Remotion rendering engine, deterministic quality gates, bilingual subtitles, and 35 visual styles.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KoroLiu/vimo-kit.git"
+  },
+  "homepage": "https://github.com/KoroLiu/vimo-kit#readme",
+  "bugs": {
+    "url": "https://github.com/KoroLiu/vimo-kit/issues"
+  },
   "type": "module",
   "engines": {
     "node": ">=22"
